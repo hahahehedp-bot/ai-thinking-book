@@ -1,0 +1,53 @@
+<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t-chain d-chain">
+<title id="t-chain">편향에서 시작해 문명에서 끝난다</title>
+<desc id="d-chain">다섯 칸이 이어진다. 편향, 던지기, 창발, 생산, 평균의 이동. 각 칸이 놓인 층은 재료, 방법, 개인, 결과물, 문명이다. 편향은 5장에서, 던지기는 9장부터 14장까지, 창발은 15장에서, 생산은 22장에서, 평균의 이동은 23장에서 다룬다. 왼쪽에서 오른쪽으로 갈수록 사슬이 벌어지는 것은 개인에게 일어나는 일이 문명에 일어나는 일로 커지기 때문이다. 창발과 생산 사이의 굵은 선이 개인과 문명을 가르는 자리다. 사슬의 맨 앞에는 호기심과 욕망이라는 두 갈래가 붙는다.</desc>
+<defs>
+<marker id="ch-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+</marker>
+</defs>
+<g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" fill="currentColor">
+<path d="M118,132 L700,102 L700,208 L118,178 Z" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.28"/>
+
+<g fill="none" stroke="currentColor" stroke-width="1.7">
+<rect x="118" y="128" width="108" height="54" rx="5"/>
+<rect x="248" y="126" width="108" height="58" rx="5"/>
+<rect x="378" y="124" width="108" height="62" rx="5"/>
+<rect x="508" y="120" width="80" height="70" rx="5"/>
+<rect x="608" y="116" width="94" height="78" rx="5"/>
+</g>
+<g font-size="14" font-weight="bold" text-anchor="middle">
+<text x="172" y="160">편향</text>
+<text x="302" y="160">던지기</text>
+<text x="432" y="160">창발</text>
+<text x="548" y="160">생산</text>
+<text x="655" y="152">평균의</text>
+<text x="655" y="170">이동</text>
+</g>
+<g font-size="12" text-anchor="middle" opacity="0.72">
+<text x="172" y="204">재료</text><text x="302" y="204">방법</text><text x="432" y="204">개인</text>
+<text x="548" y="206">결과물</text><text x="655" y="210">문명</text>
+</g>
+<g font-size="12" text-anchor="middle" opacity="0.6">
+<text x="172" y="112">5장</text><text x="302" y="110">9~14장</text><text x="432" y="108">15장</text>
+<text x="548" y="104">22장</text><text x="655" y="100">23장</text>
+</g>
+<g stroke="currentColor" stroke-width="1.6" fill="none" marker-end="url(#ch-ar)">
+<line x1="228" y1="155" x2="244" y2="155"/><line x1="358" y1="155" x2="374" y2="155"/>
+<line x1="488" y1="155" x2="504" y2="155"/><line x1="590" y1="155" x2="604" y2="155"/>
+</g>
+
+<line x1="497" y1="70" x2="497" y2="238" stroke="currentColor" stroke-width="2.6"/>
+<text x="497" y="60" font-size="13" text-anchor="middle" font-weight="bold">개인과 문명을 잇는 자리</text>
+
+<g fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#ch-ar)" opacity="0.85">
+<line x1="60" y1="136" x2="112" y2="146"/>
+<line x1="60" y1="176" x2="112" y2="166"/>
+</g>
+<text x="54" y="132" font-size="12.5" text-anchor="end">호기심</text>
+<text x="54" y="182" font-size="12.5" text-anchor="end">욕망</text>
+<text x="54" y="204" font-size="12" text-anchor="end" opacity="0.6">6장</text>
+
+<text x="118" y="284" font-size="14" font-weight="bold">개인에게 일어나는 일이 쌓여 문명에 일어나는 일이 된다</text>
+</g>
+</svg>

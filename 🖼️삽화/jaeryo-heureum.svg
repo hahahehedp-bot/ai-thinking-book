@@ -1,0 +1,53 @@
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t-flow d-flow">
+<title id="t-flow">삼백삼십만 자에서 삼십구만 자로</title>
+<desc id="d-flow">왼쪽에서 오른쪽으로 갈수록 재료가 줄어든다. 대화 일흔여덟 건에서 주고받은 말 삼천구십 번이 나오고, 그것이 원본 삼백삼십만 자다. 저자가 육십사만 자, 잼마가 이백육십육만 자다. 그것을 발화록 열한 종과 색인으로 정리해 본문 삼십구만 자가 되었고 인용은 천육백삼십팔 개다. 열에 아홉은 실리지 않았고 무엇을 왜 버렸는지는 부록 C에 남는다. 그리고 본문에서 원본으로 돌아가는 길이 하나 있다. 인용마다 붙은 발화 번호다. 뒷사람이 원본을 열어 맞춰볼 수 있다는 것, 그것이 이 책이 값을 세우는 방식이다.</desc>
+<defs>
+<marker id="fl-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+</marker>
+</defs>
+<g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" fill="currentColor">
+
+<path d="M60,80 L260,80 L400,150 L556,182 L580,190 L580,234 L556,242 L400,274 L260,344 L60,344 Z"
+      fill="none" stroke="currentColor" stroke-width="1.6" opacity="0.45"/>
+<path d="M60,80 L260,80 L400,150 L556,182 L580,190" fill="none" stroke="#4a9aa4" stroke-width="2.4"/>
+<path d="M60,344 L260,344 L400,274 L556,242 L580,234" fill="none" stroke="#c9922e" stroke-width="2.4" stroke-dasharray="9 4"/>
+
+<g font-size="12.5" text-anchor="middle">
+<text x="120" y="66" opacity="0.85">잼마 266만 자</text>
+<text x="120" y="366" opacity="0.85">저자 64만 자</text>
+</g>
+
+<g font-size="13" text-anchor="middle">
+<text x="120" y="196" font-weight="bold">대화 78건</text>
+<text x="120" y="218" opacity="0.8">ChatGPT 67 · 제미나이 11</text>
+<text x="300" y="196" font-weight="bold">주고받은 말 3,090번</text>
+<text x="300" y="218" opacity="0.8">원본 330만 자</text>
+<text x="468" y="200" font-weight="bold">발화록 11종 · 색인</text>
+<text x="468" y="222" opacity="0.8">발화 DB · 인용 대응표</text>
+</g>
+<g fill="none" stroke="currentColor" stroke-width="1.3" opacity="0.45">
+<line x1="214" y1="80" x2="214" y2="344"/>
+<line x1="386" y1="146" x2="386" y2="278"/>
+<line x1="552" y1="182" x2="552" y2="242"/>
+</g>
+
+<g fill="none" stroke="currentColor" stroke-width="1.8">
+<rect x="600" y="176" width="96" height="72" rx="5"/>
+</g>
+<text x="648" y="204" font-size="13.5" text-anchor="middle" font-weight="bold">본문</text>
+<text x="648" y="224" font-size="12.5" text-anchor="middle">39만 자</text>
+<text x="648" y="242" font-size="12" text-anchor="middle" opacity="0.8">인용 1,638</text>
+
+<path d="M420,286 C440,330 470,336 520,336" fill="none" stroke="currentColor" stroke-width="1.6" opacity="0.8" marker-end="url(#fl-ar)"/>
+<g fill="none" stroke="currentColor" stroke-width="1.6" opacity="0.8">
+<rect x="524" y="316" width="166" height="40" rx="5"/>
+</g>
+<text x="607" y="342" font-size="12.5" text-anchor="middle">부록 C — 무엇을 왜 버렸나</text>
+<text x="436" y="318" font-size="12" opacity="0.7">열에 아홉</text>
+
+<path d="M648,168 C560,104 300,96 130,108" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="7 5" marker-end="url(#fl-ar)"/>
+<text x="384" y="94" font-size="12.5" text-anchor="middle" font-weight="bold">69b25b9f#004</text>
+<text x="384" y="382" font-size="14" text-anchor="middle" font-weight="bold">뒷사람이 원본을 열어 맞춰본다 — 이것이 대조 가능성이다</text>
+</g>
+</svg>

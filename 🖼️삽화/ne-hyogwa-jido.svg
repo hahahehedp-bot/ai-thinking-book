@@ -1,0 +1,47 @@
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t-four d-four">
+<title id="t-four">네 효과의 지도 — 누가 하는가, 무엇을 하는가</title>
+<desc id="d-four">두 축으로 네 효과를 가른다. 세로축은 주체다. 위가 인간, 아래가 AI다. 가로축은 하는 일이다. 왼쪽이 편향을 꺼내는 것, 오른쪽이 편향을 키우는 것이다. 김치찌개 효과는 인간이 AI의 말 속에서 자기 편향을 꺼내는 것이고, 모모 효과는 인간이 자기 말 속에서 꺼내는 것이다. 스케일링 효과는 AI가 편향을 정제하고, 워즈니악 효과는 AI가 편향을 확장한다. 모모 효과의 칸이 가장 큰 것은 원고가 그것을 가장 큰 효과라 부르기 때문이다. 아래를 가로지르는 점선은 시작에서 발견, 정제, 확장으로 가는 흐름이며 규칙이 아니라 흐름이다.</desc>
+<defs>
+<marker id="fo-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+</marker>
+</defs>
+<g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" fill="currentColor">
+<g fill="none" stroke="currentColor" stroke-width="1.7">
+<rect x="120" y="60" width="270" height="120" rx="6"/>
+<rect x="404" y="60" width="270" height="120" rx="6"/>
+<rect x="120" y="194" width="270" height="100" rx="6"/>
+<rect x="404" y="194" width="270" height="100" rx="6"/>
+</g>
+<text x="255" y="44" font-size="13.5" text-anchor="middle" font-weight="bold">편향을 꺼낸다</text>
+<text x="539" y="44" font-size="13.5" text-anchor="middle" font-weight="bold">편향을 키운다</text>
+<text x="106" y="126" font-size="13.5" text-anchor="end" font-weight="bold">인간</text>
+<text x="106" y="250" font-size="13.5" text-anchor="end" font-weight="bold">AI</text>
+
+<text x="146" y="96" font-size="15" font-weight="bold">김치찌개 효과</text>
+<text x="146" y="118" font-size="12.5" opacity="0.8">AI의 말 속에서 — 밖</text>
+<text x="146" y="140" font-size="12" opacity="0.6">16장</text>
+
+<text x="146" y="164" font-size="12.5" opacity="0.5">|</text>
+
+<text x="430" y="96" font-size="15" font-weight="bold">스케일링 효과</text>
+<text x="430" y="118" font-size="12.5" opacity="0.8">정제한다</text>
+<text x="430" y="140" font-size="12" opacity="0.6">18장</text>
+
+<text x="146" y="228" font-size="15" font-weight="bold">모모 효과</text>
+<text x="146" y="250" font-size="12.5" opacity="0.8">내 말 속에서 — 안</text>
+<text x="146" y="272" font-size="12" opacity="0.6">17장</text>
+<text x="360" y="228" font-size="15" text-anchor="end">★</text>
+<text x="360" y="250" font-size="12" text-anchor="end" opacity="0.85">가장 큰 효과</text>
+
+<text x="430" y="228" font-size="15" font-weight="bold">워즈니악 효과</text>
+<text x="430" y="250" font-size="12.5" opacity="0.8">확장한다</text>
+<text x="430" y="272" font-size="12" opacity="0.6">19장</text>
+
+<line x1="120" y1="330" x2="674" y2="330" stroke="currentColor" stroke-width="1.8" stroke-dasharray="8 6" fill="none" marker-end="url(#fo-ar)"/>
+<g font-size="12.5" text-anchor="middle" opacity="0.85">
+<text x="150" y="352">시작</text><text x="290" y="352">발견</text><text x="440" y="352">정제</text><text x="590" y="352">확장</text>
+</g>
+<text x="120" y="384" font-size="13.5" font-weight="bold">규칙이 아니라 흐름이다 — 순서를 지켜야 일어나는 것이 아니다</text>
+</g>
+</svg>

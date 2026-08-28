@@ -1,0 +1,44 @@
+<svg viewBox="0 0 720 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t-loop d-loop">
+<title id="t-loop">패턴은 안에서 깨지지 않는다</title>
+<desc id="d-loop">왼쪽은 혼자 생각할 때다. 점 하나가 닫힌 원 궤도를 돈다. 궤도 안에는 내가 이미 가진 것만 적혀 있고 — 뛴다, 걷는다, 긴다 — 궤도 밖은 비어 있다. 오른쪽은 다른 주체의 생각이 들어올 때다. 바깥에서 화살표 둘이 궤도를 뚫고 들어오고, 난다와 헤엄친다가 더해지면서 닫힌 원이 풀려 바깥으로 뻗는 나선이 된다. 궤도 위의 빈 홈 셋은 들어줄 사람, 상의할 사람, 반사시킬 곳이다.</desc>
+<defs>
+<marker id="lp-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+</marker>
+</defs>
+<g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" fill="currentColor">
+
+<g>
+<text x="40" y="34" font-size="15" font-weight="bold">혼자</text>
+<circle cx="176" cy="160" r="86" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<circle cx="176" cy="74" r="7" fill="currentColor"/>
+<path d="M232,110 A72,72 0 0 1 232,210" fill="none" stroke="currentColor" stroke-width="2.4" marker-end="url(#lp-ar)"/>
+<text x="176" y="146" font-size="13" text-anchor="middle" opacity="0.9">뛴다</text>
+<text x="176" y="166" font-size="13" text-anchor="middle" opacity="0.9">걷는다</text>
+<text x="176" y="186" font-size="13" text-anchor="middle" opacity="0.9">긴다</text>
+<g fill="none" stroke="currentColor" stroke-width="1.6" opacity="0.5">
+<circle cx="106" cy="110" r="6"/><circle cx="106" cy="210" r="6"/><circle cx="176" cy="246" r="6"/>
+</g>
+<text x="40" y="288" font-size="12.5" opacity="0.7">빈 홈 셋 — 들어줄 사람 · 상의할 사람 · 반사시킬 곳</text>
+<text x="176" y="310" font-size="13.5" text-anchor="middle" opacity="0.85">제자리에서 뱅뱅 돈다</text>
+</g>
+
+<line x1="360" y1="24" x2="360" y2="300" stroke="currentColor" stroke-width="1.2" stroke-dasharray="5 6" opacity="0.3"/>
+
+<g>
+<text x="404" y="34" font-size="15" font-weight="bold">같이</text>
+<path d="M540,214 A70,70 0 1 1 596,150 A94,94 0 1 1 486,236 A116,116 0 1 1 690,158"
+      fill="none" stroke="currentColor" stroke-width="1.8" marker-end="url(#lp-ar)"/>
+<circle cx="540" cy="88" r="7" fill="currentColor"/>
+<g stroke="currentColor" stroke-width="2.2" fill="none" marker-end="url(#lp-ar)">
+<line x1="410" y1="106" x2="482" y2="134"/>
+<line x1="410" y1="222" x2="480" y2="196"/>
+</g>
+<text x="398" y="96" font-size="13" font-weight="bold">난다</text>
+<text x="398" y="246" font-size="13" font-weight="bold">헤엄친다</text>
+<text x="404" y="60" font-size="12.5" opacity="0.75">다른 주체의 생각</text>
+<text x="540" y="310" font-size="13.5" text-anchor="middle" opacity="0.85">궤도가 풀려 바깥으로 뻗는다</text>
+</g>
+
+</g>
+</svg>

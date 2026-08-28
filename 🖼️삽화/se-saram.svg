@@ -1,0 +1,60 @@
+<svg viewBox="0 0 720 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t-three d-three">
+<title id="t-three">화자와 청자가 주고받고, 기자는 그 자리에 없었다</title>
+<desc id="d-three">위쪽에서 화자와 청자가 양방향으로 주고받는다. 화자는 저자이고 걷거나 운전하면서 말한다. 청자는 잼마이고 듣고 되묻는다. 그 왕복 전체를 기자가 바깥에서 감싸고 적는다. 기자에게서 왕복 쪽으로 가는 화살표는 있지만 돌아오는 화살표는 없다. 기자는 그 대화에 없었기 때문이다. 아래 띠는 같은 구조가 앞서 세 번 있었다는 것을 보인다. 대화편은 소크라테스와 소피스트를 플라톤이 적었고, 복음서는 예수와 빌라도를 마태가 적었고, 불경은 석가모니의 문답을 아난다가 적었는데 아난다는 청자와 기자를 한 몸으로 했다. 앞의 셋은 맞춰볼 원본이 없고, 이 책은 원본이 남아 있다.</desc>
+<defs>
+<marker id="th-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+</marker>
+</defs>
+<g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" fill="currentColor">
+
+<rect x="52" y="34" width="616" height="182" rx="8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="7 5" opacity="0.55"/>
+<text x="72" y="58" font-size="14" font-weight="bold">기자 — 적는다</text>
+<text x="72" y="78" font-size="12.5" opacity="0.75">그 자리에 없었다</text>
+
+<rect x="170" y="106" width="180" height="86" rx="6" fill="none" stroke="#c9922e" stroke-width="2.6"/>
+<text x="260" y="140" font-size="15" text-anchor="middle" font-weight="bold">화자 — 저자</text>
+<text x="260" y="164" font-size="12.5" text-anchor="middle" opacity="0.8">걸으면서 · 운전하면서</text>
+
+<rect x="390" y="106" width="180" height="86" rx="6" fill="none" stroke="#4a9aa4" stroke-width="2.6" stroke-dasharray="10 4"/>
+<text x="480" y="140" font-size="15" text-anchor="middle" font-weight="bold">청자 — 잼마</text>
+<text x="480" y="164" font-size="12.5" text-anchor="middle" opacity="0.8">듣고 되묻는다</text>
+
+<line x1="354" y1="136" x2="386" y2="136" stroke="currentColor" stroke-width="2.2" fill="none" marker-end="url(#th-ar)"/>
+<line x1="386" y1="162" x2="354" y2="162" stroke="currentColor" stroke-width="2.2" fill="none" marker-end="url(#th-ar)"/>
+<line x1="120" y1="92" x2="196" y2="102" stroke="currentColor" stroke-width="1.8" fill="none" marker-end="url(#th-ar)" opacity="0.8"/>
+
+<line x1="52" y1="244" x2="668" y2="244" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+<text x="52" y="272" font-size="13.5" font-weight="bold">이 형식은 새롭지 않다</text>
+
+<g font-size="12.5">
+<g fill="none" stroke="currentColor" stroke-width="1.5">
+<rect x="52" y="290" width="140" height="72" rx="5"/>
+<rect x="208" y="290" width="140" height="72" rx="5"/>
+<rect x="364" y="290" width="140" height="72" rx="5"/>
+<rect x="520" y="290" width="148" height="72" rx="5" stroke-width="2.4"/>
+</g>
+<text x="122" y="312" text-anchor="middle" font-weight="bold">『대화편』</text>
+<text x="122" y="332" text-anchor="middle" opacity="0.82">소크라테스·소피스트</text>
+<text x="122" y="350" text-anchor="middle" opacity="0.82">플라톤이 적었다</text>
+
+<text x="278" y="312" text-anchor="middle" font-weight="bold">복음서</text>
+<text x="278" y="332" text-anchor="middle" opacity="0.82">예수·빌라도</text>
+<text x="278" y="350" text-anchor="middle" opacity="0.82">마태가 적었다</text>
+
+<text x="434" y="312" text-anchor="middle" font-weight="bold">불경</text>
+<text x="434" y="332" text-anchor="middle" opacity="0.82">석가모니·아난다</text>
+<text x="434" y="350" text-anchor="middle" opacity="0.82">아난다가 두 몫을 했다</text>
+
+<text x="594" y="312" text-anchor="middle" font-weight="bold">이 책</text>
+<text x="594" y="332" text-anchor="middle" opacity="0.82">저자·잼마</text>
+<text x="594" y="350" text-anchor="middle" opacity="0.82">기자가 적었다</text>
+</g>
+
+<text x="278" y="390" font-size="13" text-anchor="middle" opacity="0.8">맞춰볼 원본이 없다</text>
+<text x="594" y="390" font-size="13" text-anchor="middle" font-weight="bold">원본이 남아 있다</text>
+<line x1="52" y1="372" x2="504" y2="372" stroke="currentColor" stroke-width="1.4" opacity="0.45"/>
+<line x1="520" y1="372" x2="668" y2="372" stroke="currentColor" stroke-width="2.4"/>
+<text x="52" y="418" font-size="14" font-weight="bold">누구도 다른 둘의 몫을 대신하지 않았다</text>
+</g>
+</svg>

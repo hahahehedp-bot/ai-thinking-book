@@ -1,0 +1,17 @@
+{
+  "sessions": [
+    "📜세션 - */*.md"
+  ],
+  "manuscript": "[0-9]*.md",
+  "index_dir": "_색인",
+  "me": "👤",
+  "ai": "🤖",
+  "id_field": "conversation_id",
+  "date_field": "date",
+  "owner_field": "owner",
+  "id_is_hex_epoch": true,
+  "prefix": "📇",
+  "exclude": [
+    "🗺️"
+  ]
+}
