@@ -10,7 +10,8 @@ project: AI Thinking
 owner: 유여름
 category: AI Thinking 우세
 conversation_id: 69973f80-7ea4-8323-a251-50b8f48c62f8
-extraction: API 완전본
+extraction: api
+session_id: S036
 ---
 
 # 📜타재석기와 DNA 설계

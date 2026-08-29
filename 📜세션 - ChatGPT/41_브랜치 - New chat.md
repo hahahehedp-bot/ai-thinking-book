@@ -10,7 +10,8 @@ project: AI Thinking
 owner: 연희동
 category: 혼재
 conversation_id: 698fe27d-d8f4-83a4-9b66-ca9fe22e8670
-extraction: API 완전본
+extraction: api
+session_id: S018
 ---
 
 # 📜브랜치 · New chat

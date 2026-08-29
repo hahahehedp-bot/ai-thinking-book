@@ -15,6 +15,11 @@ SRC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(SRC, "_색인")
 LOCK = os.path.join(OUT, "📇세션 번호.json")
 
+# 🔴 규칙 3 — 건너뛴 것을 이름으로 찍는다.
+#    볼트 규약 — 「도구를 만들면 그 도구가 못 보는 것부터 재다」
+#    ⚠️ load() 를 부른 뒤 audit() 를 반드시 부른다.
+SCAN = {"정본": 0, "읽음": 0, "건너뜀": [], "고아": []}
+
 SPLIT = re.compile(r"^(?:#{2,4}\s*)?\*{0,2}(👤|🤖|\d+\.\s*저자)[^\n]*$", re.M)
 # ⚠️ 정본 형식이 하나가 아니다 — 제미나이 01~06 은 「## NN. 저자」 꼴의 저자 발화 발췌본이다.
 #    2026-08-26 이전에는 이 형식을 못 읽어 여섯 세션의 턴이 0으로 잡혔다.
@@ -37,7 +42,13 @@ def norm(s):
 def load():
     lock = json.load(io.open(LOCK, encoding="utf-8")) if os.path.exists(LOCK) else {}
     items = []
+    SCAN["정본"] = 0
+    SCAN["건너뜀"] = []
     for p in sorted(glob.glob(os.path.join(SRC, "📜세션 - */*.md"))):
+        base = os.path.basename(p)
+        if base.startswith(("🗺", "🗂")):   # 색인은 정본이 아니다
+            continue
+        SCAN["정본"] += 1
         raw = io.open(p, encoding="utf-8").read()
         h = head(raw)
 
@@ -47,6 +58,9 @@ def load():
 
         cid = g("conversation_id")[:8]
         if not cid:
+            # 🔴 예전에는 여기서 조용히 버렸다 — 그래서 「07_짧은 대화 묶음」이
+            #    모든 생성물에서 빠졌는데 어느 출력도 그걸 말하지 않았다.
+            SCAN["건너뜀"].append((base, "conversation_id 없음"))
             continue
         date = g("date")
         if not date:
@@ -73,7 +87,32 @@ def load():
                        for i in range(1, len(parts) - 1, 2)]
     os.makedirs(OUT, exist_ok=True)
     json.dump(lock, io.open(LOCK, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    seen = {it["cid"] for it in items}
+    # 🔴 묶음 — 한 파일에 여러 대화가 든 것.  프론트매터의 conversation_ids 로 편다.
+    #    2026-08-30: 이걸 안 세어 「고아 번호」 셋을 잘못 보고했다.  검사기와 값이 달랐다.
+    for p2 in sorted(glob.glob(os.path.join(SRC, "📜세션 - */*.md"))):
+        h2 = head(io.open(p2, encoding="utf-8").read())
+        if "conversation_ids:" in h2:
+            seen |= set(re.findall(r"^  - ([0-9a-f]{8})\s*$", h2, re.M))
+    SCAN["읽음"] = len(items)
+    SCAN["고아"] = sorted((v, k) for k, v in lock.items() if k not in seen)
     return items
+
+
+def audit(extra=None):
+    """🔴 파일 수와 처리된 수를 대조해 찍는다 — 생성기는 끝에 반드시 이걸 부른다.
+
+       ⚠️ 「건너뜀 0」이 안 찍힐는 도구는 자기가 못 본 것을 모른다.
+    """
+    print("📐 읽음 %d / 정본 %d · 건너뜀 %d"
+          % (SCAN["읽음"], SCAN["정본"], len(SCAN["건너뜀"])))
+    for name, why in SCAN["건너뜀"]:
+        print("   🔴 %s — %s" % (name, why))
+    if SCAN["고아"]:
+        print("   🔴 번호만 있고 파일이 없다 %d — %s"
+              % (len(SCAN["고아"]), " ".join(s for s, _ in SCAN["고아"])))
+    for line in (extra or []):
+        print("   🔴 %s" % line)
 
 
 def flat(items):

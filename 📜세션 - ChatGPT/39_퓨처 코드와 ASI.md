@@ -10,6 +10,8 @@ project: AI Thinking
 owner: 카이가마케팅연구소
 category: AI Thinking 우세
 conversation_id: 699024b3-cd0c-8323-84ee-a48182db2779
+session_id: S019
+extraction: api
 ---
 
 # 📜퓨처 코드와 ASI

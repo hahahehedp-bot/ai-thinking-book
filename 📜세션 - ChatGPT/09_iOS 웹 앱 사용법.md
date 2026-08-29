@@ -10,6 +10,8 @@ project: AI Thinking
 owner: 카이가마케팅연구소
 category: 혼재
 conversation_id: 69bbb211-35a4-83a2-9c0b-034633fb1522
+session_id: S061
+extraction: api
 ---
 
 # 📜iOS 웹 앱 사용법

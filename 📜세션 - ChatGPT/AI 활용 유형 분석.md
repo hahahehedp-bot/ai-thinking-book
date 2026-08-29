@@ -2,8 +2,12 @@
 conversation_id: 699c0588-1294-8321-8912-0c57dab08e31
 title: "AI 활용 유형 분석"
 create_time: 1771832714.217983
-source: chatgpt-api
+source: ChatGPT
 project: 생각 던지기
+session_id: S039
+extraction: api
+date: 2026-02-23
+owner: 미확인
 ---
 
 # AI 활용 유형 분석

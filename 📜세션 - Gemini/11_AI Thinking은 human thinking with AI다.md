@@ -12,6 +12,8 @@ category: AI Thinking 우세
 conversation_id: fe14262daa5ec771
 session: S084
 origin: 구글 테이크아웃 2026-08-22
+session_id: S084
+extraction: 미확인
 ---
 
 # 📜AI Thinking은 human thinking with AI다

@@ -22,6 +22,9 @@ conversation_id: e6d3d5602053914a
 session: S071
 source: Gemini
 date: 2025-11-22
+session_id: S071
+extraction: 미확인
+owner: 미확인
 ---
 # 01_PKM 외부 자료 노트 용어 추천 <sub>제미나이 `e6d3d560` · 10턴</sub>
 

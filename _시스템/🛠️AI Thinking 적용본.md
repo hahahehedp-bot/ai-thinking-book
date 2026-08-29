@@ -122,3 +122,4 @@ status: 운영
 - 실패 사례 — `.../references/F — 실패 사례집.md`
 - 항상 켜지는 규약 — `🛠️볼트 인스트럭션 추가문 (초안).md`
 - 색인 형식 정본 — `3_Support/Templates/UtteranceIndexGuide.md`
+- 🔴 **세션 색인 표준** — `📐세션 색인 표준.md` <sub>규칙 다섯의 이 책 적용본 · 2026-08-30</sub>

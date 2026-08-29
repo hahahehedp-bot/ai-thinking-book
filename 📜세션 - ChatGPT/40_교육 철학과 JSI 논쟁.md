@@ -10,6 +10,8 @@ project: AI Thinking
 owner: 카이가마케팅연구소
 category: AI Thinking 우세
 conversation_id: 69905db1-ef5c-8324-a824-c50ae154648b
+session_id: S020
+extraction: api
 ---
 
 # 📜교육 철학과 JSI 논쟁

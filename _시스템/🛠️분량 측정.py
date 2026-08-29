@@ -20,8 +20,18 @@ if __name__ == '__main__':
     d = sys.argv[1] if len(sys.argv) > 1 else '.'
     rows = measure(d)
     only = sys.argv[2] if len(sys.argv) > 2 else None
-    for n, b, c in rows:
+    # 🔴 규칙 3 — 원고와 그 밖을 갈라 찍고, 뺀 것을 이름으로 남긴다.
+    #    ⚠️ 예전에는 폴더의 .md 를 전부 더해 「합계」로 찍었다 — 지도·규약이 원고 분량에 섞였다.
+    ms = [r for r in rows if r[0][:1].isdigit()]
+    et = [r for r in rows if not r[0][:1].isdigit()]
+    for n, b, c in ms:
         if only and only not in n: continue
         print(f"  {n[:38]:<40}{b:>9,}B{c:>9,}자")
-    tb, tc = sum(r[1] for r in rows), sum(r[2] for r in rows)
-    print(f"  {'합계 '+str(len(rows))+'파일':<40}{tb:>9,}B{tc:>9,}자 · 원고지 약 {tc//200:,}매")
+    tb, tc = sum(r[1] for r in ms), sum(r[2] for r in ms)
+    print(f"  {'원고 '+str(len(ms))+'편':<40}{tb:>9,}B{tc:>9,}자 · 원고지 약 {tc//200:,}매")
+    print()
+    print(f"📐 잰 것 {len(ms)} / 폴더의 .md {len(rows)} · 뺀 것 {len(et)}   ({d})")
+    for n, b, c in et:
+        print(f"   🔴 {n} — 원고 아님(숫자 접두 없음) · {c:,}자")
+    if not ms:
+        print("   🔴 이 폴더에 원고가 없다 — 폴더를 인자로 넘겼는지 본다")

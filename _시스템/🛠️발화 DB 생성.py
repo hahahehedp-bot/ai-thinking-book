@@ -38,6 +38,9 @@ def main():
     print("   화자 %d · 청자 %d" % (sum(1 for r in rows if r[4] == "화자"),
                                     sum(1 for r in rows if r[4] == "청자")))
     print("   날짜 있는 세션 %d / %d" % (sum(1 for s in sess if s[2]), len(sess)))
+    cm.audit([] if all(s[5] != "0" for s in sess)
+             else ["턴 0으로 읽힌 세션 — "
+                   + " ".join(s[0] for s in sess if s[5] == "0")])
 
 
 if __name__ == "__main__":

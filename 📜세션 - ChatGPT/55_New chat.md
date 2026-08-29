@@ -10,6 +10,8 @@ project: AI Thinking
 owner: 카이가마케팅연구소
 category: AI Thinking 우세
 conversation_id: 69853815-5c84-8324-8cad-a9c0951e53fc
+session_id: S007
+extraction: api
 ---
 
 # 📜New chat

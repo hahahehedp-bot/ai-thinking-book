@@ -2,9 +2,13 @@
 conversation_id: 699c351b-3f14-8323-99bc-df25261e08cb
 title: "브랜치 · AI 활용 유형 분석"
 create_time: 1771844898.517948
-source: chatgpt-api
+source: ChatGPT
 project: 생각 던지기
 account: yhdong2017
+session_id: S040
+extraction: api
+date: 2026-02-23
+owner: 미확인
 ---
 
 # 브랜치 · AI 활용 유형 분석

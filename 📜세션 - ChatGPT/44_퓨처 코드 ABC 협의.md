@@ -10,6 +10,8 @@ project: AI Thinking
 owner: 카이가마케팅연구소
 category: 혼재
 conversation_id: 698e9d9f-793c-8322-ad5d-7cf8a62650ef
+session_id: S015
+extraction: api
 ---
 
 # 📜퓨처 코드 ABC 협의

@@ -10,6 +10,8 @@ project: AI Thinking
 owner: 카이가마케팅연구소
 category: 혼재
 conversation_id: 698fc5f8-1820-8320-b4ea-2ddb23bd736a
+session_id: S017
+extraction: api
 ---
 
 # 📜New chat

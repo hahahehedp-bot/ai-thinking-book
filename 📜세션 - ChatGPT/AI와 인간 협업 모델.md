@@ -2,8 +2,12 @@
 conversation_id: 6993b765-255c-8322-95f9-8d3cabdf5f5b
 title: "AI와 인간 협업 모델"
 create_time: 1771288423.254477
-source: chatgpt-api
+source: ChatGPT
 project: 생각 던지기
+session_id: S029
+extraction: api
+date: 2026-02-17
+owner: 미확인
 ---
 
 # AI와 인간 협업 모델

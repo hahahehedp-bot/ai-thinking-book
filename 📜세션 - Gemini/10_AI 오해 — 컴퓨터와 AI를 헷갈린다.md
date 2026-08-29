@@ -12,6 +12,8 @@ category: AI Thinking 우세
 conversation_id: 2fd34343dddc6871
 session: S083
 origin: 구글 테이크아웃 2026-08-22
+session_id: S083
+extraction: 미확인
 ---
 
 # 📜AI 오해 — 컴퓨터와 AI를 헷갈린다
