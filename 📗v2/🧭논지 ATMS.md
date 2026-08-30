@@ -16,6 +16,7 @@ aliases:
   - "[[여러 가설을 동시에 들고 있는 문헌연구]]"
   - "[[라벨 계산 비용은 어디서 터지나]]"
 moc_order: 5
+판: v2
 status: 초안
 date: 2026-08-30
 ---
@@ -1429,7 +1430,7 @@ python "3_Support/util/atms_check.py" "1_Creative/AI Thinking"
 | | |
 | :-- | :-- |
 | **개념** | `2_Assets/ATMS.md` · `2_Assets/JTMS.md` |
-| **한 맥락 쪽** | `🧭논지지도.md` <sub>JTMS · 집필</sub> |
-| **쟁점 장부** | `28_부록 B` <sub>가정이 여기서 나온다</sub> |
-| **발화** | `_발화/` · `_색인/📇발화 DB.tsv` |
+| **한 맥락 쪽** | `../🧭논지지도.md` <sub>v1 의 JTMS · 집필</sub> |
+| **쟁점 장부** | `../28_부록 B` <sub>🔴 두 판이 함께 쓴다. 제자리에 남는다</sub> |
+| **발화** | `../_발화/` · `../_색인/📇발화 DB.tsv` <sub>공유</sub> |
 | **검사** | `3_Support/util/atms_check.py` |
