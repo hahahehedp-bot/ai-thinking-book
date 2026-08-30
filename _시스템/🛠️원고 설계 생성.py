@@ -60,7 +60,10 @@ def parse(path):
 
 
 def main():
-    ap = [p for p in glob.glob(os.path.join(SRC, "*", "*.md")) if "ATMS" in os.path.basename(p)]
+    ap = [p for p in glob.glob(os.path.join(SRC, "*", "*.md"))
+          if os.path.basename(p) == "🧭논지 ATMS.md"]
+    # 🔴 「ATMS 가 이름에 들었으면 지도」로 찾다가 정본 `80_ATMS JTMS 의미.md` 를 물었다
+    #    2026-08-31.  ⚠️ 새 파일이 도구가 보는 것을 바꾼다 — 이름을 못 박는다
     if not ap:
         print("ATMS 를 못 찾았다")
         return 2
