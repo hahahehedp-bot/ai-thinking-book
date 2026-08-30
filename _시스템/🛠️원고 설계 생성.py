@@ -131,30 +131,44 @@ def main():
             L += ["### %s장 · %s — %s" % (c["장"], c.get("역할", ""), c.get("제목", "")), ""]
             if c.get("요점"):
                 L += ["> **%s**" % c["요점"], ""]
-            L += ["<sub>노드 %d · 핵심 %d · v2 신설 %d · 근거 턴 %d</sub>" % (len(ids), len(core), len(v2), len(ev)), "",
-                  "| | 주장 |", "| :-- | :-- |"]
-            for i in ids:
-                d = N.get(i)
-                if not d:
-                    L.append("| 🔴 `%s` | **노드에 없다** |" % i)
-                    continue
-                L.append("| %s`%s` | %s |"
-                         % ("🔴 " if d["st"] == "핵심" else "", i, d["s"]))
-            L.append("")
+            main = LST(c.get("본문", ""))
+            L += ["<sub>본문 %d · 받침 %d · 근거 턴 %d</sub>" % (len(main), len(ids) - len(main), len(ev)), ""]
+            if main:
+                L += ["**본문에 앉는 문장**", "", "| | |", "| :-- | :-- |"]
+                for i in main:
+                    d = N.get(i)
+                    L.append("| **`%s`** | %s |" % (i, d["s"] if d else "🔴 **노드에 없다**"))
+                L.append("")
+            rest = [i for i in ids if i not in main]
+            if rest:
+                L += ["<details><summary>받치는 것 %d</summary>" % len(rest), "", "| | |", "| :-- | :-- |"]
+                for i in rest:
+                    d = N.get(i)
+                    L.append("| %s`%s` | %s |"
+                             % ("🔴 " if d and d["st"] == "핵심" else "", i,
+                                d["s"] if d else "🔴 **노드에 없다**"))
+                L += ["", "</details>", ""]
 
     # 눈에 걸리는 것
     warn = []
     for c in PL:
         ids = LST(c.get("노드", ""))
         core = [i for i in ids if N.get(i, {}).get("st") == "핵심"]
+        main = LST(c.get("본문", ""))
         if not c.get("요점"):
             warn.append("🔴 %s장 「%s」 — **요점이 없다**" % (c["장"], c.get("제목", "")))
-        if len(ids) >= 12:
-            warn.append("⚠️ %s장 「%s」 — 노드 **%d개**. 한 장에 많다" % (c["장"], c.get("제목", ""), len(ids)))
+        if not main:
+            warn.append("🔴 %s장 「%s」 — **본문에 앉을 것을 안 골랐다**" % (c["장"], c.get("제목", "")))
+        elif len(main) > 5:
+            warn.append("🔴 %s장 「%s」 — 본문 **%d개**. 🔴 **다섯을 넘기지 않는다**"
+                        % (c["장"], c.get("제목", ""), len(main)))
+        for x in main:
+            if x not in ids:
+                warn.append("🔴 %s장 — 본문 `%s` 가 그 장의 노드에 없다" % (c["장"], x))
         if c.get("역할") in ("전", "결") and len(core) == 0:
             warn.append("⚠️ %s장 「%s」 <%s> — **핵심 노드가 없다**" % (c["장"], c.get("제목", ""), c.get("역할")))
         if len(ids) <= 3:
-            warn.append("⚠️ %s장 「%s」 — 노드 **%d개**. 얇다" % (c["장"], c.get("제목", ""), len(ids)))
+            warn.append("⚠️ %s장 「%s」 — 노드 **%d개**. 받칠 것이 적다" % (c["장"], c.get("제목", ""), len(ids)))
     L += ["", "---", "", "## 🔴 눈에 걸리는 것", ""]
     L += ["- " + w for w in warn] if warn else ["**없다.**"]
     L += ["", END]
@@ -172,6 +186,8 @@ def main():
                 "## 상의할 것\n\n⚠️ **여기는 사람이 쓴다.**\n")
     io.open(out, "w", encoding="utf-8", newline="").write(body)
     print("✅ %s" % os.path.basename(out))
+    mains = sum(len(LST(c.get("본문", ""))) for c in PL)
+    print("   🔴 본문에 앉는 문장 %d — 이것이 책이다" % mains)
     print("   부 %d · 장 %d · 배치된 노드 %d · 요점 %d"
           % (len(parts), len(PL), sum(len(LST(c.get("노드", ""))) for c in PL),
              sum(1 for c in PL if c.get("요점"))))
