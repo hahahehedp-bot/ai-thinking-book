@@ -21,6 +21,8 @@ for _s in (sys.stdout, sys.stderr):
 BEG, END = "<!--생성 시작-->", "<!--생성 끝-->"
 SRC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LST = lambda s: re.findall(r"[A-Za-z]\w*", s or "")
+NLX = chr(10)
+QQ = chr(34)
 
 
 def parse(path):
@@ -55,8 +57,22 @@ def parse(path):
                     d.setdefault(m.group(1), m.group(2).strip().strip('"'))
             if d.get("장"):
                 PL.append(d)
+    BU = {}
+    if "부정의:" in y:
+        bs = y[y.index("부정의:"):]
+        for h in ("배치:", "# ── 배치"):
+            if h in bs:
+                bs = bs[:bs.index(h)]
+        for b in re.split(r"\n  - ", bs)[1:]:
+            d = {}
+            for line in ("  - " + b).split(NLX):
+                m = re.match(r"\s+-?\s*([가-힣A-Za-z_]+):\s*(.*)$", line)
+                if m:
+                    d.setdefault(m.group(1), m.group(2).strip().strip(QQ))
+            if d.get("부"):
+                BU[d["부"]] = d
     q = re.search(r'^핵심물음: *"?([^"\n]*)"?', y, re.M)
-    return N, PL, (q.group(1).strip() if q else "")
+    return N, PL, (q.group(1).strip() if q else ""), BU
 
 
 def main():
@@ -67,7 +83,7 @@ def main():
     if not ap:
         print("ATMS 를 못 찾았다")
         return 2
-    N, PL, Q = parse(ap[0])
+    N, PL, Q, BU = parse(ap[0])
     out = os.path.join(os.path.dirname(ap[0]), "🧭원고 설계.md")
 
     L = [BEG, "",
@@ -79,6 +95,20 @@ def main():
     parts = collections.OrderedDict()
     for c in PL:
         parts.setdefault(c.get("부", "?"), []).append(c)
+
+    if BU:
+        L += ["## 부 — 무엇을 묻고 누가 주체인가 <sub>S097</sub>", "",
+              "| 부 | 묻는 것 | 주체 | 일어나는 일 | 노드 |",
+              "| :-- | :-- | :-- | :-- | --: |"]
+        for part, cs in parts.items():
+            d = BU.get(part, {})
+            n = sum(len(LST(c.get("노드", ""))) for c in cs)
+            L.append("| **%s** | %s | %s | %s | %d |"
+                     % (part.split("·")[-1].strip(), d.get("질문", "—"),
+                        d.get("주체", "—"), d.get("현상", "—"), n))
+        L += ["",
+              "> ⭐ **평균에서 태어난 AI 가 인간의 편향을 만나 창발을 일으키고, 그 창발이 다시 인류의 평균을 이동시킨다.**",
+              "> <sub>잼마 · `S097-T002` — 저자가 「와」로 받았다</sub>", ""]
 
     L += ["## 한눈에", "",
           "| 부 | 기 | 승 | 전 | 결 | 노드 |",
