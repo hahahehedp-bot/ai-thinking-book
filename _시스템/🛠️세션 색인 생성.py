@@ -18,6 +18,9 @@ cm = importlib.util.module_from_spec(_s); _s.loader.exec_module(cm)
 BEG, END = "<!--생성 시작-->", "<!--생성 끝-->"
 FM = re.compile(r"\A(\ufeff?---\r?\n.*?\r?\n---[ \t]*\r?\n)", re.S)
 IDXPRE = ("\U0001F5FA", "\U0001F5C2")
+EXC = '^excerpt: *"?\\[\\[([^\\]]+)\\]\\]"?'
+UNR = '^  - ([0-9a-f]{8} \\u00b7 .+)$'
+BACK = {}
 
 
 def g(h, k):
@@ -25,7 +28,7 @@ def g(h, k):
     return m.group(1).strip().strip('"') if m else ""
 
 
-def block(rows, plat):
+def block(rows, plat, prod=(), unr=()):
     n = len(rows)
     days = sorted(r["date"] for r in rows if r["date"])
     out = [BEG, "",
@@ -53,6 +56,19 @@ def block(rows, plat):
         out.append("| `%s` | %s | %d | %s | %s | %s | [[%s]] |"
                    % (r["sid"], r["date"], r["turns"], format(r["chars"], ","),
                       r["extraction"], r["owner"] or "—", r["name"]))
+    if prod:
+        out += ["", "## 이 폴더의 기자 산물", "",
+                "> 🔴 **정본이 아니다** — 기자가 고른 발췌와 해설이다. 정본 검사와 발화 DB에서 뺀다.", "",
+                "| 파일 | 전문은 어디에 |", "| :-- | :-- |"]
+        for n, of in prod:
+            out.append("| [[%s]] | %s |" % (n, ("[[%s]]" % BACK[n]) if n in BACK else "—"))
+    if unr:
+        out += ["", "## 번호를 안 받은 대화", "",
+                "> ⚠️ **원본은 `4_Entry/제미나이 테이크아웃` 에 있다.** 지시문이거나 다른 프로젝트 소관이라 정본으로 안 들였다.", "",
+                "| 대화 | 무엇 |", "| :-- | :-- |"]
+        for line in unr:
+            bits = [x.strip() for x in line.split("·")]
+            out.append("| `%s` | %s |" % (bits[0], " · ".join(bits[1:])))
     out += ["", END]
     return "\n".join(out)
 
@@ -83,11 +99,26 @@ def main():
                              extraction=g(h, "extraction") or "?",
                              owner=g(h, "owner"), category=g(h, "category")))
 
+        prod, unr = [], []
+        for q in sorted(glob.glob(os.path.join(d, "*.md"))):
+            bb = os.path.basename(q)
+            if bb.startswith(IDXPRE):
+                continue
+            rr = io.open(q, encoding="utf-8").read()
+            hh = FM.match(rr)
+            hh = hh.group(1) if hh else ""
+            mx = re.search(EXC, hh, re.M)
+            if mx:
+                BACK[mx.group(1)] = bb[:-3]
+            if g(hh, "type") == "기자산물":
+                mm = None
+                prod.append((bb[:-3], ""))
+            unr += re.findall(UNR, hh, re.M)
         cand = [p for p in glob.glob(os.path.join(d, "*.md"))
                 if os.path.basename(p).startswith(IDXPRE)]
         ip = cand[0] if cand else os.path.join(d, "\U0001F5FA\uFE0F%s 색인.md" % dn[1:])
         old = io.open(ip, encoding="utf-8").read() if os.path.exists(ip) else ""
-        new = block(rows, plat)
+        new = block(rows, plat, prod, unr)
 
         if BEG in old and END in old:
             body = old[:old.index(BEG)] + new + old[old.index(END) + len(END):]
@@ -111,7 +142,7 @@ def main():
         print("✅ %-22s 세션 %3d · 턴 %5d   → %s" % (dn, len(rows), sum(r["turns"] for r in rows),
                                                     os.path.basename(ip)))
         for b in skipped:
-            print("   🔴 표에서 빠짐 — %s (로더가 못 읽음)" % b)
+            print("   ⚠️ 정본 표에서 뺌 — %s (기자 산물)" % b)
     print()
     cm.audit()
 

@@ -56,6 +56,10 @@ def load():
             m = re.search(r"^" + k + r":\s*(.+)$", h, re.M)
             return m.group(1).strip() if m else ""
 
+        if g("type") == "기자산물":
+            # 🔴 정본 폴더에 섞인 기자 산물 — 발췌·해설이라 정본으로 세지 않는다
+            SCAN["건너뜀"].append((base, "기자 산물"))
+            continue
         cid = g("conversation_id")[:8]
         if not cid:
             # 🔴 예전에는 여기서 조용히 버렸다 — 그래서 「07_짧은 대화 묶음」이
@@ -107,7 +111,7 @@ def audit(extra=None):
     print("📐 읽음 %d / 정본 %d · 건너뜀 %d"
           % (SCAN["읽음"], SCAN["정본"], len(SCAN["건너뜀"])))
     for name, why in SCAN["건너뜀"]:
-        print("   🔴 %s — %s" % (name, why))
+        print("   %s %s — %s" % ("⚠️" if why == "기자 산물" else "🔴", name, why))
     if SCAN["고아"]:
         print("   🔴 번호만 있고 파일이 없다 %d — %s"
               % (len(SCAN["고아"]), " ".join(s for s, _ in SCAN["고아"])))

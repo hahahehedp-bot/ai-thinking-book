@@ -21,12 +21,16 @@ status: 세션
 conversation_id: e6d3d5602053914a
 session: S071
 source: Gemini
+type: 기자산물
 date: 2025-11-22
-session_id: S071
+excerpt_of: e6d3d5602053914a
 extraction: 미확인
 owner: 미확인
 ---
 # 01_PKM 외부 자료 노트 용어 추천 <sub>제미나이 `e6d3d560` · 10턴</sub>
+
+> 🔴 **이 파일은 정본이 아니라 기자 산물이다** <sub>2026-08-30</sub> — 저자 발화 발췌와 해설이다.
+> ⭐ **전문은 `16_PKM 외부 자료 노트 용어 추천` 에 있다.**
 
 > ⭐ **현재까지 확인된 가장 이른 이 계열 대화다.** 2025년 11월 22일. **ChatGPT 아카이브보다 앞선다.**
 >
