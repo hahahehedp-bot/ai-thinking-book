@@ -16,3 +16,7 @@ __pycache__/
 # 최상위의 낭독 시험판도 산출물이다
 *.epub
 !📕판본/🗂️빌드 이력.md
+
+# 🔴 의미검색 색인 — 원고에서 다시 만들 수 있다.  구글 드라이브에도 안 올릴 것
+.obsidian-hybrid-search.db
+.obsidian-hybrid-search.db-*
