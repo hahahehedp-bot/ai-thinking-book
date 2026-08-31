@@ -159,9 +159,14 @@ def main():
             warn.append("🔴 %s장 「%s」 — **요점이 없다**" % (c["장"], c.get("제목", "")))
         if not main:
             warn.append("🔴 %s장 「%s」 — **본문에 앉을 것을 안 골랐다**" % (c["장"], c.get("제목", "")))
-        elif len(main) > 5:
-            warn.append("🔴 %s장 「%s」 — 본문 **%d개**. 🔴 **다섯을 넘기지 않는다**"
-                        % (c["장"], c.get("제목", ""), len(main)))
+        else:
+            # \U0001f534 \ubcf8\ubb38\uc740 \ub2e4\uc12f\uae4c\uc9c0\ub2e4.
+            # \u2b50 \ub2e4\ub9cc \ud504\ub85c\ub85c\uadf8\uc640 \uc5d0\ud544\ub85c\uadf8\ub294 \uc5ec\uc12f — \uc5f4\uace0\u00b7\ub4a4\uc9d1\uace0\u00b7\ub2e4\uc2dc \ubb3b\uace0\u00b7\ubcf4\uc5ec\uc8fc\uace0\u00b7\uc57d\uc18d\ud574\uc57c \ud55c\ub2e4
+            #    28_\ubd80\ub85d B \u00b7 B85
+            cap = 6 if c.get("부", "").strip(chr(34)) in ("프롤로그", "에필로그") else 5
+            if len(main) > cap:
+                warn.append("🔴 %s장 「%s」 — 본문 **%d개**. 🔴 **%d을 넘기지 않는다**"
+                            % (c["장"], c.get("제목", ""), len(main), cap))
         for x in main:
             if x not in ids:
                 warn.append("🔴 %s장 — 본문 `%s` 가 그 장의 노드에 없다" % (c["장"], x))
