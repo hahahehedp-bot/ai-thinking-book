@@ -63,6 +63,38 @@ def emph(t):
         out.append(CLOSE[stack.pop()])
     return ''.join(out)
 
+# ─── 각주와 미주 ───────────────────────────────────────────
+#  🔴 v1 출간본에 [^키] 가 그대로 문자로 나갔다.  2026-08-31 에 잡았다 — 부록 C W117
+#  ⭐ 각주 = 간단한 용어 해설<그 자리 팝업> · 미주 = 출처<책 말미>
+#     가르는 법 — `[^용어-…]` 는 각주, 나머지는 미주
+ENDNOTES = []          # [(번호, 키, 내용, 장파일, 장제목)]
+NOTEDEF = {}           # 지금 장의 정의  {키: 내용}
+CHAPFN = ['']          # 지금 장의 파일 이름
+CHAPFOOT = []          # 지금 장의 각주  [(키, 내용)]
+
+
+def note_link(key):
+    """[^키] 하나를 링크로 바꾼다.  정의가 없으면 그대로 둔다 — 조용히 지우지 않는다."""
+    body = NOTEDEF.get(key)
+    if body is None:
+        return '[^' + key + ']'
+    if key.startswith('용어-'):
+        if (key, body) not in CHAPFOOT:
+            CHAPFOOT.append((key, body))
+        i = [k for k, _ in CHAPFOOT].index(key) + 1
+        return ('<a epub:type="noteref" class="noteref" href="#fn-' + key +
+                '" id="fnr-' + key + '">' + str(i) + ')</a>')
+    for num, k, _b, _f, _t in ENDNOTES:
+        if k == key:
+            n = num
+            break
+    else:
+        n = len(ENDNOTES) + 1
+        ENDNOTES.append((n, key, body, CHAPFN[0], ''))
+    return ('<a epub:type="noteref" class="noteref" href="notes.xhtml#en' + str(n) +
+            '" id="enr' + str(n) + '">' + str(n) + '</a>')
+
+
 def inline(s):
     s = s.replace("<sub>", SUB_O).replace("</sub>", SUB_C).replace("<br>", BR).replace("<br/>", BR)
     s = html.escape(s, quote=False)
@@ -74,6 +106,7 @@ def inline(s):
     s = s.replace('\x04', '*')
     s = re.sub(r'\[\[([^\]]+?)\]\]', r'<span class="wiki">\1</span>', s)
     s = re.sub(r'\[([^\]]+?)\]\(([^)]+?)\)', r'<span class="wiki">\1</span>', s)
+    s = re.sub(r'\[\^([^\]]{1,60})\]', lambda m: note_link(m.group(1)), s)
     return s
 
 def is_sep(row):
@@ -86,6 +119,12 @@ def cells_of(row):
 # ─────────────────────────── 블록 변환 ───────────────────────────
 def md2xhtml(md):
     md = re.sub(r'^---\r?\n.*?\r?\n---\r?\n', '', md, flags=re.S)   # 프론트매터만 제거
+    # 🔴 [^키]: 내용  정의 줄을 먼저 걷어 NOTEDEF 에 넣는다.  본문에는 안 남긴다
+    NOTEDEF.clear(); del CHAPFOOT[:]
+    def _take(m):
+        NOTEDEF[m.group(1)] = m.group(2).strip()
+        return ''
+    md = re.sub(r'^\[\^([^\]]{1,60})\]:[ \t]*(.+)$', _take, md, flags=re.M)
     lines = md.replace('\r\n', '\n').split('\n')
     out, i, n = [], 0, len(lines)
     while i < n:
@@ -171,6 +210,14 @@ def md2xhtml(md):
             out.append('<p>' + inline(' '.join(buf)) + '</p>')
         else:
             i += 1
+    if CHAPFOOT:
+        out.append('<section class="footnotes" epub:type="footnotes">')
+        out.append('<h2 class="fn-h">\uc6a9\uc5b4</h2>')
+        for i, (k, bd) in enumerate(CHAPFOOT, 1):
+            out.append('<aside epub:type="footnote" id="fn-' + k + '" class="fn">'
+                       '<p><span class="fn-n">' + str(i) + ')</span> ' + inline(bd) +
+                       ' <a class="fn-back" href="#fnr-' + k + '">\u21a9</a></p></aside>')
+        out.append('</section>')
     return '\n'.join(out)
 
 CSS = """@charset "utf-8";
@@ -265,12 +312,24 @@ hr{border:0;border-top:1px solid rgba(145,145,160,.4);margin:2.2em 0}
   blockquote strong{background:rgba(255,205,110,.30)}
   blockquote code{background:rgba(255,205,110,.24)}
 }
+
+/* 각주와 미주 — 2026-08-31.  각주는 용어 해설, 미주는 출처 */
+.noteref{font-size:.72em;vertical-align:super;line-height:0;
+  text-decoration:none;color:#b8860b;padding:0 .1em}
+.footnotes{margin-top:2.2em;padding-top:.8em;border-top:1px solid #ddd;font-size:.9em}
+.fn-h{font-size:.85em;color:#888;letter-spacing:.06em;margin:0 0 .5em}
+.fn{margin:.35em 0}
+.fn-n{color:#b8860b}
+.fn-back{text-decoration:none;color:#b8860b;padding-left:.3em}
+ol.endnotes{padding-left:1.4em}
+ol.endnotes li.en{margin:.7em 0;font-size:.94em;line-height:1.7}
 """
 
 def page(title, body):
     return ('<?xml version="1.0" encoding="utf-8"?>\n'
             '<!DOCTYPE html>\n'
-            '<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ko" lang="ko">\n'
+            '<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops"'
+            ' xml:lang="ko" lang="ko">\n'
             f'<head><meta charset="utf-8"/><title>{html.escape(title)}</title>'
             '<link rel="stylesheet" type="text/css" href="style.css"/></head>\n'
             f'<body>\n{body}\n</body></html>')
@@ -307,6 +366,7 @@ files = sorted(glob.glob(os.path.join(SRC, '*.md')))
 chapters = []
 for p in files:
     raw = io.open(p, encoding='utf-8').read()
+    CHAPFN[0] = 'ch' + os.path.basename(p)[:2] + '.xhtml'   # 🔴 미주가 돌아갈 자리
     body = md2xhtml(raw)
     m = re.search(r'^#\s+(.+)$', re.sub(r'^---\r?\n.*?\r?\n---\r?\n', '', raw, flags=re.S), re.M)
     t = m.group(1).strip() if m else os.path.basename(p)[:-3]
@@ -413,6 +473,20 @@ for keys, pname, psub in PARTS:
         items.append((fn, 'application/xhtml+xml', safe_page(t2, body, stem)))
         spine.append(fn); kids.append((fn, t2))
     nav.append((pf, pname, kids))
+
+# 🔴 미주 — 책 말미.  본문으로 돌아가는 링크를 함께 단다
+if ENDNOTES:
+    rows = []
+    for num, key, body, fn, _t in ENDNOTES:
+        rows.append('<li id="en' + str(num) + '" class="en"><p>' + inline(body) +
+                    ' <a class="fn-back" href="' + fn + '#enr' + str(num) + '">↩</a></p></li>')
+    nb = ('<h1>미주</h1>' +
+          '<p class="src">출처와 근거다.  본문의 번호를 누르면 여기로 오고, '
+          '↩ 를 누르면 읽던 자리로 돌아간다.</p>' +
+          '<ol class="endnotes">' + ''.join(rows) + '</ol>')
+    items.append(('notes.xhtml', 'application/xhtml+xml', page('미주', nb)))
+    spine.append('notes.xhtml')
+    nav.append(('notes.xhtml', '미주', []))
 
 manifest = '\n'.join(
     f'    <item id="{os.path.splitext(f)[0]}" href="{f}" media-type="{mt}"/>' for f, mt, _ in items)
