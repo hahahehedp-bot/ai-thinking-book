@@ -19,7 +19,7 @@ import io, os, re, sys, glob, csv, collections
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-ATMS = os.path.join(ROOT, "📗v2", "🧭논지 ATMS.md")
+ATMS = os.path.join(ROOT, "📗v2", "🧭논지 지도.md")
 BAL = os.path.join(ROOT, "_발화")
 OUT = os.path.join(ROOT, "_색인", "📇발화 갈래.tsv")
 # ⭐ 하이쿠가 읽고 붙인 라벨이 있는 자리 — 없으면 그냥 건너뛴다

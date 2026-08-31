@@ -11,7 +11,7 @@ import io, os, re, sys, csv
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))   # HAD/
-ATMS = os.path.join(os.path.dirname(HERE), "📗v2", "🧭논지 ATMS.md")
+ATMS = os.path.join(os.path.dirname(HERE), "📗v2", "🧭논지 지도.md")
 OUT = os.path.join(os.path.dirname(HERE), "_색인", "📇문서 DB.tsv")
 
 # 🔴 원자료와 산출물은 뺀다 — 캘 대상이 아니다

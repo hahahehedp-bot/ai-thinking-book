@@ -89,7 +89,7 @@ def doc_quotes(paths):
 
 def main():
     ap = [p for p in glob.glob(os.path.join(SRC, "*", "*.md"))
-          if os.path.basename(p) == "\U0001f9ed논지 ATMS.md"]
+          if os.path.basename(p) == "\U0001f9ed논지 지도.md"]
     if not ap:
         print("ATMS 를 못 찾았다")
         return 2

@@ -77,7 +77,7 @@ def parse(path):
 
 def main():
     ap = [p for p in glob.glob(os.path.join(SRC, "*", "*.md"))
-          if os.path.basename(p) == "🧭논지 ATMS.md"]
+          if os.path.basename(p) == "🧭논지 지도.md"]
     # 🔴 「ATMS 가 이름에 들었으면 지도」로 찾다가 정본 `80_ATMS JTMS 의미.md` 를 물었다
     #    2026-08-31.  ⚠️ 새 파일이 도구가 보는 것을 바꾼다 — 이름을 못 박는다
     if not ap:
@@ -87,7 +87,7 @@ def main():
     out = os.path.join(os.path.dirname(ap[0]), "🧭원고 설계.md")
 
     L = [BEG, "",
-         "> ⚠️ **이 표들은 생성물이다.** `_시스템/🛠️원고 설계 생성.py` 가 `🧭논지 ATMS.md` 에서 만든다 — **손으로 고치지 않는다.**",
+         "> ⚠️ **이 표들은 생성물이다.** `_시스템/🛠️원고 설계 생성.py` 가 `🧭논지 지도.md` 에서 만든다 — **손으로 고치지 않는다.**",
          "> 🔴 **배치의 정본은 ATMS 의 `배치:` 블록이다.** 여기는 **읽는 판**이다.", "",
          "## 이 책이 묻는 것", "",
          "> # **%s**" % Q, ""]
