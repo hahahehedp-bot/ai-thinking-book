@@ -22,6 +22,8 @@ ROOT = os.path.dirname(HERE)
 ATMS = os.path.join(ROOT, "📗v2", "🧭논지 ATMS.md")
 BAL = os.path.join(ROOT, "_발화")
 OUT = os.path.join(ROOT, "_색인", "📇발화 갈래.tsv")
+# ⭐ 하이쿠가 읽고 붙인 라벨이 있는 자리 — 없으면 그냥 건너뛴다
+LAB = "C:/Users/summ1/AppData/Local/Temp/claude/G---------HAD/709a97d2-56fd-407c-8138-c83f903b7c76/scratchpad/labels"
 
 # ⭐ 부 이름 → 갈래
 BU = {"프롤로그": "공포", "제1부": "평균", "제2부": "편향",
@@ -87,6 +89,21 @@ def atms_labels():
     return fixed, nodes
 
 
+def haiku():
+    """하이쿠가 읽고 붙인 라벨.  낱말 점수는 정렬이고 이것은 읽고 낸 판정이다.
+       🔴 다만 최종 판정은 아니다 — 사람이 읽고 노드로 올릴 때 확정된다"""
+    out = {}
+    for f in sorted(glob.glob(os.path.join(LAB, "c*.tsv"))):
+        for l in io.open(f, encoding="utf-8"):
+            p = l.rstrip(chr(10)).split(chr(9))
+            if len(p) < 2 or not re.match(r"^S\d{3}-T\d{3}$", p[0]):
+                continue
+            g = [x for x in p[1].split(",") if x in KW]
+            if g:
+                out[p[0]] = (g, p[2] if len(p) > 2 else "")
+    return out
+
+
 def score(text):
     out = {}
     for g, ws in KW.items():
@@ -98,6 +115,7 @@ def score(text):
 
 def main():
     fixed, nodes = atms_labels()
+    hk = haiku()
     turns = {}
     for f in sorted(glob.glob(os.path.join(BAL, "🗣️*.md"))):
         tid = None
@@ -119,13 +137,14 @@ def main():
         sc = score(txt)
         fx = fixed.get(tid, [])
         cand = sorted([g for g in sc if g not in fx], key=lambda g: -sc[g])
-        rows.append((tid, ",".join(fx), ",".join(cand),
+        hg, hs = hk.get(tid, ([], ""))
+        rows.append((tid, ",".join(fx), ",".join(hg), ",".join(cand),
                      max(sc.values()) if sc else 0, len(txt),
-                     " ".join(nodes.get(tid, [])), txt[:70]))
-    rows.sort(key=lambda r: (-len(r[1]), -r[3]))
+                     " ".join(nodes.get(tid, [])), hs or txt[:70]))
+    rows.sort(key=lambda r: (-len(r[1]), -len(r[2]), -r[4]))
     with io.open(OUT, "w", encoding="utf-8", newline="") as fp:
         w = csv.writer(fp, delimiter="\t", lineterminator="\n")
-        w.writerow(["턴ID", "확정갈래", "후보갈래", "점수", "글자", "노드", "첫머리"])
+        w.writerow(["턴ID", "확정갈래", "하이쿠갈래", "낱말후보", "점수", "글자", "노드", "요지"])
         w.writerows(rows)
 
     print("✅ 📇발화 갈래.tsv")
@@ -134,16 +153,19 @@ def main():
     print("   %-16s %d" % ("후보만 붙은 턴", sum(1 for r in rows if not r[1] and r[2])))
     print("   🔴 %-14s %d" % ("아무 라벨도 없는 턴", sum(1 for r in rows if not r[1] and not r[2])))
     print()
-    print("   갈래별 — 확정 / 후보")
-    fc = collections.Counter()
-    cc = collections.Counter()
+    print("   %-16s %d" % ("하이쿠가 읽고 붙인 턴", sum(1 for r in rows if r[2])))
+    print()
+    print("   갈래별 — 확정 / 하이쿠 / 낱말후보")
+    fc, hc, cc = collections.Counter(), collections.Counter(), collections.Counter()
     for r in rows:
         for g in filter(None, r[1].split(",")):
             fc[g] += 1
         for g in filter(None, r[2].split(",")):
+            hc[g] += 1
+        for g in filter(None, r[3].split(",")):
             cc[g] += 1
     for g in ["공포", "평균", "편향", "창발", "문명", "운명"]:
-        print("   %-5s %5d / %5d" % (g, fc[g], cc[g]))
+        print("   %-5s %5d / %5d / %5d" % (g, fc[g], hc[g], cc[g]))
     print()
     print("   ⭐ 겹치는 것 — 확정 갈래가 둘 이상인 턴 %d" % sum(1 for r in rows if "," in r[1]))
 
