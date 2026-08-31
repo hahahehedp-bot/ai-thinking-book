@@ -5,12 +5,14 @@
 1_Creative/AI Thinking/📗v2/🗂️자료 - 프롤로그 공포.md	일반	27822	6	V141 V147 V150 V151 V152 V158
 4_Entry/backup/AI/🌳자의식의 심연과 ASI의 불가능성.md	나무	4808	6	V301 V306 V307 V308 V309 V310
 4_Entry/backup/AI/🌳특이점은 가능한가- 논점 정리.md	나무	5175	5	V311 V312 V313 V314 V315
+4_Entry/backup/AI/📺인공지능이 아무리 발전해도 대체될 수 없는 뇌를 만드는 방법.md	외부	4296	5	V322 V323 V324 V325 V326
 1_Creative/Triple Brain/🤖Gemini와의 대화.md	대화	88835	4	V227 V240 V245 V246
 1_Creative/Triple Brain/🧭Triple Brain White Paper.md	지도	26451	4	V189 V190 V191 V192
 1_Creative/🌱hotbed/Future Code ABC/생각 던지기/🌳생각 던지기 (Thought Casting).md	나무	13555	4	V288 V289 V290 V300
 1_Creative/Triple Brain/🌳지식 생성은 학습이 아니라 편향에서 시작한다.md	나무	8679	4	V159 V160 V161 V162
 4_Entry/backup/AI/🌳AI 특이점에 대한 회의론.md	나무	7603	3	V316 V317 V318
 1_Creative/Triple Brain/🧭트리플 브레인 1편 - 왜 우리는 세 개의 뇌가 필요한가.md	지도	7555	3	V219 V220 V221
+4_Entry/backup/AI/📰프롬프트를 넘어 컨텍스트로.md	외부	7550	3	V319 V320 V321
 1_Creative/🌱hotbed/Future Code ABC/생각 던지기/🌳생각_던지기_철학_정리_v_1.md	나무	6037	3	V296 V298 V299
 1_Creative/🌱hotbed/Future Code ABC/core/철학/3.AI 주권과 창발성에 대한 선언.md	일반	4980	3	V285 V286 V287
 1_Creative/🌱hotbed/Future Code ABC/생각 던지기/🌳AI 협업 교육의 본질- 생산성을 넘어 창의성으로.md	나무	4855	3	V294 V295 V297
@@ -38,7 +40,7 @@
 1_Creative/AI Thinking/_발화/🗣️AI본질.md	발화	263028	0	
 1_Creative/🐣nest/🕊️두 구원자 이야기/46_시니어 타깃 전략 고민.md	일반	257972	0	
 1_Creative/AI Thinking/_발화/🗣️맥락.md	발화	217838	0	
-1_Creative/AI Thinking/📗v2/🧭논지 ATMS.md	지도	187694	0	
+1_Creative/AI Thinking/📗v2/🧭논지 ATMS.md	지도	192766	0	
 1_Creative/AI Thinking/_발화/🗣️도구.md	발화	187529	0	
 1_Creative/AI Thinking/29_부록 C - 오류와 충돌 장부.md	일반	180601	0	
 1_Creative/AI Thinking/_발화/🗣️원고 작업 세션.md	발화	177218	0	
@@ -601,7 +603,6 @@
 1_Creative/AI Thinking Lab/HADa/worklog/HAT-01-04-03_Thought_Throwing_Full_Video_Worker_Report.md	일반	7579	0	
 1_Creative/Triple Brain/🤖`memory` 도구 (지식 그래프) 관리 원칙 제안.md	대화	7572	0	
 1_Creative/AI Thinking Lab/HADa/philosophy/HADa_Decision_Log.md	일반	7555	0	
-4_Entry/backup/AI/📰프롬프트를 넘어 컨텍스트로.md	외부	7550	0	
 1_Creative/AI Thinking Lab/HADa/review/02-5-01_HADa_Danger_Tone_Boundary_Validator_Review.md	일반	7549	0	
 1_Creative/AI Thinking Lab/HADa/worklog/14-02_Book_Club_Operator_Private_Handoff_Protocol_Worker_Report.md	일반	7545	0	
 1_Creative/AI Thinking Lab/HADa/review/02-5-01_HADa_Context_Chip_Multi_Focus_Validator_Review.md	일반	7535	0	
@@ -1264,7 +1265,6 @@ CLAUDE.md	일반	6168	0
 1_Creative/AI Thinking Lab/HADa/review/15e-b-03_Book_Club_E2_B1_Status_Sync_Validator_Review.md	일반	4320	0	
 1_Creative/AI Thinking Lab/HADa/worklog/02-5-01_HADa_Trust_Surface_Contract_Module_Worker_Report.md	일반	4315	0	
 1_Creative/AI Thinking Lab/HADa/worklog/01-1-12_HADa_Core_Kernel_Runtime_Completion_Worker_Report.md	일반	4314	0	
-4_Entry/backup/AI/📺인공지능이 아무리 발전해도 대체될 수 없는 뇌를 만드는 방법.md	외부	4296	0	
 1_Creative/AI Thinking Lab/HADa/review/archive/legacy-numbered-reviews/05-3_HADa_Logical_Review_Report_v5_3.md	일반	4287	0	
 1_Creative/AI Thinking Lab/HADa/worklog/15-29_Book_Club_Blank_Initialize_Status_Alignment_Worker_Report.md	일반	4287	0	
 1_Creative/AI Thinking Lab/HADa/worklog/02-5-01_HADa_Permission_Stop_Condition_Contract_Module_Worker_Report.md	일반	4281	0	
