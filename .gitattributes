@@ -1,0 +1,24 @@
+# 🔴 줄바꿈은 저장소 안에서 LF 하나로 맞춘다.
+#
+#    ⚠️ 왜 넣었나 — 2026-09-07 에 실제로 겪었다.
+#    편집 스크립트가 윈도우 파이썬에서 io.open(path,'w') 로 쓰면
+#    \n 이 \r\n 으로 옮겨 적힌다.  글자를 한 자도 안 바꾸고
+#    파일 전체가 다시 쓰인 것으로 보인다.
+#    열 줄 고친 커밋이 1,130 줄 차이로 남았다.
+#
+#    ⭐ 여기서 맞추면 어떤 도구가 무엇으로 쓰든 커밋 시점에 LF 가 된다.
+
+* text=auto eol=lf
+
+# 이진 파일은 건드리지 않는다 — 손대면 깨진다
+*.epub  binary
+*.jpg   binary
+*.jpeg  binary
+*.png   binary
+*.gif   binary
+*.pdf   binary
+*.ttf   binary
+*.otf   binary
+*.woff  binary
+*.woff2 binary
+*.zip   binary
