@@ -1,11 +1,11 @@
 import glob,re,os
-S="/home/user/upload/"
+S="/home/user/r5/"
 files=sorted(glob.glob(S+"[0-9][0-9]_*.md"))
-order=[f for f in files if os.path.basename(f).startswith("19_")]+[f for f in files if not os.path.basename(f).startswith("19_")]
+order=files
 def cid(name):
     m=re.match(r"(\d+)장",name)
     if m: return "ch"+m.group(1)
-    return {"프롤로그":"prologue","에필로그":"epilogue","일러두기":"notes"}.get(name)
+    return {"프롤로그":"prologue","에필로그":"epilogue","일러두기":"notes","여는 장":"opening","이 책이 만들어진 방식":"making","A4 한 장":"onepage"}.get(name)
 out=[];lastpart=None;pn=0
 for f in order:
     t=open(f,encoding="utf-8").read()
@@ -17,6 +17,7 @@ for f in order:
     lastpart=part
     h=re.search(r"^# (.+)$",body,re.M)
     key=h.group(1).split(" — ")[0].strip()
+    if key=="책 끝에": key=h.group(1).split(" — ")[1].strip()
     body=body.replace(h.group(0),f"{h.group(0)} {{#{cid(key)}}}",1)
     def link(m):
         n=m.group(1); c=cid(n)
