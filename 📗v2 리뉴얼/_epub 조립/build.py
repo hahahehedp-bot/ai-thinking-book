@@ -1,5 +1,5 @@
 import glob,re,os
-S="/home/user/r5/"
+S="/home/user/r6/"
 files=sorted(glob.glob(S+"[0-9][0-9]_*.md"))
 order=files
 def cid(name):
