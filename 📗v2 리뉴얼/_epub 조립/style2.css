@@ -1,0 +1,24 @@
+body{line-height:1.75;word-break:keep-all;overflow-wrap:break-word;margin:0 5%;}
+h1{margin-top:2em;line-height:1.4;page-break-before:always;}
+h1.part{text-align:center;margin-top:35%;}
+h2{margin-top:1.8em;line-height:1.4;}
+p{margin:0.9em 0;text-align:left;}
+/* 인용 기본(댓글 등) */
+blockquote{margin:1.4em 0;padding:.75em 1.1em;border-left:5px solid #999;background:rgba(128,128,128,.14);border-radius:0 3px 3px 0;}
+blockquote p{margin:0.4em 0;}
+/* 저자(여름)의 말: 호박색 */
+.speaker blockquote{border-left:5px solid #b8831f;background:rgba(184,131,31,.22);font-weight:700;}
+.speaker blockquote strong{color:#d99a2b;}
+.speaker blockquote::before{content:"여름";display:block;font-size:.72em;letter-spacing:.12em;opacity:.62;color:#d99a2b;margin-bottom:.45em;font-weight:700;}
+/* 잼마의 말: 청록색 */
+.listener blockquote{border-left:5px solid #2f7d86;background:rgba(47,125,134,.26);font-weight:400;}
+.listener blockquote strong{color:#5cc3cf;}
+.listener blockquote::before{content:"잼마";display:block;font-size:.72em;letter-spacing:.12em;opacity:.62;color:#5cc3cf;margin-bottom:.45em;font-weight:700;}
+sub{font-size:.78em;opacity:.7;vertical-align:baseline;font-weight:400;}
+code{font-size:0.9em;}
+table{border-collapse:collapse;width:100%;font-size:0.85em;margin:1em 0;}
+th,td{border:1px solid #aaa;padding:0.4em;vertical-align:top;text-align:left;}
+th{background:rgba(128,128,128,.18);}
+p.srclink, a.srclink{font-size:.85em;opacity:.8;}
+/* 용어 풀이에 실린 낱말 */
+u.term{text-decoration:none;border-bottom:1px dotted currentColor;}
