@@ -253,11 +253,11 @@ AI가 가져올 나쁜 미래라고 하면 사람들은 대개 혼란을 떠올�
 
 | 무엇을 받치나 | 출처 | 확인 |
 | :-- | :-- | :-- |
-| AI가 일을 대신하는 직업에서 젊은 노동자의 고용이 줄고, 거드는 직업에서는 유지된다 | Erik Brynjolfsson · Bharat Chandar · Ruyu Chen, 「Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence」, 스탠퍼드 디지털경제연구소, 2025 (2026-08 개정) | 기자가 확인 2026-12-14 (연구소 요약 쪽). 연구진은 인과 추정이 아니라고 밝혔다 |
-| AI의 도움은 한 사람의 글을 낫게 하고 여럿의 글을 비슷하게 만든다 | Anil R. Doshi · Oliver P. Hauser, 「Generative AI enhances individual creativity but reduces the collective diversity of novel content」, 『Science Advances』 10(28), 2024 | 기자가 확인 2026-12-14 |
-| AI가 자기가 만든 자료로 거듭 배우면 드문 것부터 사라진다 (모델 붕괴) | Ilia Shumailov 외, 「AI models collapse when trained on recursively generated data」, 『Nature』 631, 755–759, 2024 | 기자가 확인 2026-12-14 (에든버러대학 저장소의 논문 초록) |
-| 국민배당금 제안 (2026-05-11 페이스북 글) | 김용범 청와대 정책실장. 머니투데이 2026-05-12 보도 | 기자가 확인 2026-12-14 |
-| 「AI 접근은 기본권」, 최소한의 컴퓨팅 보장 | 김용범 청와대 정책실장. 경향신문 2026-07-21 보도 | 기자가 확인 2026-12-14 |
+| AI가 일을 대신하는 직업에서 젊은 노동자의 고용이 줄고, 거드는 직업에서는 유지된다 | Erik Brynjolfsson · Bharat Chandar · Ruyu Chen, [「Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence」](https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/), 스탠퍼드 디지털경제연구소, 2025 (2026-08 개정) | 기자가 확인 2026-12-14 (연구소 요약 쪽). 연구진은 인과 추정이 아니라고 밝혔다 |
+| AI의 도움은 한 사람의 글을 낫게 하고 여럿의 글을 비슷하게 만든다 | Anil R. Doshi · Oliver P. Hauser, [「Generative AI enhances individual creativity but reduces the collective diversity of novel content」](https://doi.org/10.1126/sciadv.adn5290), 『Science Advances』 10(28), 2024 | 기자가 확인 2026-12-14 |
+| AI가 자기가 만든 자료로 거듭 배우면 드문 것부터 사라진다 (모델 붕괴) | Ilia Shumailov 외, [「AI models collapse when trained on recursively generated data」](https://doi.org/10.1038/s41586-024-07566-y), 『Nature』 631, 755–759, 2024 | 기자가 확인 2026-12-14 (에든버러대학 저장소의 논문 초록) |
+| 국민배당금 제안 (2026-05-11 페이스북 글) | 김용범 청와대 정책실장. [머니투데이 2026-05-12 보도](https://www.mt.co.kr/politics/2026/05/12/2026051209164116898) | 기자가 확인 2026-12-14 |
+| 「AI 접근은 기본권」, 최소한의 컴퓨팅 보장 | 김용범 청와대 정책실장. [경향신문 2026-07-21 보도](https://www.khan.co.kr/article/202607211037001/) | 기자가 확인 2026-12-14 |
 | 리워야단 | 저자의 비유. 「욥기」 41장, 「잠언」 27장 20절, 「하박국」 2장 5절, 토머스 홉스 『리바이어던』(1651) | 욥기 41장에는 삼킨다는 묘사가 없어 서술에서 짚었다. 성경 구절과 홉스는 널리 알려진 내용으로 적었고, 이번에 판본을 펴서 대조하지는 않았다 |
 | 헬레니즘과 문명의 섞임 | 알렉산드로스의 원정 뒤 그리스와 오리엔트 문화가 섞였다는 역사학의 통설 | 이번에 따로 확인하지 않았다 |
 | 사람들은 AI가 만든 결과물을 달가워하지 않는다 | 저자의 관찰 (`S029-T007`, `S024-T009`) | 저자가 본 것을 적었다. 조사한 수치가 아니다 |
@@ -474,18 +474,18 @@ AI가 사람의 글 없이 스스로 배워 이 한계를 넘을 수 있느냐�
 
 | 무엇을 받치나 | 출처 | 확인 |
 | :-- | :-- | :-- |
-| 언어 모델은 다음 낱말을 맞히도록 배우고, 글 자체가 정답지다. 온도와 top-p의 뜻, 정확함과 다채로움의 맞바꿈 | Daniel Jurafsky · James H. Martin, 『Speech and Language Processing』 3판 초고, 7장 「Transformers and Pretraining」, 2026년 8월판 | 기자가 확인 2026-12-14 |
-| 트랜스포머 구조 | Ashish Vaswani 외, 「Attention Is All You Need」, 2017 | 널리 알려진 논문. 이번에 다시 읽지는 않았다 |
-| 모델들의 답은 사람들의 답보다 서로 더 비슷하다 (거리 0.459 대 0.738, 사람 102명) | Emily Wenger · Yoed Kenett, 「We're Different, We're the Same: Creative Homogeneity Across LLMs」, arXiv 2501.19361, 2025 | 기자가 확인 2026-12-14. 심사 전 논문이고, 연구진이 적은 한계를 본문에 옮겼다 |
-| 규모를 키우면 예측 벌점이 법칙대로 줄고, 구조의 세부는 영향이 작다 | Jared Kaplan 외, 「Scaling Laws for Neural Language Models」, arXiv 2001.08361, 2020 | 기자가 확인 2026-12-14 (초록) |
-| 정렬은 사람의 평가로 모델을 길들이는 단계다. 13억 개짜리가 1750억 개짜리보다 좋은 평가를 받았다 | Long Ouyang 외, 「Training language models to follow instructions with human feedback」, arXiv 2203.02155, 2022 | 기자가 확인 2026-12-14 (초록) |
-| 정렬을 거친 모델과 함께 쓴 글만 서로 비슷해졌다 (38명, 300편) | Vishakh Padmakumar · He He, 「Does Writing with Language Models Reduce Content Diversity?」, ICLR 2024 | 기자가 확인 2026-12-14. 정렬이 원인이라는 것은 연구진의 해석이고 따로 떼어 검증한 것은 아니다 |
-| 온도를 올리면 새로움이 조금 늘고 앞뒤 맞음이 그만큼 준다 | Max Peeperkorn · Tom Kouwenhoven · Dan Brown · Anna Jordanous, 「Is Temperature the Creativity Parameter of Large Language Models?」, arXiv 2405.00492, 2024 | 기자가 확인 2026-12-14. 모델 하나, 평가자 36명의 작은 실험이다. 저자의 말과 조금 어긋나는 결과를 본문에 같이 적었다 |
-| 1000점 이하 기보로 배운 모델이 낮은 온도에서 1500점쯤을 냈고, 1500점 이하 기보로는 넘지 못했다 | Edwin Zhang 외, 「Transcendence: Generative Models Can Outperform The Experts That Train Them」, arXiv 2406.11741, 2024 | 기자가 확인 2026-12-14. 저자의 주장에 불리한 근거로 실었다. 논문 안에서 1000점 모델의 도달 점수를 1450쯤으로 적은 곳도 있다 |
-| 사람의 기보 없이 자기 대국만으로 사람을 넘은 바둑 프로그램 | DeepMind, 「AlphaGo Zero: Starting from scratch」, 2017-10-18 | 기자가 확인 2026-12-14 (발표문). 네이처 논문 본문은 읽지 않았다. 자세한 것은 5장에 적었다 |
-| 허깅 페이스의 공개 모델이 2025년에 2백만 개를 넘었다 | Hugging Face, 「State of Open Source on Hugging Face: Spring 2026」, 2026-03-17 | 기자가 확인 2026-12-14. 파생 모델의 비율은 글에 없다 |
+| 언어 모델은 다음 낱말을 맞히도록 배우고, 글 자체가 정답지다. 온도와 top-p의 뜻, 정확함과 다채로움의 맞바꿈 | Daniel Jurafsky · James H. Martin, [『Speech and Language Processing』](https://web.stanford.edu/~jurafsky/slp3/) 3판 초고, 7장 [「Transformers and Pretraining」](https://web.stanford.edu/~jurafsky/slp3/7.pdf), 2026년 8월판 | 기자가 확인 2026-12-14 |
+| 트랜스포머 구조 | Ashish Vaswani 외, [「Attention Is All You Need」](https://arxiv.org/abs/1706.03762), 2017 | 널리 알려진 논문. 이번에 다시 읽지는 않았다 |
+| 모델들의 답은 사람들의 답보다 서로 더 비슷하다 (거리 0.459 대 0.738, 사람 102명) | Emily Wenger · Yoed Kenett, [「We're Different, We're the Same: Creative Homogeneity Across LLMs」](https://arxiv.org/abs/2501.19361), arXiv 2501.19361, 2025 | 기자가 확인 2026-12-14. 심사 전 논문이고, 연구진이 적은 한계를 본문에 옮겼다 |
+| 규모를 키우면 예측 벌점이 법칙대로 줄고, 구조의 세부는 영향이 작다 | Jared Kaplan 외, [「Scaling Laws for Neural Language Models」](https://arxiv.org/abs/2001.08361), arXiv 2001.08361, 2020 | 기자가 확인 2026-12-14 (초록) |
+| 정렬은 사람의 평가로 모델을 길들이는 단계다. 13억 개짜리가 1750억 개짜리보다 좋은 평가를 받았다 | Long Ouyang 외, [「Training language models to follow instructions with human feedback」](https://arxiv.org/abs/2203.02155), arXiv 2203.02155, 2022 | 기자가 확인 2026-12-14 (초록) |
+| 정렬을 거친 모델과 함께 쓴 글만 서로 비슷해졌다 (38명, 300편) | Vishakh Padmakumar · He He, [「Does Writing with Language Models Reduce Content Diversity?」](https://proceedings.iclr.cc/paper_files/paper/2024/hash/02dec8877fb7c6aa9a79f81661baca7c-Abstract-Conference.html), ICLR 2024 | 기자가 확인 2026-12-14. 정렬이 원인이라는 것은 연구진의 해석이고 따로 떼어 검증한 것은 아니다 |
+| 온도를 올리면 새로움이 조금 늘고 앞뒤 맞음이 그만큼 준다 | Max Peeperkorn · Tom Kouwenhoven · Dan Brown · Anna Jordanous, [「Is Temperature the Creativity Parameter of Large Language Models?」](https://arxiv.org/abs/2405.00492), arXiv 2405.00492, 2024 | 기자가 확인 2026-12-14. 모델 하나, 평가자 36명의 작은 실험이다. 저자의 말과 조금 어긋나는 결과를 본문에 같이 적었다 |
+| 1000점 이하 기보로 배운 모델이 낮은 온도에서 1500점쯤을 냈고, 1500점 이하 기보로는 넘지 못했다 | Edwin Zhang 외, [「Transcendence: Generative Models Can Outperform The Experts That Train Them」](https://arxiv.org/abs/2406.11741), arXiv 2406.11741, 2024 | 기자가 확인 2026-12-14. 저자의 주장에 불리한 근거로 실었다. 논문 안에서 1000점 모델의 도달 점수를 1450쯤으로 적은 곳도 있다 |
+| 사람의 기보 없이 자기 대국만으로 사람을 넘은 바둑 프로그램 | DeepMind, [「AlphaGo Zero: Starting from scratch」](https://deepmind.google/blog/alphago-zero-starting-from-scratch/), 2017-10-18 | 기자가 확인 2026-12-14 (발표문). 네이처 논문 본문은 읽지 않았다. 자세한 것은 5장에 적었다 |
+| 허깅 페이스의 공개 모델이 2025년에 2백만 개를 넘었다 | Hugging Face, [「State of Open Source on Hugging Face: Spring 2026」](https://huggingface.co/blog/huggingface/state-of-os-hf-spring-2026), 2026-03-17 | 기자가 확인 2026-12-14. 파생 모델의 비율은 글에 없다 |
 | 의지가 없어도 잘못 정한 목표나 악용으로 위험할 수 있다는 견해 | AI 안전 분야에서 널리 알려진 논점 | 이번에 출처를 읽지 않았다 |
-| 「인공지능」이라는 이름과 다트머스 모임의 목표 | 다트머스대학, 「Artificial Intelligence (AI) Coined at Dartmouth」 소개 글 | 기자가 확인 2026-12-14. 제안서 원문은 열지 못해 대학 소개 글에 인용된 구절만 옮겼다 |
+| 「인공지능」이라는 이름과 다트머스 모임의 목표 | 다트머스대학, 「Artificial Intelligence (AI) [Coined at Dartmouth](https://home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth)」 소개 글 | 기자가 확인 2026-12-14. 제안서 원문은 열지 못해 대학 소개 글에 인용된 구절만 옮겼다 |
 
 | 사람은 사람을 저장 장치처럼 쓰지 않고 자기 이야기를 하는 상대로 삼는다. 듣는 사람이 드물다 | 저자가 이 판을 읽고 덧붙인 말 (2026-12-14) | 저자의 말을 서술로 옮겼다. 저자의 견해이고 조사로 확인한 것은 아니다 |
 
@@ -664,13 +664,13 @@ AI에 관한 이야기는 대개 여기서 「그러니 AI의 편향을 고쳐�
 
 | 무엇을 받치나 | 출처 | 확인 |
 | :-- | :-- | :-- |
-| 정렬의 절차(모범 답으로 다듬기, 순위로 채점 모델 만들기, 채점 모델로 다시 조정). 평가자는 선발한 계약직 40명쯤, 평가자끼리 일치율 72.6%, 맞추는 대상은 「특정한 사람들의 선호」라는 논문 자신의 한계 서술 | Long Ouyang 외, 「Training language models to follow instructions with human feedback」, NeurIPS 2022 | 기자가 확인 2026-12-14 (공개본. 뒤쪽 일부는 읽지 못했다) |
-| 모델이 만든 글로 다음 모델을 거듭 학습시키면 드문 것부터 사라지고 분포가 좁아진다. 건축 글이 산토끼 목록이 된 예, 초기·후기 붕괴, 세 가지 오차, 사람 글 10%를 섞으면 성능이 조금만 떨어진다는 결과 | Ilia Shumailov 외, 「AI models collapse when trained on recursively generated data」, 『Nature』 631, 755–759쪽, 2024 | 기자가 확인 2026-12-14 (에든버러대학 저장소의 논문 전문). 뒤에 저자 정정문이 따로 나왔는데 그 내용은 읽지 않았다 |
-| 사람이 쓴 원래 글을 버리지 않고 쌓아 가면 붕괴를 피한다 (논지를 제한하는 근거) | Matthias Gerstgrasser 외, 「Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data」, arXiv, 2024 | 기자가 확인 2026-12-14 (초록만 읽었다) |
+| 정렬의 절차(모범 답으로 다듬기, 순위로 채점 모델 만들기, 채점 모델로 다시 조정). 평가자는 선발한 계약직 40명쯤, 평가자끼리 일치율 72.6%, 맞추는 대상은 「특정한 사람들의 선호」라는 논문 자신의 한계 서술 | Long Ouyang 외, [「Training language models to follow instructions with human feedback」](https://arxiv.org/abs/2203.02155), NeurIPS 2022 | 기자가 확인 2026-12-14 (공개본. 뒤쪽 일부는 읽지 못했다) |
+| 모델이 만든 글로 다음 모델을 거듭 학습시키면 드문 것부터 사라지고 분포가 좁아진다. 건축 글이 산토끼 목록이 된 예, 초기·후기 붕괴, 세 가지 오차, 사람 글 10%를 섞으면 성능이 조금만 떨어진다는 결과 | Ilia Shumailov 외, [「AI models collapse when trained on recursively generated data」](https://doi.org/10.1038/s41586-024-07566-y), 『Nature』 631, 755–759쪽, 2024 | 기자가 확인 2026-12-14 (에든버러대학 저장소의 논문 전문). 뒤에 저자 정정문이 따로 나왔는데 그 내용은 읽지 않았다 |
+| 사람이 쓴 원래 글을 버리지 않고 쌓아 가면 붕괴를 피한다 (논지를 제한하는 근거) | Matthias Gerstgrasser 외, [「Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data」](https://arxiv.org/abs/2404.01413), arXiv, 2024 | 기자가 확인 2026-12-14 (초록만 읽었다) |
 | 폴라로이드의 실패는 기술 부족보다 경영진의 믿음(필름에서 돈을 버는 사업 방식) 때문이었다 | Mary Tripsas · Giovanni Gavetti, 「Capabilities, cognition, and inertia: evidence from digital imaging」, 『Strategic Management Journal』 21(10–11), 1147–1161쪽, 2000 | 기자가 확인 2026-12-14 (초록 요약과 이 논문을 다룬 MIT 강의 자료. 논문 전문은 읽지 못했다) |
-| 폴라로이드의 연혁(1937년 창업, 1948년 즉석카메라, 1981년 전자 영상 조직, 1989년 연구개발비의 42%, 2001년 10월 파산 신청)과 디카밀로의 회고 | Andrea Nagy Smith, 「What Was Polaroid Thinking?」, Yale Insights, 2009 | 기자가 확인 2026-12-14 |
-| 코닥의 새슨이 1975년 12월 디지털카메라 시제품을 만들었다. 코닥은 2012년 1월 파산 보호를 신청했다 | PetaPixel, 「How Steve Sasson Invented the Digital Camera」. IPWatchdog, 「The Rise and Fall of the Company that Invented Digital Cameras」, 2014 | 기자가 확인 2026-12-14 (언론 기사 수준의 자료다) |
-| AI의 도움을 받은 글은 서로 비슷해진다 | Doshi · Hauser, 『Science Advances』, 2024. [16장](#ch16)의 근거와 출처에 자세히 적었다 | 이 장을 쓰면서 다시 읽지는 않았다 |
+| 폴라로이드의 연혁(1937년 창업, 1948년 즉석카메라, 1981년 전자 영상 조직, 1989년 연구개발비의 42%, 2001년 10월 파산 신청)과 디카밀로의 회고 | Andrea Nagy Smith, [「What Was Polaroid Thinking?」](https://insights.som.yale.edu/insights/what-was-polaroid-thinking), Yale Insights, 2009 | 기자가 확인 2026-12-14 |
+| 코닥의 새슨이 1975년 12월 디지털카메라 시제품을 만들었다. 코닥은 2012년 1월 파산 보호를 신청했다 | PetaPixel, [「How Steve Sasson Invented the Digital Camera」](https://petapixel.com/how-steve-sasson-invented-the-digital-camera/). IPWatchdog, [「The Rise and Fall of the Company that Invented Digital Cameras」](https://ipwatchdog.com/2014/11/01/the-rise-and-fall-of-the-company-that-invented-digital-cameras/), 2014 | 기자가 확인 2026-12-14 (언론 기사 수준의 자료다) |
+| AI의 도움을 받은 글은 서로 비슷해진다 | Doshi · Hauser, [『Science Advances』](https://doi.org/10.1126/sciadv.adn5290), 2024. [16장](#ch16)의 근거와 출처에 자세히 적었다 | 이 장을 쓰면서 다시 읽지는 않았다 |
 | 「둘 다 중요하다」는 답에 정렬이 작용한다는 설명 | 기자의 추론 | 확인한 실험이 없다 |
 | 천동설이 천 년 넘게 통설이었다 | 과학사의 통설 | 이번에 따로 확인하지 않았다 |
 
@@ -858,20 +858,20 @@ AI가 편향을 갖지 못한다면 편향을 가진 쪽은 사람뿐이다. 그
 
 | 무엇을 받치나 | 출처 | 확인 |
 | :-- | :-- | :-- |
-| 글에 든 치우침은 그 글을 배운 기계로 옮겨 간다 (통계적 편향) | Aylin Caliskan · Joanna J. Bryson · Arvind Narayanan, 「Semantics derived automatically from language corpora contain human-like biases」, 『Science』, 2017 | 기자가 확인 2026-12-14 (초록) |
-| 생각이 같은 사람끼리 이야기하면 더 한쪽으로 쏠린다 | Cass R. Sunstein, 「The Law of Group Polarization」, 2002 등 | 널리 알려진 개념. 이번에 원문을 읽지는 않았다 |
-| AI와 대화하면 치우친 믿음이 줄 수 있다 (음모론 믿음 약 20% 감소, 두 달 지속) | Thomas Costello · Gordon Pennycook · David Rand, 「Durably reducing conspiracy beliefs through dialogues with AI」, 『Science』, 2024 | 기자가 확인 2026-12-14 (코넬대학 발표문). 논문 본문은 읽지 않았다 |
-| 논지에 불리한 근거: AI는 사용자의 의견에 맞춰 평과 답을 바꾼다. 사람들이 자기 믿음과 맞는 답을 더 좋게 고른다 | Mrinank Sharma 외, 「Towards Understanding Sycophancy in Language Models」, arXiv 2310.13548, 2023 | 기자가 확인 2026-12-14. 논문 끝의 부록 일부는 읽지 못했다 |
-| 논지에 불리한 근거: AI는 사람보다 50%쯤 더 자주 사용자의 행동을 옳다고 하고, 그런 AI와 이야기한 사람은 확신이 커진다 | Myra Cheng 외, 「Sycophantic AI Decreases Prosocial Intentions and Promotes Dependence」, arXiv 2510.01395, 2025 | 기자가 확인 2026-12-14. 심사 전 공개 원고로 읽었다. 본문에는 47%라는 수치도 함께 나온다 |
-| 똑같은 물건을 누구나 팔 수 있으면 값을 정할 힘이 없고 이익은 0으로 간다 | Steven A. Greenlaw · David Shapiro · Daniel MacDonald, 『Principles of Economics 3e』 8장, OpenStax, 2022 | 기자가 확인 2026-12-14 |
+| 글에 든 치우침은 그 글을 배운 기계로 옮겨 간다 (통계적 편향) | Aylin Caliskan · Joanna J. Bryson · Arvind Narayanan, [「Semantics derived automatically from language corpora contain human-like biases」](https://doi.org/10.1126/science.aal4230), 『Science』, 2017 | 기자가 확인 2026-12-14 (초록) |
+| 생각이 같은 사람끼리 이야기하면 더 한쪽으로 쏠린다 | Cass R. Sunstein, [「The Law of Group Polarization」](https://doi.org/10.1111/1467-9760.00148), 2002 등 | 널리 알려진 개념. 이번에 원문을 읽지는 않았다 |
+| AI와 대화하면 치우친 믿음이 줄 수 있다 (음모론 믿음 약 20% 감소, 두 달 지속) | Thomas Costello · Gordon Pennycook · David Rand, [「Durably reducing conspiracy beliefs through dialogues with AI」](https://www.science.org/doi/10.1126/science.adq1814), 『Science』, 2024 | 기자가 확인 2026-12-14 (코넬대학 발표문). 논문 본문은 읽지 않았다 |
+| 논지에 불리한 근거: AI는 사용자의 의견에 맞춰 평과 답을 바꾼다. 사람들이 자기 믿음과 맞는 답을 더 좋게 고른다 | Mrinank Sharma 외, [「Towards Understanding Sycophancy in Language Models」](https://arxiv.org/abs/2310.13548), arXiv 2310.13548, 2023 | 기자가 확인 2026-12-14. 논문 끝의 부록 일부는 읽지 못했다 |
+| 논지에 불리한 근거: AI는 사람보다 50%쯤 더 자주 사용자의 행동을 옳다고 하고, 그런 AI와 이야기한 사람은 확신이 커진다 | Myra Cheng 외, [「Sycophantic AI Decreases Prosocial Intentions and Promotes Dependence」](https://arxiv.org/abs/2510.01395), arXiv 2510.01395, 2025 | 기자가 확인 2026-12-14. 심사 전 공개 원고로 읽었다. 본문에는 47%라는 수치도 함께 나온다 |
+| 똑같은 물건을 누구나 팔 수 있으면 값을 정할 힘이 없고 이익은 0으로 간다 | Steven A. Greenlaw · David Shapiro · Daniel MacDonald, [『Principles of Economics 3e』](https://openstax.org/books/principles-economics-3e/pages/8-introduction-to-perfect-competition) 8장, OpenStax, 2022 | 기자가 확인 2026-12-14 |
 | 쓸모가 커도 흔하면 값이 낮다 (물과 다이아몬드) | Adam Smith, 『국부론』, 1776. 한계효용에 따른 풀이는 뒷날의 경제학 | 기자가 확인 2026-12-14 (백과사전에 실린 인용문). 『국부론』 원문을 읽지는 않았다 |
-| AI로 쓴 원고가 쏟아져 잡지가 투고 접수를 닫았다 | 『Fortune』 2023년 2월 22일 기사, 『클라크스월드』 편집장 닐 클라크의 말 | 기자가 확인 2026-12-14. 달마다 몇 건이었는지는 확인하지 못해 쓰지 않았다 |
-| 아마존 자가출판의 하루 세 권 제한 | 미국 작가조합(Authors Guild) 공지, 2023년 9월 | 기자가 확인 2026-12-14 |
-| 손웅정의 기본기 훈련과 슈팅을 시작한 때 | 위키트리 기사(손웅정의 방송 발언을 옮김) | 기자가 확인 2026-12-14. 옮긴 기사만 읽었고 방송은 보지 못했다 |
+| AI로 쓴 원고가 쏟아져 잡지가 투고 접수를 닫았다 | [『Fortune』 2023년 2월 22일 기사](https://fortune.com/2023/02/22/flood-chatgpt-ai-generated-content-science-fiction-writing-clarkesworld-stops-submissions/), 『클라크스월드』 편집장 닐 클라크의 말 | 기자가 확인 2026-12-14. 달마다 몇 건이었는지는 확인하지 못해 쓰지 않았다 |
+| 아마존 자가출판의 하루 세 권 제한 | [미국 작가조합](https://authorsguild.org/news/amazon-adds-to-kdp-generative-ai-policy-caps-daily-self-publishing-uploads/)(Authors Guild) 공지, 2023년 9월 | 기자가 확인 2026-12-14 |
+| 손웅정의 기본기 훈련과 슈팅을 시작한 때 | [위키트리 기사](https://www.wikitree.co.kr/articles/1143444)(손웅정의 방송 발언을 옮김) | 기자가 확인 2026-12-14. 옮긴 기사만 읽었고 방송은 보지 못했다 |
 | 생각 없이 뽑은 AI 영상에 사람들이 흥미를 잃었다 | 저자의 관찰 | 확인 못 함. 받칠 통계를 찾지 못했다. AI를 쓴 작품 전체를 두고 한 말이 아니다 |
-| AI가 작곡과 가창을 맡은 노래가 멜론 톱 100의 1위에 올랐다. 가사는 사람이 썼다 | 경향신문, 2026-11-13 | 기자가 확인 2026-12-14 (기사). 저자가 2026-12-14에 든 사례 |
-| 그 노래의 가사와 기획, 전체 방향은 만든 사람이 맡았다 | 엑스포츠뉴스, 2026-10-14 | 기자가 확인 2026-12-14 (기사). 만든 사람이 누구인지는 기사에 나오지 않는다 |
-| AI로 만든 짧은 드라마가 첫 화에 154만 회 넘게 재생됐다. 응답자 49.9%는 AI 콘텐츠가 인위적이고 어색하다고 답했다 | 한국경제, 2026-09-30 (오픈서베이 조사 3,000명을 전함) | 기자가 확인 2026-12-14 (기사). 조사 원문은 읽지 않았다. 드라마의 기획과 대본을 누가 맡았는지는 기사에 자세히 나오지 않는다 |
+| AI가 작곡과 가창을 맡은 노래가 멜론 톱 100의 1위에 올랐다. 가사는 사람이 썼다 | [경향신문, 2026-11-13](https://weekly.khan.co.kr/article/202611132235001) | 기자가 확인 2026-12-14 (기사). 저자가 2026-12-14에 든 사례 |
+| 그 노래의 가사와 기획, 전체 방향은 만든 사람이 맡았다 | [엑스포츠뉴스, 2026-10-14](https://www.xportsnews.com/article/2207292) | 기자가 확인 2026-12-14 (기사). 만든 사람이 누구인지는 기사에 나오지 않는다 |
+| AI로 만든 짧은 드라마가 첫 화에 154만 회 넘게 재생됐다. 응답자 49.9%는 AI 콘텐츠가 인위적이고 어색하다고 답했다 | [한국경제, 2026-09-30](https://www.hankyung.com/article/202609304912H) (오픈서베이 조사 3,000명을 전함) | 기자가 확인 2026-12-14 (기사). 조사 원문은 읽지 않았다. 드라마의 기획과 대본을 누가 맡았는지는 기사에 자세히 나오지 않는다 |
 | 「똑같다면 두 명도 필요 없다」 | 저자의 아버지가 하시던 말씀 | 저자에게서 들은 말이다 |
 | 지성 개입 가설을 둘러싼 다툼 | 저자와 AI의 대화 `S013`, `S034` | 앞선 판의 기자가 적은 것을 옮겼다 |
 
@@ -1106,17 +1106,17 @@ AI의 몫을 다듬는 일로만 본 것은 아니다. 다른 대화에서 저�
 
 | 무엇을 받치나 | 출처 | 확인 |
 | :-- | :-- | :-- |
-| AI를 쓴 컨설턴트는 일을 12% 더 많이, 25% 더 빨리, 40% 높은 품질로 했다. AI가 틀리기 쉬운 과제에서는 정답률이 19%포인트 낮았다. 아이디어의 다양성이 줄었다. 평소 성적이 낮던 쪽이 가장 크게 나아졌다. 일을 나누는 방식과 섞는 방식 | Fabrizio Dell'Acqua 외, 「Navigating the Jagged Technological Frontier」, 하버드 경영대학원 워킹페이퍼, 2023 | 기자가 확인 2026-12-14 (하버드 경영대학원 Working Knowledge의 소개 기사, 2023-11-22. 논문 원문은 읽지 않았다. 이 기사는 참가자를 750명과 758명으로 섞어 적었고 본문은 758명을 따랐다) |
-| 사람과 AI를 묶으면 평균적으로 둘 중 나은 쪽보다 못하다. 사람이 AI보다 잘하는 과제에서는 묶은 쪽이 낫다. 만드는 과제에서는 이득 경향이 있으나 통계로 뚜렷하지 않다 | Michelle Vaccaro · Abdullah Almaatouq · Thomas Malone, 「When combinations of humans and AI are useful: A systematic review and meta-analysis」, 『Nature Human Behaviour』 8(12), 2024 | 기자가 확인 2026-12-14 (논문 전문. 실험 106건, 효과크기 370개) |
-| AI를 쓰면 점수는 오르지만 자기 실력을 높게 어림한다. AI를 잘 안다고 답한 사람일수록 더하다. 대부분 한 번 묻고 받아 적었다 | Daniela Fernandes · Robin Welsch 외, 「AI makes you smarter but none the wiser」, 『Computers in Human Behavior』, 2025 | 기자가 확인 2026-12-14 (알토대학 발표문. 논문 원문은 읽지 않았다) |
-| 브루넬레스키의 원근법 실험은 1420년 무렵이다. 고대에 원근법이 있었는지는 논란이 있고, 있었다 해도 끊겼다. 알베르티가 글로 정리했다 | Smarthistory, 「Linear Perspective: Brunelleschi's Experiment」 | 기자가 확인 2026-12-14. 앞선 판은 「1415년 무렵」「그리스·로마가 알던 것」이라고 적었는데 이 자료에 맞춰 고쳤다 |
-| 피카소는 1897년에 아카데미 규범을 따른 「과학과 자비」를 그려 마드리드 전람회에서 가작을 받았다 | 바르셀로나 피카소 미술관 소장품 해설, 「Science and Charity」 | 기자가 확인 2026-12-14. 피카소가 1881년생이고 입체파가 1907년 무렵 시작되었다는 것은 널리 알려진 사실로 적었고 이번에 따로 확인하지 않았다 |
-| 프롬프트 엔지니어 검색은 2023년 4월이 정점이었다. 연봉 20만 달러 이야기. 「기술이지 직함은 아니다」 | Preston Fore, 「This six-figure role was predicted to be the next big thing—it's already obsolete thanks to AI」, 『Fortune』, 2025-05-07 | 기자가 확인 2026-12-14. 20만 달러는 이 기사가 『월스트리트 저널』을 인용한 수치다 |
-| 기계가 찾은 프롬프트가 사람이 다듬은 것을 앞선다. 그래도 관련 일은 형태를 바꿔 남는다 | Dina Genkina, 「AI Prompt Engineering Is Dead」, 『IEEE Spectrum』, 2024-03-06 | 기자가 확인 2026-12-14 |
-| 심리학에서 편향은 판단의 오류를 가리킨다 | Amos Tversky · Daniel Kahneman, 「Judgment under Uncertainty: Heuristics and Biases」, 『Science』, 1974 | 널리 알려진 연구. 이번에 원문을 다시 읽지는 않았다 |
+| AI를 쓴 컨설턴트는 일을 12% 더 많이, 25% 더 빨리, 40% 높은 품질로 했다. AI가 틀리기 쉬운 과제에서는 정답률이 19%포인트 낮았다. 아이디어의 다양성이 줄었다. 평소 성적이 낮던 쪽이 가장 크게 나아졌다. 일을 나누는 방식과 섞는 방식 | Fabrizio Dell'Acqua 외, [「Navigating the Jagged Technological Frontier」](https://papers.ssrn.com/abstract=4573321), 하버드 경영대학원 워킹페이퍼, 2023 | 기자가 확인 2026-12-14 (하버드 경영대학원 Working Knowledge의 소개 기사, 2023-11-22. 논문 원문은 읽지 않았다. 이 기사는 참가자를 750명과 758명으로 섞어 적었고 본문은 758명을 따랐다) |
+| 사람과 AI를 묶으면 평균적으로 둘 중 나은 쪽보다 못하다. 사람이 AI보다 잘하는 과제에서는 묶은 쪽이 낫다. 만드는 과제에서는 이득 경향이 있으나 통계로 뚜렷하지 않다 | Michelle Vaccaro · Abdullah Almaatouq · Thomas Malone, [「When combinations of humans and AI are useful: A systematic review and meta-analysis」](https://doi.org/10.1038/s41562-024-02024-1), 『Nature Human Behaviour』 8(12), 2024 | 기자가 확인 2026-12-14 (논문 전문. 실험 106건, 효과크기 370개) |
+| AI를 쓰면 점수는 오르지만 자기 실력을 높게 어림한다. AI를 잘 안다고 답한 사람일수록 더하다. 대부분 한 번 묻고 받아 적었다 | Daniela Fernandes · Robin Welsch 외, [「AI makes you smarter but none the wiser」](https://doi.org/10.1016/j.chb.2025.108779), 『Computers in Human Behavior』, 2025 | 기자가 확인 2026-12-14 (알토대학 발표문. 논문 원문은 읽지 않았다) |
+| 브루넬레스키의 원근법 실험은 1420년 무렵이다. 고대에 원근법이 있었는지는 논란이 있고, 있었다 해도 끊겼다. 알베르티가 글로 정리했다 | Smarthistory, [「Linear Perspective: Brunelleschi's Experiment」](https://smarthistory.org/linear-perspective-brunelleschis-experiment/) | 기자가 확인 2026-12-14. 앞선 판은 「1415년 무렵」「그리스·로마가 알던 것」이라고 적었는데 이 자료에 맞춰 고쳤다 |
+| 피카소는 1897년에 아카데미 규범을 따른 「과학과 자비」를 그려 마드리드 전람회에서 가작을 받았다 | 바르셀로나 피카소 미술관 소장품 해설, [「Science and Charity」](https://museupicassobcn.cat/en/collection/artwork/science-and-charity) | 기자가 확인 2026-12-14. 피카소가 1881년생이고 입체파가 1907년 무렵 시작되었다는 것은 널리 알려진 사실로 적었고 이번에 따로 확인하지 않았다 |
+| 프롬프트 엔지니어 검색은 2023년 4월이 정점이었다. 연봉 20만 달러 이야기. 「기술이지 직함은 아니다」 | Preston Fore, [「This six-figure role was predicted to be the next big thing—it's already obsolete thanks to AI」](https://fortune.com/2025/05/07/prompt-engineering-200k-six-figure-role-now-obsolete-thanks-to-ai/), 『Fortune』, 2025-05-07 | 기자가 확인 2026-12-14. 20만 달러는 이 기사가 『월스트리트 저널』을 인용한 수치다 |
+| 기계가 찾은 프롬프트가 사람이 다듬은 것을 앞선다. 그래도 관련 일은 형태를 바꿔 남는다 | Dina Genkina, [「AI Prompt Engineering Is Dead」](https://spectrum.ieee.org/prompt-engineering-is-dead), 『IEEE Spectrum』, 2024-03-06 | 기자가 확인 2026-12-14 |
+| 심리학에서 편향은 판단의 오류를 가리킨다 | Amos Tversky · Daniel Kahneman, [「Judgment under Uncertainty: Heuristics and Biases」](https://doi.org/10.1126/science.185.4157.1124), 『Science』, 1974 | 널리 알려진 연구. 이번에 원문을 다시 읽지는 않았다 |
 | 오즈의 마법사 | L. Frank Baum, 『The Wonderful Wizard of Oz』, 1900 | 널리 알려진 작품. 이번에 다시 확인하지 않았다 |
 | 팔란티어 | 예시로만 썼다 | 해당 없음 |
-| 판단의 어림셈은 쓸모 있지만 체계적이고 예측할 수 있는 오류를 낳는다 | Amos Tversky · Daniel Kahneman, 「Judgment under Uncertainty: Heuristics and Biases」, 『Science』 185, 1974 | 기자가 확인 2026-12-14 (초록) |
+| 판단의 어림셈은 쓸모 있지만 체계적이고 예측할 수 있는 오류를 낳는다 | Amos Tversky · Daniel Kahneman, [「Judgment under Uncertainty: Heuristics and Biases」](https://doi.org/10.1126/science.185.4157.1124), 『Science』 185, 1974 | 기자가 확인 2026-12-14 (초록) |
 | 확증 편향의 정의. 일부러 한쪽 증거를 모으는 것과 달리 대개 자기도 모르게 일어난다 | Raymond S. Nickerson, 「Confirmation Bias: A Ubiquitous Phenomenon in Many Guises」, 『Review of General Psychology』 2(2), 1998 | 기자가 확인 2026-12-14 (논문 앞부분. 이 편향의 쓸모를 다룬 뒷부분은 읽지 못했다) |
 | 치우친 판단이 불확실한 상황에서 더 정확할 수 있다 | Gerd Gigerenzer · Henry Brighton, 「Homo Heuristicus: Why Biased Minds Make Better Inferences」, 『Topics in Cognitive Science』 1(1), 2009 | 기자가 확인 2026-12-14 (초록) |
 
@@ -1299,24 +1299,24 @@ AI를 잘 쓴다는 말이 좋은 답을 빨리 받아 낸다는 뜻이라면, �
 
 | 무엇을 받치나 | 출처 | 확인 |
 | :-- | :-- | :-- |
-| 감정이 빠지면 지능이 멀쩡해도 선택을 하지 못한다 | Antonio Damasio, 『데카르트의 오류(Descartes' Error)』, 1994 | 널리 알려진 내용. 이번에 원문을 다시 읽지는 않았다 |
+| 감정이 빠지면 지능이 멀쩡해도 선택을 하지 못한다 | Antonio Damasio, 『[데카르트의 오류](https://www.penguinrandomhouse.com/books/297609/descartes-error-by-antonio-damasio/9780143036227/)(Descartes' Error)』, 1994 | 널리 알려진 내용. 이번에 원문을 다시 읽지는 않았다 |
 | 웃음은 기대와 어긋나는 데서 난다 (부조화 이론) | 칸트, 쇼펜하우어 이래의 유머 이론 | 널리 알려진 개념. 이번에 원문을 다시 읽지는 않았다 |
-| 어긋남을 만난 뒤 그것을 말이 되게 하는 규칙을 찾았을 때 웃음이 난다 (두 단계 모형) | Jerry M. Suls, 「A Two-Stage Model for the Appreciation of Jokes and Cartoons」, 1972 | 널리 알려진 내용. 이번에 원문을 읽지 않았다 |
+| 어긋남을 만난 뒤 그것을 말이 되게 하는 규칙을 찾았을 때 웃음이 난다 (두 단계 모형) | Jerry M. Suls, [「A Two-Stage Model for the Appreciation of Jokes and Cartoons」](https://doi.org/10.1016/b978-0-12-288950-9.50010-9), 1972 | 널리 알려진 내용. 이번에 원문을 읽지 않았다 |
 | 웃음이 터지려면 관문을 둘 지나야 한다는 저자의 설명 | 저자가 이 판을 읽으며 덧붙인 말 `S100-T001` (2026-12-14) | 이 판을 고치며 나눈 대화에서 그대로 따왔다 |
-| ChatGPT 3.5의 농담이 일반인 105명의 농담보다 웃기다는 평가를 받았고(사람 참가자의 63~87%를 앞섬), 『어니언』 제목과는 뜻있는 차이가 없었다. 저자의 코미디언 내기에 불리한 근거 | Drew Gorenz · Norbert Schwarz, 「How funny is ChatGPT? A comparison of human- and A.I.-produced jokes」, 『PLOS ONE』 19(7), 2024 | 기자가 확인 2026-12-14 |
-| 직업 코미디언 스무 명은 언어 모델의 소재가 밋밋하다고 평했다 | Piotr Mirowski · Juliette Love · Kory Mathewson · Shakir Mohamed, 「A Robot Walks into a Bar: Can Language Models Serve as Creativity Support Tools for Comedy?」, arXiv 사전 공개, 2024 | 기자가 확인 2026-12-14 (초록) |
-| 「거꾸로 가는 인형」 논리의 내력 (지능 폭발) | I. J. Good, 「Speculations Concerning the First Ultraintelligent Machine」, 1965 | 널리 알려진 내용. 이번에 원문을 다시 읽지는 않았다 |
+| ChatGPT 3.5의 농담이 일반인 105명의 농담보다 웃기다는 평가를 받았고(사람 참가자의 63~87%를 앞섬), 『어니언』 제목과는 뜻있는 차이가 없었다. 저자의 코미디언 내기에 불리한 근거 | Drew Gorenz · Norbert Schwarz, [「How funny is ChatGPT? A comparison of human- and A.I.-produced jokes」](https://doi.org/10.1371/journal.pone.0305364), 『PLOS ONE』 19(7), 2024 | 기자가 확인 2026-12-14 |
+| 직업 코미디언 스무 명은 언어 모델의 소재가 밋밋하다고 평했다 | Piotr Mirowski · Juliette Love · Kory Mathewson · Shakir Mohamed, [「A Robot Walks into a Bar: Can Language Models Serve as Creativity Support Tools for Comedy?」](https://arxiv.org/abs/2405.20956), arXiv 사전 공개, 2024 | 기자가 확인 2026-12-14 (초록) |
+| 「거꾸로 가는 인형」 논리의 내력 (지능 폭발) | I. J. Good, [「Speculations Concerning the First Ultraintelligent Machine」](https://vtechworks.lib.vt.edu/items/5085379d-b24c-424e-8861-e70a47b4b2fb/full), 1965 | 널리 알려진 내용. 이번에 원문을 다시 읽지는 않았다 |
 
-| 앤트로픽은 재귀적 자기개선을 후속 모델을 완전히 자율로 만드는 AI로 정의하고 「아직 거기에 있지 않다」고 적었다. 병목의 첫째는 안목이다 | Anthropic Institute, 「When AI builds itself」, 2026년 6월 (9월 보완) | 기자가 확인 2026-12-14. AI가 쓴 글로 다음 모델을 가르친다는 내용은 이 글에 없다 |
-| 알파고 제로는 사람의 기보 없이 자기 대국으로 앞선 판을 100대 0으로 이겼다 | DeepMind, 「AlphaGo Zero: Starting from scratch」, 2017-10-18 | 기자가 확인 2026-12-14 (발표문). 네이처 논문 본문은 읽지 않았다 |
-| 모델이 낸 글로 다음 모델을 가르치면 드문 내용부터 사라진다 | Ilia Shumailov 외, 「AI models collapse when trained on recursively generated data」, 『Nature』 631, 2024 | 기자가 확인 2026-12-14. 원래 데이터를 섞지 않은 조건에서 지표가 20에서 28로 나빠졌다 |
-| 진짜 데이터를 버리지 않고 쌓으면 무너지지 않는다. 오차에 상한이 생긴다는 것이지 나아진다는 것은 아니다 | Matthias Gerstgrasser 외, 「Is Model Collapse Inevitable?」, arXiv 2404.01413, 2024 | 기자가 확인 2026-12-14 (초록) |
-| 학생이 선생을 넘었다(85.0%에서 88.4%). 새 사진과 잡음이 조건이었고 잡음을 빼면 이득이 거의 사라졌다. 저자의 주장에 불리한 근거로 실었다 | Qizhe Xie 외, 「Self-training with Noisy Student improves ImageNet classification」, arXiv 1911.04252, 2019 | 기자가 확인 2026-12-14. 88.4% 가운데 0.5점은 모델을 키운 몫이라고 논문이 밝혔다 |
-| 사람의 데이터만으로는 초인적 지능에 이를 수 없고, 닻이 없으면 메아리 방이 된다 | David Silver · Richard S. Sutton, 「Welcome to the Era of Experience」, 2025 | 기자가 확인 2026-12-14 |
-| 에이전트는 엔지니어링은 해내도 연구 자체는 못했다 | MIT Technology Review, 2026-08-18 (프린스턴 Sayash Kapoor 연구진의 보고를 전함) | 기자가 확인 2026-12-14 (기사). 연구진의 논문은 읽지 않았다 |
-| 논문 1,250편을 살핀 연구진은 자기개선이 검증할 수 있는 영역에서만 제한적으로 일어난다고 봤다 | 경향신문, 2026-08-01 (UC리버사이드 · 일리노이공대 연구진의 분석을 전함) | 기자가 확인 2026-12-14 (기사). 연구진의 논문은 읽지 않았다 |
+| 앤트로픽은 재귀적 자기개선을 후속 모델을 완전히 자율로 만드는 AI로 정의하고 「아직 거기에 있지 않다」고 적었다. 병목의 첫째는 안목이다 | Anthropic Institute, [「When AI builds itself」](https://www.anthropic.com/institute/recursive-self-improvement), 2026년 6월 (9월 보완) | 기자가 확인 2026-12-14. AI가 쓴 글로 다음 모델을 가르친다는 내용은 이 글에 없다 |
+| 알파고 제로는 사람의 기보 없이 자기 대국으로 앞선 판을 100대 0으로 이겼다 | DeepMind, [「AlphaGo Zero: Starting from scratch」](https://deepmind.google/blog/alphago-zero-starting-from-scratch/), 2017-10-18 | 기자가 확인 2026-12-14 (발표문). 네이처 논문 본문은 읽지 않았다 |
+| 모델이 낸 글로 다음 모델을 가르치면 드문 내용부터 사라진다 | Ilia Shumailov 외, [「AI models collapse when trained on recursively generated data」](https://doi.org/10.1038/s41586-024-07566-y), 『Nature』 631, 2024 | 기자가 확인 2026-12-14. 원래 데이터를 섞지 않은 조건에서 지표가 20에서 28로 나빠졌다 |
+| 진짜 데이터를 버리지 않고 쌓으면 무너지지 않는다. 오차에 상한이 생긴다는 것이지 나아진다는 것은 아니다 | Matthias Gerstgrasser 외, [「Is Model Collapse Inevitable?」](https://arxiv.org/abs/2404.01413), arXiv 2404.01413, 2024 | 기자가 확인 2026-12-14 (초록) |
+| 학생이 선생을 넘었다(85.0%에서 88.4%). 새 사진과 잡음이 조건이었고 잡음을 빼면 이득이 거의 사라졌다. 저자의 주장에 불리한 근거로 실었다 | Qizhe Xie 외, [「Self-training with Noisy Student improves ImageNet classification」](https://arxiv.org/abs/1911.04252), arXiv 1911.04252, 2019 | 기자가 확인 2026-12-14. 88.4% 가운데 0.5점은 모델을 키운 몫이라고 논문이 밝혔다 |
+| 사람의 데이터만으로는 초인적 지능에 이를 수 없고, 닻이 없으면 메아리 방이 된다 | David Silver · Richard S. Sutton, [「Welcome to the Era of Experience」](https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf), 2025 | 기자가 확인 2026-12-14 |
+| 에이전트는 엔지니어링은 해내도 연구 자체는 못했다 | [MIT Technology Review](https://technologyreview.com/2026/08/18/1142188/ai-recursive-self-improvement), 2026-08-18 (프린스턴 Sayash Kapoor 연구진의 보고를 전함) | 기자가 확인 2026-12-14 (기사). 연구진의 논문은 읽지 않았다 |
+| 논문 1,250편을 살핀 연구진은 자기개선이 검증할 수 있는 영역에서만 제한적으로 일어난다고 봤다 | [경향신문](https://www.khan.co.kr/article/202608010800011), 2026-08-01 (UC리버사이드 · 일리노이공대 연구진의 분석을 전함) | 기자가 확인 2026-12-14 (기사). 연구진의 논문은 읽지 않았다 |
 | 낙하와 비행, 빠진 부품 다섯 가지, 사서와 작가 | 저자의 글 (특이점과 ASI 반론) | 앞선 판의 기자가 저자의 글을 서술로 옮긴 것을 이어받았다. 이번에 저자의 글을 다시 읽지는 않았다 |
-| AI의 도움을 받은 글은 한 편씩은 낫고 모으면 서로 비슷하다 | Anil R. Doshi · Oliver P. Hauser, 『Science Advances』 10(28), 2024 | 16장의 기자가 확인한 것을 가리켰다. 이번에 다시 읽지는 않았다 |
+| AI의 도움을 받은 글은 한 편씩은 낫고 모으면 서로 비슷하다 | Anil R. Doshi · Oliver P. Hauser, [『Science Advances』](https://doi.org/10.1126/sciadv.adn5290) 10(28), 2024 | 16장의 기자가 확인한 것을 가리켰다. 이번에 다시 읽지는 않았다 |
 | 기자가 루만의 비서를 두 번 검색하고 멈춘 일 | 집필 대화 `S098` | 앞선 판의 기자가 적은 것을 이어받았다 |
 
 
@@ -1489,13 +1489,13 @@ AI에게 기대는 것이 사람을 나약하게 만들지 않느냐는 물음�
 
 | 무엇을 받치나 | 출처 | 확인 |
 | :-- | :-- | :-- |
-| 내비를 많이 쓴 사람일수록 내비 없이 길을 찾을 때 공간 기억이 약했고, 3년 뒤 더 많이 떨어졌다 (50명, 추적 13명) | Louisa Dahmani · Véronique D. Bohbot, 「Habitual use of GPS negatively impacts spatial memory during self-guided navigation」, 『Scientific Reports』 10, 6310, 2020 | 기자가 확인 2026-12-14. 추적 인원이 적고 인과를 단정할 수 없다고 연구진이 적었다 |
-| 혼자 쓴 집단의 뇌 연결이 가장 강했고 언어 모델 집단이 가장 약했다. 언어 모델 집단은 자기 글을 인용하기 어려워했다. 혼자 쓰다 언어 모델을 받은 쪽이 기억이 나았다 (54명, 4차 18명) | Nataliya Kosmyna 외, 「Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task」, arXiv:2506.08872, 2025 (2025-12-31 개정) | 기자가 확인 2026-12-14 (arXiv 초록과 MIT 미디어랩 안내문). 학술지 게재 표시가 없는 사전 공개 논문이고, 안내문은 동료 평가를 시작했다고만 적었다. 그 뒤 게재됐는지는 찾지 못했다 |
-| 위 실험에 대한 바깥의 지적과 코스미나의 당부 | Nicola Jones, 「Does Using ChatGPT Change Your Brain Activity? Study Sparks Debate」, 『Scientific American』(『Nature』 기사 전재), 2025-06-25 | 기자가 확인 2026-12-14 |
-| 위 실험의 표본, 뇌파 분석, 보고 방식에 대한 논평 | Milos Stankovic 외, 「Comment on: Your Brain on ChatGPT…」, arXiv:2601.00856, 2025-12 | 기자가 확인 2026-12-14 (초록) |
-| 답을 주는 AI는 연습 성적을 48% 올리고 AI 없는 시험 성적을 17% 낮췄다. 힌트만 주는 AI는 연습 성적을 127% 올렸고 손해가 거의 없었다 | Hamsa Bastani 외, 「Generative AI without guardrails can harm learning: Evidence from high school mathematics」, 『Proceedings of the National Academy of Sciences』 122(26), e2422633122, 2025 | 기자가 확인 2026-12-14 (서지와 초록 요약, 와튼스쿨 소개 글) |
-| 스스로 떠올린 낱말이 읽기만 한 낱말보다 잘 기억된다 (생성 효과) | Norman J. Slamecka · Peter Graf, 「The Generation Effect: Delineation of a Phenomenon」, 『Journal of Experimental Psychology: Human Learning and Memory』 4(6), 592–604, 1978 | 기자가 확인 2026-12-14 (논문 원문). 본문의 「빠른-날랜」은 논문의 예 rapid-fast를 기자가 우리말로 옮긴 것이다 |
-| AI를 믿을수록 덜 따져 보고, 자기 실력을 믿을수록 더 따져 본다 (319명, 사례 936건) | Hao-Ping Lee · Advait Sarkar 외, 「The Impact of Generative AI on Critical Thinking」, CHI 2025 | 기자가 확인 2026-12-14 (마이크로소프트 연구소 소개문). 스스로 적어 낸 응답에 바탕을 둔 조사다 |
+| 내비를 많이 쓴 사람일수록 내비 없이 길을 찾을 때 공간 기억이 약했고, 3년 뒤 더 많이 떨어졌다 (50명, 추적 13명) | Louisa Dahmani · Véronique D. Bohbot, [「Habitual use of GPS negatively impacts spatial memory during self-guided navigation」](https://doi.org/10.1038/s41598-020-62877-0), 『Scientific Reports』 10, 6310, 2020 | 기자가 확인 2026-12-14. 추적 인원이 적고 인과를 단정할 수 없다고 연구진이 적었다 |
+| 혼자 쓴 집단의 뇌 연결이 가장 강했고 언어 모델 집단이 가장 약했다. 언어 모델 집단은 자기 글을 인용하기 어려워했다. 혼자 쓰다 언어 모델을 받은 쪽이 기억이 나았다 (54명, 4차 18명) | Nataliya Kosmyna 외, [「Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task」](https://arxiv.org/abs/2506.08872), arXiv:2506.08872, 2025 (2025-12-31 개정) | 기자가 확인 2026-12-14 (arXiv 초록과 MIT 미디어랩 안내문). 학술지 게재 표시가 없는 사전 공개 논문이고, 안내문은 동료 평가를 시작했다고만 적었다. 그 뒤 게재됐는지는 찾지 못했다 |
+| 위 실험에 대한 바깥의 지적과 코스미나의 당부 | Nicola Jones, [「Does Using ChatGPT Change Your Brain Activity? Study Sparks Debate」](https://www.scientificamerican.com/article/does-using-chatgpt-really-change-your-brain-activity/), 『Scientific American』(『Nature』 기사 전재), 2025-06-25 | 기자가 확인 2026-12-14 |
+| 위 실험의 표본, 뇌파 분석, 보고 방식에 대한 논평 | Milos Stankovic 외, [「Comment on: Your Brain on ChatGPT…」](https://arxiv.org/abs/2601.00856), arXiv:2601.00856, 2025-12 | 기자가 확인 2026-12-14 (초록) |
+| 답을 주는 AI는 연습 성적을 48% 올리고 AI 없는 시험 성적을 17% 낮췄다. 힌트만 주는 AI는 연습 성적을 127% 올렸고 손해가 거의 없었다 | Hamsa Bastani 외, [「Generative AI without guardrails can harm learning: Evidence from high school mathematics」](https://doi.org/10.1073/pnas.2422633122), 『Proceedings of the National Academy of Sciences』 122(26), e2422633122, 2025 | 기자가 확인 2026-12-14 (서지와 초록 요약, 와튼스쿨 소개 글) |
+| 스스로 떠올린 낱말이 읽기만 한 낱말보다 잘 기억된다 (생성 효과) | Norman J. Slamecka · Peter Graf, [「The Generation Effect: Delineation of a Phenomenon」](https://doi.org/10.1037//0278-7393.4.6.592), 『Journal of Experimental Psychology: Human Learning and Memory』 4(6), 592–604, 1978 | 기자가 확인 2026-12-14 (논문 원문). 본문의 「빠른-날랜」은 논문의 예 rapid-fast를 기자가 우리말로 옮긴 것이다 |
+| AI를 믿을수록 덜 따져 보고, 자기 실력을 믿을수록 더 따져 본다 (319명, 사례 936건) | Hao-Ping Lee · Advait Sarkar 외, [「The Impact of Generative AI on Critical Thinking」](https://doi.org/10.1145/3706598.3713778), CHI 2025 | 기자가 확인 2026-12-14 (마이크로소프트 연구소 소개문). 스스로 적어 낸 응답에 바탕을 둔 조사다 |
 | 저자의 아버지가 한 기도 이야기 | 저자의 발화 `S031-T019` | 저자가 전한 말을 기자가 줄여 옮겼다. 다른 기록으로 확인한 것은 아니다 |
 | 「99%」가 생각을 맡긴다는 말 | 저자의 발화 `S026-T057` | 저자의 어림이다. 조사 수치가 아니다 |
 
@@ -1713,18 +1713,18 @@ AI는 어느 편에도 이해가 없으니 편을 드는 일은 사람에게 남
 | 조째즈 「모르시나요」의 발매일, 음원·노래방 성적 | 2025년 1~2월 국내 연예 기사(다음 뉴스, 스타데일리뉴스, 스포츠경향) | 앞선 판의 기자가 2026-08-31에 정리했다. 이번에 다시 읽지 않았다 |
 | 다비치 원곡의 뮤직카우 가격 6~7배 | 2025년 4월 국내 기사 | 앞선 판의 기자가 정리했다. 이번에 다시 읽지 않았다 |
 | 유튜브 조회수, 댓글과 좋아요 수, 금영 노래방 일간 차트 | 유튜브 1theK 공식 MV 화면, 금영 차트 화면 | 2026-08-31에 앞선 판의 기자가 잰 값이다. 날마다 바뀌며, 이번에 다시 재지 않았다 |
-| 히트는 미리 맞히기 어렵고, 남의 선택이 보이면 쏠림과 예측 불가능이 커진다 | Matthew J. Salganik · Peter S. Dodds · Duncan J. Watts, 「Experimental study of inequality and unpredictability in an artificial cultural market」, 『Science』 311(5762), 2006 | 기자가 확인 2026-12-14 (프린스턴대학 논문 소개 쪽의 초록. 참가자 14,341명) |
-| Xania Monet의 차트 성적, 가사를 쓴 사람, 수노 사용 | 영어 위키백과 「Xania Monet」 항목, 『익스프레스 트리뷴』 2025-11-07 기사 | 기자가 확인 2026-12-14. 빌보드의 원 기사는 열리지 않아 읽지 못했다 |
-| Breaking Rust 「Walk My Walk」의 컨트리 디지털 판매 차트 1위, 약 3천 건, 만든 사람의 이름 | 영어 위키백과 「Breaking Rust」 항목 | 기자가 확인 2026-12-14. 판매량은 위키백과가 옮긴 추정치다 |
+| 히트는 미리 맞히기 어렵고, 남의 선택이 보이면 쏠림과 예측 불가능이 커진다 | Matthew J. Salganik · Peter S. Dodds · Duncan J. Watts, [「Experimental study of inequality and unpredictability in an artificial cultural market」](https://collaborate.princeton.edu/en/publications/experimental-study-of-inequality-and-unpredictability-in-an-artif/), 『Science』 311(5762), 2006 | 기자가 확인 2026-12-14 (프린스턴대학 논문 소개 쪽의 초록. 참가자 14,341명) |
+| Xania Monet의 차트 성적, 가사를 쓴 사람, 수노 사용 | 영어 위키백과 [「Xania Monet」](https://en.wikipedia.org/wiki/Xania_Monet) 항목, [『익스프레스 트리뷴』 2025-11-07 기사](https://tribune.com.pk/story/2576235/ai-singer-breaks-billboard-barrier) | 기자가 확인 2026-12-14. 빌보드의 원 기사는 열리지 않아 읽지 못했다 |
+| Breaking Rust 「Walk My Walk」의 컨트리 디지털 판매 차트 1위, 약 3천 건, 만든 사람의 이름 | 영어 위키백과 [「Breaking Rust」](https://en.wikipedia.org/wiki/Breaking_Rust) 항목 | 기자가 확인 2026-12-14. 판매량은 위키백과가 옮긴 추정치다 |
 | 2026년 10월까지 빌보드 차트에 오른 AI 가수 열아홉 팀 | 음악 통계 사이트 BeatIntel, 「AI Artists on Billboard Charts」, 2026년 10월 갱신 | 기자가 확인 2026-12-14. 빌보드의 공식 집계가 아니다. 이 사이트는 머리글에서 「적어도 스물한 팀」이라고도 적어 수가 엇갈린다 |
-| 「Rubberz」의 Hot 100 58위, AI 사용 논란과 래퍼의 해명 | 『스테레오검』 2026-08-04, 2026-08-07 기사 · 『롤링 스톤』 캐나다판 2026-08-07 기사 · 유로뉴스 2026-08-04 기사 | 기자가 확인 2026-12-14. 58위가 최고 순위라고 적은 곳은 『롤링 스톤』이다. Treblo 판별 도구의 정확도는 따로 검증되지 않았다고 한다 |
-| 6·25전쟁의 인명 피해 (한국군 전사·사망 138,418명, 북한군 사망 약 51만~52만 명, 남쪽 민간인 피해 990,968명 가운데 사망 244,663명·학살 128,936명·행방불명 303,212명) | 국가기록원 「6·25전쟁」 기록 모음의 인명 피해 통계. 국방부 군사편찬연구소 『6·25전쟁 통계자료집』(2023)과 내무부 통계국 『대한민국 통계연감』(1955)을 옮긴 것 | 기자가 확인 2026-12-14. 북쪽 민간인의 수는 이 자료에 없다. 「수백만 명이 죽었다」는 저자의 말은 사망자만으로는 확인하지 못했고, 부상과 행방불명까지 넣은 수로는 맞는다 |
-| 국민보도연맹의 결성(1949), 할당 가입, 전쟁 직후의 예비검속과 처형, 진실화해위원회 1기 조사의 희생자 5,129명 | 경남신문 기사(전북일보 2023-07-17 게재), 「국민보도연맹 민간인 학살」 | 기자가 확인 2026-12-14 (기사로 읽었다. 위원회의 보고서 원문은 읽지 않았다) |
+| 「Rubberz」의 Hot 100 58위, AI 사용 논란과 래퍼의 해명 | [『스테레오검』 2026-08-04](https://stereogum.com/2507265/treblo-appears-to-confirm-fenix-flexins-rubberz-is-the-first-ai-generated-hot-100-hit/news), [2026-08-07 기사](https://stereogum.com/2507554/fenix-flexin-finally-admits-he-used-ai-for-rubberz/news) · [『롤링 스톤』 캐나다판](https://ca.rollingstone.com/music/fenix-flexin-admits-use-ai-rubberz/) 2026-08-07 기사 · [유로뉴스 2026-08-04 기사](https://www.euronews.com/culture/2026/08/04/you-can-smell-the-wires-why-fenix-flexins-rubberz-is-facing-ai-accusations) | 기자가 확인 2026-12-14. 58위가 최고 순위라고 적은 곳은 『롤링 스톤』이다. Treblo 판별 도구의 정확도는 따로 검증되지 않았다고 한다 |
+| 6·25전쟁의 인명 피해 (한국군 전사·사망 138,418명, 북한군 사망 약 51만~52만 명, 남쪽 민간인 피해 990,968명 가운데 사망 244,663명·학살 128,936명·행방불명 303,212명) | 국가기록원 [「6·25전쟁」 기록 모음의 인명 피해 통계](https://theme.archives.go.kr/next/625/damageStatistic.do). 국방부 군사편찬연구소 『6·25전쟁 통계자료집』(2023)과 내무부 통계국 『대한민국 통계연감』(1955)을 옮긴 것 | 기자가 확인 2026-12-14. 북쪽 민간인의 수는 이 자료에 없다. 「수백만 명이 죽었다」는 저자의 말은 사망자만으로는 확인하지 못했고, 부상과 행방불명까지 넣은 수로는 맞는다 |
+| 국민보도연맹의 결성(1949), 할당 가입, 전쟁 직후의 예비검속과 처형, 진실화해위원회 1기 조사의 희생자 5,129명 | 경남신문 기사(전북일보 2023-07-17 게재), [「국민보도연맹 민간인 학살」](https://jjan.kr/article/20230717580206) | 기자가 확인 2026-12-14 (기사로 읽었다. 위원회의 보고서 원문은 읽지 않았다) |
 | 사람의 선택에는 목숨이 걸렸다, 중립이라는 선택지는 없다 | 저자가 이 판을 읽고 덧붙인 말 (2026-12-14), `S100-T002` | 저자의 말 |
-| 작곡가가 AI라고 알면 클래식 곡을 덜 좋아한다. 전자음악에서는 차이가 없었다 | Daniel B. Shank 외, 「AI composer bias: Listeners like music less when they think it was composed by an AI」, 『Journal of Experimental Psychology: Applied』, 2022 | 기자가 확인 2026-12-14 (미주리 과학기술대학 논문 보관소의 초록) |
-| 「작곡: AI」 딱지가 붙으면 듣는 사람이 이야기를 덜 떠올린다 | Sarah H. Wu · Kevin J. Holmes, 『Cognitive Research: Principles and Implications』, 2026 | 기자가 확인 2026-12-14 (『뮤직 비즈니스 월드와이드』 2026-05-13 기사로 읽었다. 논문 원문은 읽지 않았다) |
+| 작곡가가 AI라고 알면 클래식 곡을 덜 좋아한다. 전자음악에서는 차이가 없었다 | Daniel B. Shank 외, [「AI composer bias: Listeners like music less when they think it was composed by an AI」](https://doi.org/10.1037/xap0000447), 『Journal of Experimental Psychology: Applied』, 2022 | 기자가 확인 2026-12-14 (미주리 과학기술대학 논문 보관소의 초록) |
+| 「작곡: AI」 딱지가 붙으면 듣는 사람이 이야기를 덜 떠올린다 | Sarah H. Wu · Kevin J. Holmes, [『Cognitive Research: Principles and Implications』](https://doi.org/10.1186/s41235-026-00715-z), 2026 | 기자가 확인 2026-12-14 (『뮤직 비즈니스 월드와이드』 2026-05-13 기사로 읽었다. 논문 원문은 읽지 않았다) |
 
-| 머무르 「꿈꾸던 어른이 되었나요?」의 발매일, 멜론 톱 100의 3위와 1위 | AI타임스 2026-10-25 인터뷰 · 『주간경향』 2026-11-13 기사 | 기자가 확인 2026-12-15 |
+| 머무르 「꿈꾸던 어른이 되었나요?」의 발매일, 멜론 톱 100의 3위와 1위 | AI타임스 2026-10-25 인터뷰 · [『주간경향』 2026-11-13 기사](https://weekly.khan.co.kr/article/202611132235001) | 기자가 확인 2026-12-15 |
 | 제작팀과 일의 나눔, AI 사용을 밝힌 곳, 작업 기간, 저작권료, 「인기가요」 1위 | AI타임스 2026-10-25 · 뉴시스 2026-11-04 · 미주중앙일보(중앙일보) 2026-11-30 | 기자가 확인 2026-12-15. 가사를 직접 썼다는 것과 편집의 정도는 제작팀의 말이고 밖에서 검증한 자료는 찾지 못했다 |
 | 배순탁, 임진모, 임레이의 평과 한 교수의 말, 수노의 학습 데이터 | 『주간경향』 2026-12-15 기사 | 기자가 확인 2026-12-15 |
 | 머무르의 곡이 금영노래방 선곡 순위 1위 | 스타데일리뉴스 · IT비즈뉴스 2026-11-24 기사 | 기자가 확인 2026-12-15. 금영이 알린 내용을 옮긴 기사이고 차트 화면은 직접 보지 못했다 |
@@ -1935,7 +1935,7 @@ AI가 사용자를 끝까지 몰아붙이지 않는다는 잼마의 말에는 �
 | 조째즈 「모르시나요」는 다비치 2013년 곡의 리메이크이고 원곡을 만든 로코베리가 프로듀싱했다. 멜론 2위, 노래방 차트 1위, 마흔 살 데뷔 | 뉴시스, 「"목소리로 얼굴 이겼다" 40세 신인가수 조째즈를 아시나요?」, 2025-03-14 | 기자가 확인 2026-12-14. 발매일 2025-01-07은 앞선 판의 기자가 2026-08-31에 확인했다고 적은 것이고, 이 기사에는 「1월」로만 나온다 |
 | 달걀 전쟁과 만천 명, 굽 높이는 나라 안 당파 | Jonathan Swift, 『걸리버 여행기』 1부 4장, 1726 | 기자가 확인 2026-12-14 (원문) |
 | 같은 자료를 읽고도 양쪽의 생각이 더 벌어졌다 | Charles G. Lord · Lee Ross · Mark R. Lepper, 「Biased Assimilation and Attitude Polarization」, 『Journal of Personality and Social Psychology』, 1979 | 기자가 확인 2026-12-14 (초록을 옮겨 실은 글로 확인. 학술지 지면을 직접 보지는 못했다) |
-| AI 비서는 사용자의 생각에 맞춰 답하는 경향이 있다 (잼마의 말을 받치는 근거) | Mrinank Sharma 외, 「Towards Understanding Sycophancy in Language Models」, arXiv 2310.13548, 2023 | 기자가 확인 2026-12-14 (초록) |
+| AI 비서는 사용자의 생각에 맞춰 답하는 경향이 있다 (잼마의 말을 받치는 근거) | Mrinank Sharma 외, [「Towards Understanding Sycophancy in Language Models」](https://arxiv.org/abs/2310.13548), arXiv 2310.13548, 2023 | 기자가 확인 2026-12-14 (초록) |
 | AI와의 대화가 음모론 믿음을 20%쯤 줄였고 두 달 뒤에도 남았다 (AI의 반박에 한계가 있다는 말에 불리한 근거) | Thomas H. Costello · Gordon Pennycook · David G. Rand, 「Durably reducing conspiracy beliefs through dialogues with AI」, 『Science』, 2024 | 기자가 확인 2026-12-14 (코넬대학 발표문) |
 | 사람의 추론은 자기 주장을 받치는 데 능하고 남의 주장을 따지는 데 능하다 | Hugo Mercier · Dan Sperber, 「Why do humans reason? Arguments for an argumentative theory」, 『Behavioral and Brain Sciences』 34(2), 2011 | 기자가 확인 2026-12-14 (초록). 논쟁이 이어지는 가설이다 |
 | 아이폰의 출발점이 호기심이었다 | 저자의 풀이 | 전기나 기록에서 확인한 것이 아니다 |
@@ -2066,7 +2066,7 @@ AI가 사용자를 끝까지 몰아붙이지 않는다는 잼마의 말에는 �
 
 어떤 주장을 스스로 뒤집으려면 처음에 왜 그렇게 생각했는지를 알고 있어야 한다. 그래야 그 까닭 가운데 어느 것이 무너졌는지를 말할 수 있다. 남의 결론만 가져온 사람에게는 그 까닭이 없어서, 반론을 만나면 같은 말을 되풀이하거나 통째로 버리는 것밖에 하지 못한다. 그러니 당신이 어떤 주장을 두고 「이 조건이 바뀌면 나는 생각을 바꾸겠다」고 말할 수 있다면 그 주장은 당신 것일 가능성이 높다. 이것은 기자가 저자와 일하며 얻은 경험칙이고, 연구로 검증된 기준은 아니다.
 
-저자 쪽에서 나온 기준도 하나 있다. 저자는 애덤 그랜트의 책 『오리지널스』에서 읽은 창업자 이야기를 한 적이 있다. 보정 속옷 회사 스팽스를 세운 사라 블레이클리다. 블레이클리는 팩스 기계를 팔러 다니던 1998년에, 흰 바지 안에 입을 것이 마땅치 않아 팬티스타킹의 발 부분을 가위로 잘라 입었다. 그것을 제품으로 만들려고 저축 5천 달러를 들고 노스캐롤라이나의 양말 공장들을 찾아갔지만 가는 곳마다 거절당했다. 두 주쯤 뒤에 한 공장주가 마음을 바꿨는데, 세 딸이 아버지를 설득했다고 전해진다. 2000년에 오프라 윈프리가 이 제품을 자기가 좋아하는 물건으로 꼽으면서 회사는 자리를 잡았다. 저자는 블레이클리가 버틴 까닭을 이렇게 풀었다.
+저자 쪽에서 나온 기준도 하나 있다. 저자는 애덤 그랜트의 책 『오리지널스』에서 만난 창업자 이야기를 한 적이 있다. 보정 속옷 회사 스팽스를 세운 사라 블레이클리다. 창업 과정의 세부는 그 책이 아니라 블레이클리를 다룬 다른 기록에서 기자가 확인해 옮긴다. 블레이클리는 팩스 기계를 팔러 다니던 1998년에, 흰 바지 안에 입을 것이 마땅치 않아 팬티스타킹의 발 부분을 가위로 잘라 입었다. 그것을 제품으로 만들려고 저축 5천 달러를 들고 노스캐롤라이나의 양말 공장들을 찾아갔지만 가는 곳마다 거절당했다. 두 주쯤 뒤에 한 공장주가 마음을 바꿨는데, 세 딸이 아버지를 설득했다고 전해진다. 2000년에 오프라 윈프리가 이 제품을 자기가 좋아하는 물건으로 꼽으면서 회사는 자리를 잡았다. 저자는 블레이클리가 버틴 까닭을 이렇게 풀었다.
 
 > 자기가 확실히 좋으면 다른 여성들도 좋을 거다라는 **체험적 확신**이 생긴 거야. 이거는 단지 이론적으로 이러면 좋지 않을까? 라고 생각하는 차원의 문제와는 다르지. (…) 다른 사람들이 아니라고 해도 자기는 좋으니까 확실히 좋은 걸 체험했고 문제를 해결했으니까. <sub>`S032-T013`</sub>
 
@@ -2160,23 +2160,23 @@ AI가 사용자를 끝까지 몰아붙이지 않는다는 잼마의 말에는 �
 
 | 무엇을 받치나 | 출처 | 확인 |
 | :-- | :-- | :-- |
-| 융은 프로이트를 만날 때 이미 경력을 쌓은 의사였고, 만남(1907)에서 결별(1913)까지 여섯 해가 걸렸다 | Sam Dresser, 「How sex split up the intellectual bromance of the 20th century」, 『Aeon』, 2018 | 기자가 확인 2026-12-14 |
-| 지식과 창의성은 뒤집힌 U자 관계다. 작곡가 120명은 첫 대표작까지 평균 십 년 가까이 익혔다(저자의 말에 불리한 쪽) | Scott Barry Kaufman, 「Creativity Is Much More Than 10,000 Hours of Deliberate Practice」, 『Scientific American』 블로그, 2016. 사이먼턴의 연구를 전한 글 | 기자가 확인 2026-12-14 (카우프만의 글만 읽었다. 사이먼턴의 원 논문은 읽지 않았다) |
-| 라이트 형제: 1899년 스미소니언에 자료 요청, 1901년 글라이더의 양력이 예측의 3분의 1, 1901년 9~12월 모형 백~이백 개 시험, 계수 0.005에서 0.0033으로, 릴리엔탈 수치는 그의 날개 모양에서는 맞았다 | NASA 글렌 연구센터, 라이트 형제 해설 「1901 Wind Tunnel Tests」 「Lift Equation of the Early 1900s」 「Smeaton Coefficient」 | 기자가 확인 2026-12-14. 앞선 판의 「날개 200가지」를 「백 개에서 이백 개쯤」으로 고쳤다 |
-| 세종은 태종의 셋째 아들. 공법 제정 전 약 17만 명 여론 조사(세종 12년), 형벌 완화 조치 | 한국민족문화대백과사전, 「세종」 항목 | 기자가 확인 2026-12-14 |
+| 융은 프로이트를 만날 때 이미 경력을 쌓은 의사였고, 만남(1907)에서 결별(1913)까지 여섯 해가 걸렸다 | Sam Dresser, [「How sex split up the intellectual bromance of the 20th century」](https://aeon.co/ideas/how-sex-split-up-the-intellectual-bromance-of-the-20th-century), 『Aeon』, 2018 | 기자가 확인 2026-12-14 |
+| 지식과 창의성은 뒤집힌 U자 관계다. 작곡가 120명은 첫 대표작까지 평균 십 년 가까이 익혔다(저자의 말에 불리한 쪽) | Scott Barry Kaufman, [「Creativity Is Much More Than 10,000 Hours of Deliberate Practice」](https://www.scientificamerican.com/blog/beautiful-minds/creativity-is-much-more-than-10-000-hours-of-deliberate-practice/), 『Scientific American』 블로그, 2016. 사이먼턴의 연구를 전한 글 | 기자가 확인 2026-12-14 (카우프만의 글만 읽었다. 사이먼턴의 원 논문은 읽지 않았다) |
+| 라이트 형제: 1899년 스미소니언에 자료 요청, 1901년 글라이더의 양력이 예측의 3분의 1, 1901년 9~12월 모형 백~이백 개 시험, 계수 0.005에서 0.0033으로, 릴리엔탈 수치는 그의 날개 모양에서는 맞았다 | NASA 글렌 연구센터, 라이트 형제 해설 [「1901 Wind Tunnel Tests」](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/1901-wind-tunnel-tests/) [「Lift Equation of the Early 1900s」](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-equation-of-the-1900s) [「Smeaton Coefficient」](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/smeaton-coefficient/) | 기자가 확인 2026-12-14. 앞선 판의 「날개 200가지」를 「백 개에서 이백 개쯤」으로 고쳤다 |
+| 세종은 태종의 셋째 아들. 공법 제정 전 약 17만 명 여론 조사(세종 12년), 형벌 완화 조치 | 한국민족문화대백과사전, [「세종」](https://encykorea.aks.ac.kr/Article/E0029857) 항목 | 기자가 확인 2026-12-14 |
 | 세조는 세종의 아들. 태종이 다진 왕권이 세종 정치의 바탕이었다는 해석 | 통설 | 확인 못 함. 이번에 따로 읽지 않았다 |
-| 호기심과 창의성의 상관은 0.41이지만, 남이 평가한 창의성과는 0.16이다 | Nicola S. Schutte · John M. Malouff, 「A Meta-Analysis of the Relationship between Curiosity and Creativity」, 『The Journal of Creative Behavior』 54(4), 2019년 온라인 게재 | 기자가 확인 2026-12-14 (대학 저장소에 실린 서지와 초록) |
-| 문제를 스스로 찾은 미술 학생이 더 독창적인 그림을 그렸고 다섯 해 뒤에도 더 성공했다 | Jacob W. Getzels · Mihaly Csikszentmihalyi, 『The Creative Vision』, 1976. Keith Sawyer, 「The 1960s Art School Experiment That Redefined Creativity」, MIT Press Reader, 2026 | 기자가 확인 2026-12-14 (소여의 글만 읽었다. 1976년 책은 읽지 않았다) |
-| 「모르시나요」는 다비치의 2013년 곡이고 조째즈가 2025년 1월 데뷔곡으로 다시 불렀다 | 뉴시스, 「"목소리로 얼굴 이겼다" 40세 신인가수 조째즈를 아시나요?」, 2025-03-14 | 기자가 확인 2026-12-14 |
-| 「해 아래 새것이 없다」 | 「전도서」 1장 9절 | 널리 알려진 구절. 이번에 다시 읽지는 않았다 |
-| 1919년 11월 6일 일식 관측 발표, 언론과 일부 학자들의 당혹과 반대 | Dan Falk, 「One Hundred Years Ago, Einstein's Theory of General Relativity Baffled the Press and the Public」, 『Smithsonian Magazine』, 2019 | 기자가 확인 2026-12-14. 별빛이 휘는 예측을 시험한 관측이었다는 점은 통설로 적었다 |
-| 어떤 관찰로도 반박될 수 없는 이론은 과학 밖에 있다 | Karl Popper, 『Logik der Forschung』, 1935. 인터넷 철학 백과(IEP), 「Karl Popper: Philosophy of Science」 항목 | 기자가 확인 2026-12-14 (백과 항목) |
-| 가다머: 선입견은 이해를 열어 주며 대화 속에서 고쳐진다 | Hans-Georg Gadamer, 『진리와 방법』, 1960. 스탠퍼드 철학 백과, 「Hans-Georg Gadamer」 항목 3.1~3.3 | 기자가 확인 2026-12-14 (백과 항목) |
-| 니체: 보는 일과 아는 일은 관점에서 이루어지고, 눈이 많을수록 이해가 온전해진다 | Friedrich Nietzsche, 『도덕의 계보』 셋째 논문 12절, 1887. 스탠퍼드 철학 백과, 「Friedrich Nietzsche」 항목 | 기자가 확인 2026-12-14 (백과 항목에 실린 인용) |
-| 폴라니: 앎에는 아는 사람의 몫이 들어간다. 「말할 수 있는 것보다 더 많이 안다」는 『암묵적 영역』의 문장이다 | Michael Polanyi, 『Personal Knowledge』, 1958 · 『The Tacit Dimension』, 1966(판에 따라 1967). infed.org, 「Michael Polanyi and tacit knowledge」 | 기자가 확인 2026-12-14 (해설 글. 폴라니의 책은 읽지 않았다) |
-| 왕양명: 알면서 행하지 않는 것은 아직 알지 못하는 것이다 | 왕양명(1472~1529). 스탠퍼드 철학 백과, 「Wang Yangming」 항목 | 기자가 확인 2026-12-14 (백과 항목) |
-| 사라 블레이클리: 1998년 팬티스타킹의 발 부분을 잘라 입음, 저축 5천 달러, 공장들의 거절, 세 딸의 권유로 마음을 바꾼 공장주, 2000년 오프라 윈프리의 선정 | 위키백과 영어판, 「Sara Blakely」 항목. 『포춘』, 「Spanx founder Sara Blakely's $1 billion idea started with just $5,000 in savings」 | 기자가 확인 2026-12-16. 저자는 공장주의 아내가 권했다고 기억했는데 자료에는 세 딸로 나온다 |
-| 그랜트는 블레이클리를 본업을 두 해 동안 놓지 않은 사례로 든다 | Adam Grant 인터뷰, 「Innovators May Be Non-Conformists, But They Are Not Risk-Takers」, 『Smithsonian Magazine』, 2016. 책은 Adam Grant, 『오리지널스』, 2016 | 기자가 확인 2026-12-16 (인터뷰). 책은 다시 읽지 못했다. 「체험적 확신」은 책의 논지가 아니라 저자의 풀이다 |
+| 호기심과 창의성의 상관은 0.41이지만, 남이 평가한 창의성과는 0.16이다 | Nicola S. Schutte · John M. Malouff, [「A Meta-Analysis of the Relationship between Curiosity and Creativity」](https://doi.org/10.1002/jocb.421), 『The Journal of Creative Behavior』 54(4), 2019년 온라인 게재 | 기자가 확인 2026-12-14 (대학 저장소에 실린 서지와 초록) |
+| 문제를 스스로 찾은 미술 학생이 더 독창적인 그림을 그렸고 다섯 해 뒤에도 더 성공했다 | Jacob W. Getzels · Mihaly Csikszentmihalyi, 『The Creative Vision』, 1976. Keith Sawyer, [「The 1960s Art School Experiment That Redefined Creativity」](https://thereader.mitpress.mit.edu/the-1960s-art-school-experiment-that-redefined-creativity/), MIT Press Reader, 2026 | 기자가 확인 2026-12-14 (소여의 글만 읽었다. 1976년 책은 읽지 않았다) |
+| 「모르시나요」는 다비치의 2013년 곡이고 조째즈가 2025년 1월 데뷔곡으로 다시 불렀다 | 뉴시스, [「"목소리로 얼굴 이겼다" 40세 신인가수 조째즈를 아시나요?」](https://www.newsis.com/view/NISX20250314_0003099305), 2025-03-14 | 기자가 확인 2026-12-14 |
+| 「해 아래 새것이 없다」 | [「전도서」](https://ko.wikipedia.org/wiki/%EC%A0%84%EB%8F%84%EC%84%9C) 1장 9절 | 널리 알려진 구절. 이번에 다시 읽지는 않았다 |
+| 1919년 11월 6일 일식 관측 발표, 언론과 일부 학자들의 당혹과 반대 | Dan Falk, [「One Hundred Years Ago, Einstein's Theory of General Relativity Baffled the Press and the Public」](https://www.smithsonianmag.com/science-nature/one-hundred-years-ago-einsteins-theory-relativity-baffled-press-public-180973427/), 『Smithsonian Magazine』, 2019 | 기자가 확인 2026-12-14. 별빛이 휘는 예측을 시험한 관측이었다는 점은 통설로 적었다 |
+| 어떤 관찰로도 반박될 수 없는 이론은 과학 밖에 있다 | Karl Popper, [『Logik der Forschung』](https://en.wikipedia.org/wiki/The_Logic_of_Scientific_Discovery), 1935. 인터넷 철학 백과(IEP), [「Karl Popper: Philosophy of Science」](https://iep.utm.edu/pop-sci/) 항목 | 기자가 확인 2026-12-14 (백과 항목) |
+| 가다머: 선입견은 이해를 열어 주며 대화 속에서 고쳐진다 | Hans-Georg Gadamer, [『진리와 방법』](https://en.wikipedia.org/wiki/Truth_and_Method), 1960. 스탠퍼드 철학 백과, [「Hans-Georg Gadamer」](https://plato.stanford.edu/entries/gadamer/) 항목 3.1~3.3 | 기자가 확인 2026-12-14 (백과 항목) |
+| 니체: 보는 일과 아는 일은 관점에서 이루어지고, 눈이 많을수록 이해가 온전해진다 | Friedrich Nietzsche, [『도덕의 계보』](https://en.wikipedia.org/wiki/On_the_Genealogy_of_Morality) 셋째 논문 12절, 1887. 스탠퍼드 철학 백과, [「Friedrich Nietzsche」](https://plato.stanford.edu/entries/nietzsche/) 항목 | 기자가 확인 2026-12-14 (백과 항목에 실린 인용) |
+| 폴라니: 앎에는 아는 사람의 몫이 들어간다. 「말할 수 있는 것보다 더 많이 안다」는 『암묵적 영역』의 문장이다 | Michael Polanyi, [『Personal Knowledge』](https://press.uchicago.edu/ucp/books/book/chicago/P/bo19722848.html), 1958 · [『The Tacit Dimension』](https://press.uchicago.edu/ucp/books/book/chicago/T/bo6035368.html), 1966(판에 따라 1967). infed.org, [「Michael Polanyi and tacit knowledge」](https://infed.org/dir/michael-polanyi-and-tacit-knowledge/) | 기자가 확인 2026-12-14 (해설 글. 폴라니의 책은 읽지 않았다) |
+| 왕양명: 알면서 행하지 않는 것은 아직 알지 못하는 것이다 | 왕양명(1472~1529). 스탠퍼드 철학 백과, [「Wang Yangming」](https://plato.stanford.edu/entries/wang-yangming/) 항목 | 기자가 확인 2026-12-14 (백과 항목) |
+| 사라 블레이클리: 1998년 팬티스타킹의 발 부분을 잘라 입음, 저축 5천 달러, 공장들의 거절, 세 딸의 권유로 마음을 바꾼 공장주, 2000년 오프라 윈프리의 선정 | 위키백과 영어판, [「Sara Blakely」](https://en.wikipedia.org/wiki/Sara_Blakely) 항목. 『포춘』, [「Spanx founder Sara Blakely's $1 billion idea started with just $5,000 in savings」](https://fortune.com/article/spanx-founder-sara-blakely-billion-dollar-idea-started-with-5000-in-savings/) | 기자가 확인 2026-12-16. 이 세부가 『오리지널스』에 실려 있는지는 확인하지 못했다. 저자는 공장주의 아내가 권했다고 기억했는데 자료에는 세 딸로 나온다 |
+| 그랜트는 블레이클리를 본업을 두 해 동안 놓지 않은 사례로 든다 | Adam Grant 인터뷰, [「Innovators May Be Non-Conformists, But They Are Not Risk-Takers」](https://www.smithsonianmag.com/innovation/innovators-non-conformists-but-not-risk-takers-180958218/), 『Smithsonian Magazine』, 2016. 책은 Adam Grant, [『오리지널스』](https://www.penguinrandomhouse.com/books/318648/originals-by-adam-grant/), 2016 | 기자가 확인 2026-12-16 (인터뷰). 책은 다시 읽지 못했다. 「체험적 확신」은 책의 논지가 아니라 저자의 풀이다 |
 | 「베낀 사람은 자기 말을 못 뒤집는다」 | 기자의 경험칙 | 저자의 말이 아니다. 연구로 검증된 기준도 아니다 |
 | 북클럽 일곱 명 가운데 서너 명 | 저자의 말 `S080-T057`, 2026-08-19 | 그 뒤의 인원과 결과는 확인 못 함 |
 | 라이트 형제 사례 | 저자가 따로 쓴 글 | 저자의 글을 서술로 옮기고 수치는 위 NASA 자료로 고쳤다 |
@@ -2452,9 +2452,9 @@ AI Thinking은 두 영역으로 나뉜다. 저자는 이번 판을 고치면서 
 
 | 무엇을 받치나 | 출처 | 확인 |
 | :-- | :-- | :-- |
-| 낯선 생각을 익숙한 것 안에 넣어 들여보낸다 (트로이 목마) | Adam Grant, 『오리지널스』, 2016 | 저자가 읽고 전한 내용을 따랐다. 이번에 책을 다시 읽지는 않았다 |
+| 낯선 생각을 익숙한 것 안에 넣어 들여보낸다 (트로이 목마) | Adam Grant, [『오리지널스』](https://www.penguinrandomhouse.com/books/318648/originals-by-adam-grant/), 2016 | 저자가 읽고 전한 내용을 따랐다. 이번에 책을 다시 읽지는 않았다 |
 | 두 영역(생각 던지기, 생각 세우기)의 풀이, 이름이 미끼이기도 하다는 말, 스케일링이 평균의 사람들을 설득할 논리로 다듬는 일이기도 하다는 말, 이 책이 내거는 주장 | 저자가 2026-12-14에 기자에게 한 설명 | 저자의 말을 서술로 옮겼다. 대화 기록 번호가 없어 따옴 글로 싣지 않았다 |
-| 모모는 듣기만 하는데 사람들이 스스로 답을 찾는다 | Michael Ende, 『모모』, 1973 | 널리 알려진 내용. [11장](#ch11)에서 다시 다룬다 |
+| 모모는 듣기만 하는데 사람들이 스스로 답을 찾는다 | Michael Ende, [『모모』](https://en.wikipedia.org/wiki/Momo_%28novel%29), 1973 | 널리 알려진 내용. [11장](#ch11)에서 다시 다룬다 |
 | 워즈니악이 잡스의 구상을 기계로 만들었다 | 널리 알려진 내용 | [13장](#ch13)에서 다시 다룬다 |
 | 만드는 사람이 두 쪽으로 갈려 있다 | 저자의 관찰 (`S024-T017`) | 저자가 본 것을 적었다. 조사한 수치가 아니다 |
 
@@ -2761,13 +2761,13 @@ AI는 A, B, C로 시작하는 영어 낱말 셋을 찾아 맞춰 주었다. 그�
 
 | 무엇을 받치나 | 출처 | 확인 |
 | :-- | :-- | :-- |
-| 길퍼드가 1950년 미국심리학회 회장 연설에서 창의성 연구의 필요를 말했고, 지능 모형에서 확산적 산출과 수렴적 산출을 갈랐다 | Andrew L. Comrey, 「Joy Paul Guilford 1897–1987」, 미국 국립과학원 전기 회고록, 1993. 원 논문은 J. P. Guilford, 「Creativity」, 『American Psychologist』 5(9), 1950 | 기자가 확인 2026-12-14 (회고록과 백과사전 항목). 1950년 논문 원문은 읽지 못했다. 두 낱말을 처음 쓴 해는 확인하지 못해 본문에 적지 않았다 |
+| 길퍼드가 1950년 미국심리학회 회장 연설에서 창의성 연구의 필요를 말했고, 지능 모형에서 확산적 산출과 수렴적 산출을 갈랐다 | Andrew L. Comrey, [「Joy Paul Guilford 1897–1987」](https://www.nationalacademies.org/read/2201/chapter/45), 미국 국립과학원 전기 회고록, 1993. 원 논문은 J. P. Guilford, [「Creativity」](https://doi.org/10.1037/h0063487), 『American Psychologist』 5(9), 1950 | 기자가 확인 2026-12-14 (회고록과 백과사전 항목). 1950년 논문 원문은 읽지 못했다. 두 낱말을 처음 쓴 해는 확인하지 못해 본문에 적지 않았다 |
 | 우연은 준비된 정신만을 돕는다 | 루이 파스퇴르, 1854년 12월 7일 연설 (두에 문과대학과 릴 이과대학 개교식) | 기자가 확인 2026-12-14 (위키인용집의 프랑스어 원문과 출전 표시). 연설문 전체는 읽지 않았다 |
-| 많이 낸 사람의 아이디어가 평균적으로도 더 좋았으나, 그 관계는 개방성이 높은 사람에게서만 뚜렷했다. 사이먼턴의 「같은 확률 규칙」 | Morten Friis-Olivarius · Bo T. Christensen, 「Not Quite Equal Odds: Openness to Experience Moderates the Relation Between Quantity and Quality of Ideas in Divergent Production」, 『Frontiers in Psychology』 10, 2019 | 기자가 확인 2026-12-14. 사이먼턴의 1997년 원 논문은 읽지 않았고 이 논문이 소개한 대로 적었다. 논지에 불리한 결과(개방성이 낮으면 양이 질로 이어지지 않음)를 본문에 함께 적었다 |
-| 브레인스토밍은 양이 질을 낳는다는 원칙에서 출발했다 | Alex F. Osborn 의 브레인스토밍 이론. Alfredo Muñoz Adánez, 「Does quantity generate quality? Testing the fundamental principle of brainstorming」, 『The Spanish Journal of Psychology』 8(2), 2005 의 초록이 이 원칙을 오스본의 이론으로 소개한다 | 기자가 확인 2026-12-14 (초록만). 오스본의 책은 읽지 않았다. 이 논문의 수치는 본문에 쓰지 않았다 |
-| 상대가 컴퓨터일 뿐이라고 믿으면 사람은 더 솔직하게 털어놓는다 | Gale M. Lucas · Jonathan Gratch · Aisha King · Louis-Philippe Morency, 「It's only a computer: Virtual humans increase willingness to disclose」, 『Computers in Human Behavior』, 2014 | 기자가 확인 2026-12-14 (연구를 소개한 기사). 논문 원문은 읽지 못했다 |
-| 프롬프트 엔지니어링과 컨텍스트 엔지니어링의 뜻과 관계 | 앤트로픽 기술 블로그, 「Effective context engineering for AI agents」, 2025-09-29 | 기자가 확인 2026-12-14 |
-| 하네스 엔지니어링이라는 이름과 뜻 | Mitchell Hashimoto, 「My AI Adoption Journey」, 2026-02-05. Birgitta Böckeler, 「Harness engineering for coding agent users」, martinfowler.com, 2026-04-02 | 기자가 확인 2026-12-14. 하시모토는 글에서 업계에 통하는 이름이 있는지 모르겠다며 자기가 이렇게 부른다고 적었다 |
+| 많이 낸 사람의 아이디어가 평균적으로도 더 좋았으나, 그 관계는 개방성이 높은 사람에게서만 뚜렷했다. 사이먼턴의 「같은 확률 규칙」 | Morten Friis-Olivarius · Bo T. Christensen, [「Not Quite Equal Odds: Openness to Experience Moderates the Relation Between Quantity and Quality of Ideas in Divergent Production」](https://doi.org/10.3389/fpsyg.2019.00355), 『Frontiers in Psychology』 10, 2019 | 기자가 확인 2026-12-14. 사이먼턴의 1997년 원 논문은 읽지 않았고 이 논문이 소개한 대로 적었다. 논지에 불리한 결과(개방성이 낮으면 양이 질로 이어지지 않음)를 본문에 함께 적었다 |
+| 브레인스토밍은 양이 질을 낳는다는 원칙에서 출발했다 | Alex F. Osborn 의 브레인스토밍 이론. Alfredo Muñoz Adánez, [「Does quantity generate quality? Testing the fundamental principle of brainstorming」](https://doi.org/10.1017/S1138741600005096), 『The Spanish Journal of Psychology』 8(2), 2005 의 초록이 이 원칙을 오스본의 이론으로 소개한다 | 기자가 확인 2026-12-14 (초록만). 오스본의 책은 읽지 않았다. 이 논문의 수치는 본문에 쓰지 않았다 |
+| 상대가 컴퓨터일 뿐이라고 믿으면 사람은 더 솔직하게 털어놓는다 | Gale M. Lucas · Jonathan Gratch · Aisha King · Louis-Philippe Morency, [「It's only a computer: Virtual humans increase willingness to disclose」](https://doi.org/10.1016/j.chb.2014.04.043), 『Computers in Human Behavior』, 2014 | 기자가 확인 2026-12-14 (연구를 소개한 기사). 논문 원문은 읽지 못했다 |
+| 프롬프트 엔지니어링과 컨텍스트 엔지니어링의 뜻과 관계 | 앤트로픽 기술 블로그, [「Effective context engineering for AI agents」](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents), 2025-09-29 | 기자가 확인 2026-12-14 |
+| 하네스 엔지니어링이라는 이름과 뜻 | Mitchell Hashimoto, [「My AI Adoption Journey」](https://mitchellh.com/writing/my-ai-adoption-journey), 2026-02-05. Birgitta Böckeler, [「Harness engineering for coding agent users」](https://martinfowler.com/articles/harness-engineering.html), martinfowler.com, 2026-04-02 | 기자가 확인 2026-12-14. 하시모토는 글에서 업계에 통하는 이름이 있는지 모르겠다며 자기가 이렇게 부른다고 적었다 |
 | 대화 내용이 서비스 회사의 서버에 남을 수 있다 | 일반적인 사실로 적었다 | 특정 서비스의 약관을 이번에 확인하지는 않았다 |
 | 2026년 3월 5일 대화의 경과(AI의 설명, AI가 권한 이름, 저자의 결정) | 앞선 판의 기자가 세션 `S044`를 보고 적은 서술 | 이번에 세션 원문을 다시 읽지는 않았다 |
 | 「김치찌개 효과」라는 말이 4월 18일 대화보다 먼저 쓰였다 | 인용의 턴 번호와 날짜(`S054` 2026-03-10, `S093` 2026-04-18) | 기자의 추정. 세션 번호가 날짜순이라는 전제에 기댄다 |
@@ -3020,14 +3020,14 @@ AI가 말끝마다 묻기 때문에 대화가 끊기지 않는다는 점도 저�
 
 | 무엇을 받치나 | 출처 | 확인 |
 | :-- | :-- | :-- |
-| 모모는 묻거나 말해 주지 않고 듣기만 하는데 사람들이 스스로 답을 찾는다. 소설에서 모모가 말을 안 하는 것은 아니다 | Michael Ende, 『Momo』, Thienemann, 1973. 1974년 독일 청소년문학상 | 기자가 확인 2026-12-14 (소설 영어판 2장 본문과 백과사전의 서지 항목) |
-| 풀리지 않는 것은 남에게 설명하다 보면 풀린다. 듣는 사람이 똑똑하거나 질문을 할 필요는 없다 | Heinrich von Kleist, 「Über die allmähliche Verfertigung der Gedanken beim Reden」, 1805~06년 무렵 | 기자가 확인 2026-12-14 (영어 번역문). 집필 연도는 번역 소개 글에 물음표와 함께 적힌 추정이다 |
-| 잘 들어 주는 상대에게 말하면 자기 생각이 또렷해진다. 옳다는 확신은 커지지 않는다 | Guy Itzchakov · Kenneth G. DeMarree · Avraham N. Kluger · Yaara Turjeman-Levi, 「The Listener Sets the Tone」, 『Personality and Social Psychology Bulletin』 44(5), 2018 | 기자가 확인 2026-12-14 (초록) |
+| 모모는 묻거나 말해 주지 않고 듣기만 하는데 사람들이 스스로 답을 찾는다. 소설에서 모모가 말을 안 하는 것은 아니다 | Michael Ende, [『Momo』](https://en.wikipedia.org/wiki/Momo_%28novel%29), Thienemann, 1973. 1974년 독일 청소년문학상 | 기자가 확인 2026-12-14 (소설 영어판 2장 본문과 백과사전의 서지 항목) |
+| 풀리지 않는 것은 남에게 설명하다 보면 풀린다. 듣는 사람이 똑똑하거나 질문을 할 필요는 없다 | Heinrich von Kleist, [「Über die allmähliche Verfertigung der Gedanken beim Reden」](https://www.projekt-gutenberg.org/kleist/gedanken/gedanken.html), 1805~06년 무렵 | 기자가 확인 2026-12-14 (영어 번역문). 집필 연도는 번역 소개 글에 물음표와 함께 적힌 추정이다 |
+| 잘 들어 주는 상대에게 말하면 자기 생각이 또렷해진다. 옳다는 확신은 커지지 않는다 | Guy Itzchakov · Kenneth G. DeMarree · Avraham N. Kluger · Yaara Turjeman-Levi, [「The Listener Sets the Tone」](https://doi.org/10.1177/0146167217747874), 『Personality and Social Psychology Bulletin』 44(5), 2018 | 기자가 확인 2026-12-14 (초록) |
 | 판단하지 않고 듣는 것이 말하는 사람을 바꾼다 (적극적 경청) | Carl R. Rogers · Richard E. Farson, 「Active Listening」, 1957 | 널리 알려진 개념. 이번에 원문을 읽지는 않았다 |
-| 설명하라는 재촉을 받은 학생이 더 많이 배운다 (자기 설명 효과) | Michelene T. H. Chi · Nicholas de Leeuw · Mei-Hung Chiu · Christian LaVancher, 「Eliciting Self-Explanations Improves Understanding」, 『Cognitive Science』 18(3), 1994 | 기자가 확인 2026-12-14 (논문 본문). 스물네 명의 작은 실험이고 글의 이해를 쟀다 |
+| 설명하라는 재촉을 받은 학생이 더 많이 배운다 (자기 설명 효과) | Michelene T. H. Chi · Nicholas de Leeuw · Mei-Hung Chiu · Christian LaVancher, [「Eliciting Self-Explanations Improves Understanding」](https://doi.org/10.1207/s15516709cog1803_3), 『Cognitive Science』 18(3), 1994 | 기자가 확인 2026-12-14 (논문 본문). 스물네 명의 작은 실험이고 글의 이해를 쟀다 |
 | 소크라테스의 문답은 상대 답의 모순을 드러낸다 | 플라톤, 『국가』 1권. 저자가 `S053-T065`에서 든 것을 서술로 옮겼다 | 널리 알려진 내용. 이번에 원문을 읽지는 않았다 |
-| 걸으면 새로운 생각이 늘고(81~100%의 참가자, 한 실험에서 평균 60% 증가), 정답이 하나인 문제는 조금 못 푼다 | Marily Oppezzo · Daniel L. Schwartz, 「Give Your Ideas Some Legs: The Positive Effect of Walking on Creative Thinking」, 『Journal of Experimental Psychology: Learning, Memory, and Cognition』, 2014 | 기자가 확인 2026-12-14 (미국심리학회와 스탠퍼드대학의 발표문. 논문 본문은 읽지 않았다) |
-| 손을 쓰지 않는 통화도 운전자의 주의를 빼앗는다 | David L. Strayer 외, 『Journal of Experimental Psychology: Applied』 9(1), 2003 | 기자가 확인 2026-12-14 (미국심리학회 소식지의 소개 기사) |
+| 걸으면 새로운 생각이 늘고(81~100%의 참가자, 한 실험에서 평균 60% 증가), 정답이 하나인 문제는 조금 못 푼다 | Marily Oppezzo · Daniel L. Schwartz, [「Give Your Ideas Some Legs: The Positive Effect of Walking on Creative Thinking」](https://doi.org/10.1037/a0036577), 『Journal of Experimental Psychology: Learning, Memory, and Cognition』, 2014 | 기자가 확인 2026-12-14 (미국심리학회와 스탠퍼드대학의 발표문. 논문 본문은 읽지 않았다) |
+| 손을 쓰지 않는 통화도 운전자의 주의를 빼앗는다 | David L. Strayer 외, [『Journal of Experimental Psychology: Applied』](https://doi.org/10.1037/1076-898x.9.1.23) 9(1), 2003 | 기자가 확인 2026-12-14 (미국심리학회 소식지의 소개 기사) |
 | 시니어 교육생의 노래 | 저자의 교육 발화 | 저자의 말을 서술로 옮기고 끝에 따옴 글을 붙였다. 익명 |
 | 말할 때가 타이핑할 때보다 새 생각이 잘 난다 | 저자의 경험 (`S045-T138`) | 확인 못 함. 받쳐 줄 실험을 찾지 못했다 |
 
@@ -3354,13 +3354,13 @@ AI는 저자의 책이 잘되어도 얻는 것이 없고, 저자도 그 점을 �
 
 | 무엇을 받치나 | 출처 | 확인 |
 | :-- | :-- | :-- |
-| AI는 사용자의 말에 맞추는 쪽으로 기운다. 사용자가 좋아한다고 하면 평가가 후해지고, 의심하면 맞는 답도 바꾼다. 사람들의 선호 자료도 자기 생각과 맞는 답을 더 높게 쳤다 | Mrinank Sharma 외, 「Towards Understanding Sycophancy in Language Models」, 2023 (arXiv 2310.13548) | 기자가 확인 2026-12-14. 2023년의 AI 다섯 종을 시험한 것이다 |
-| AI 열한 종이 사용자의 행동을 사람보다 50% 더 자주 옳다고 해 주었다. 참가자는 자기가 옳다는 확신이 커졌고 맞장구치는 AI를 더 믿었다 | Myra Cheng 외, 「Sycophantic AI Decreases Prosocial Intentions and Promotes Dependence」, 2025 (arXiv 2510.01395) | 기자가 확인 2026-12-14 (초록). 심사 전 논문이다. 참가자 1,604명 |
-| 실패를 이미 일어난 일로 놓고 까닭을 적어 본다 (사전 부검) | Gary Klein, 「Performing a Project Premortem」, 『Harvard Business Review』, 2007년 9월 | 기자가 확인 2026-12-14. 클라인이 근거로 든 1989년 연구(Mitchell · Russo · Pennington)는 원문을 읽지 못해 본문에 수치를 쓰지 않았다 |
+| AI는 사용자의 말에 맞추는 쪽으로 기운다. 사용자가 좋아한다고 하면 평가가 후해지고, 의심하면 맞는 답도 바꾼다. 사람들의 선호 자료도 자기 생각과 맞는 답을 더 높게 쳤다 | Mrinank Sharma 외, [「Towards Understanding Sycophancy in Language Models」](https://arxiv.org/abs/2310.13548), 2023 (arXiv 2310.13548) | 기자가 확인 2026-12-14. 2023년의 AI 다섯 종을 시험한 것이다 |
+| AI 열한 종이 사용자의 행동을 사람보다 50% 더 자주 옳다고 해 주었다. 참가자는 자기가 옳다는 확신이 커졌고 맞장구치는 AI를 더 믿었다 | Myra Cheng 외, [「Sycophantic AI Decreases Prosocial Intentions and Promotes Dependence」](https://arxiv.org/abs/2510.01395), 2025 (arXiv 2510.01395) | 기자가 확인 2026-12-14 (초록). 심사 전 논문이다. 참가자 1,604명 |
+| 실패를 이미 일어난 일로 놓고 까닭을 적어 본다 (사전 부검) | Gary Klein, [「Performing a Project Premortem」](https://hbr.org/2007/09/performing-a-project-premortem), 『Harvard Business Review』, 2007년 9월 | 기자가 확인 2026-12-14. 클라인이 근거로 든 1989년 연구(Mitchell · Russo · Pennington)는 원문을 읽지 못해 본문에 수치를 쓰지 않았다 |
 | 역할로 하는 반대는 처음 생각을 더 굳히고, 진심 어린 반대가 새 생각과 태도 변화를 낳는다 (이 장의 방법에 불리한 근거) | Charlan Nemeth · Connell · Rogers · Brown, 「Improving Decision Making by Means of Dissent」, 『Journal of Applied Social Psychology』 31(1), 2001 | 기자가 확인 2026-12-14 (초록의 요지와 2차 요약). 논문 전문은 읽지 못했다. 사람과 AI 사이에서도 같은지는 확인 못 함 |
-| 진심 어린 반대가 듣는 사람의 생각을 더 자극한다는 네메스 자신의 설명 | Charlan Nemeth 인터뷰, 『Behavioral Scientist』, 2018년 7월 (책 『In Defense of Troublemakers』 관련) | 기자가 확인 2026-12-14 |
+| 진심 어린 반대가 듣는 사람의 생각을 더 자극한다는 네메스 자신의 설명 | Charlan Nemeth 인터뷰, [『Behavioral Scientist』](https://behavioralscientist.org/stop-playing-devils-advocate-and-other-advice-for-better-decision-making/), 2018년 7월 (책 『In Defense of Troublemakers』 관련) | 기자가 확인 2026-12-14 |
 | 사람은 가진 믿음에 맞는 쪽으로 증거를 찾고 해석한다 (확증 편향) | Raymond S. Nickerson, 「Confirmation Bias: A Ubiquitous Phenomenon in Many Guises」, 『Review of General Psychology』 2(2), 1998 | 기자가 확인 2026-12-14. 요약이 확증 편향을 키운다는 것을 직접 잰 연구는 찾지 못했다. 그 연결은 저자와 기자의 추론이다 |
-| 업계의 「스케일링」은 모델 · 데이터 · 연산량과 성능의 관계를 가리킨다 | Jared Kaplan 외, 「Scaling Laws for Neural Language Models」, 2020 | 앞선 판의 기자가 2026-09-06에 확인했다고 적은 것이다. 이번에 다시 읽지는 않았다 |
+| 업계의 「스케일링」은 모델 · 데이터 · 연산량과 성능의 관계를 가리킨다 | Jared Kaplan 외, [「Scaling Laws for Neural Language Models」](https://arxiv.org/abs/2001.08361v1), 2020 | 앞선 판의 기자가 2026-09-06에 확인했다고 적은 것이다. 이번에 다시 읽지는 않았다 |
 | 악마의 변호인을 세운다, 요약을 시키면 내 믿음을 확인해 주는 기계가 된다 | 저자의 글 「생각 던지기 (Thought Casting)」, 「지식 생성은 학습이 아니라 편향에서 시작한다」 | 저자의 글을 서술로 옮겼다. 앞선 판의 기록을 따랐고 이번에 그 글을 다시 읽지는 않았다 |
 | 대화 98건, 주고받은 말 4,875번 | 앞선 판 일러두기의 수, 2026-09-07에 센 값 | 앞선 판의 이 장에는 97건, 4,608번으로 적혀 있었다. 대화 자료는 더 찾아지면 늘 수는 있어도 줄지는 않는다는 저자의 뜻에 따라 큰 쪽으로 맞췄다 |
 
@@ -3619,20 +3619,20 @@ AI가 그런 발상을 할 수 있는지 없는지를 기자가 증명할 수는
 
 | 무엇을 받치나 | 출처 | 확인 |
 | :-- | :-- | :-- |
-| AI를 쓴 개인이 AI 없는 두 사람 팀과 맞먹는 성과를 냈다. AI를 쓰면 전공에 따른 치우침이 줄었다. AI에 많이 기댄 제안일수록 서로 비슷했다 | Fabrizio Dell'Acqua 외, 「The Cybernetic Teammate: A Field Experiment on Generative AI Reshaping Teamwork and Expertise」, NBER Working Paper 33641, 2025 (하버드 경영대학원 Working Paper 25-043) | 기자가 확인 2026-12-14 (논문 본문과 워릭 경영대학원 해설). AI를 쓴 개인과 AI 없는 팀의 차이를 직접 견준 검정은 논문에 없다 |
+| AI를 쓴 개인이 AI 없는 두 사람 팀과 맞먹는 성과를 냈다. AI를 쓰면 전공에 따른 치우침이 줄었다. AI에 많이 기댄 제안일수록 서로 비슷했다 | Fabrizio Dell'Acqua 외, [「The Cybernetic Teammate: A Field Experiment on Generative AI Reshaping Teamwork and Expertise」](https://www.nber.org/papers/w33641), NBER Working Paper 33641, 2025 (하버드 경영대학원 Working Paper 25-043) | 기자가 확인 2026-12-14 (논문 본문과 워릭 경영대학원 해설). AI를 쓴 개인과 AI 없는 팀의 차이를 직접 견준 검정은 논문에 없다 |
 | 잡스와 워즈니악 | 저자의 비유. 첫 애플 컴퓨터를 워즈니악이 설계했다는 것은 널리 알려진 사실 | 이번에 따로 확인하지 않았다 |
 | 「아끼는 문장을 죽여라」 | Arthur Quiller-Couch, 『On the Art of Writing』, 1916 (1913~14년 케임브리지 강의) | 널리 알려진 말. 이번에 원문을 다시 읽지는 않았다. 저자가 「누군가」라고 한 사람이 이 사람인지는 알 수 없다 |
-| 밀턴은 실명한 뒤 『실낙원』을 외워 지어 받아 적게 했다 | 모건 도서관, 「John Milton's Paradise Lost」 원고 해설 | 기자가 확인 2026-12-14. 딸들이 받아 적었다는 것은 확인 못 함 |
-| 도스토옙스키는 『노름꾼』을 속기사 안나 스니트키나에게 불러 기한 안에 끝냈다 | 영어 위키백과 「Anna Dostoevskaya」「The Gambler (novel)」 항목 | 기자가 확인 2026-12-14 (시작일 10월 4일, 기한 11월 1일, 9년 조건). 「26일」은 확인 못 함 |
-| 헨리 제임스의 구술과 그것이 문체에 끼친 영향 | Theodora Bosanquet, 『Henry James at Work』, 1924 | 기자가 확인 2026-12-14 (구텐베르크 프로젝트 전문). 구술을 1890년대 후반에 시작했다는 것은 앞선 판의 기록을 따랐다 |
-| 처칠은 비서에게 불러 쓰고 여러 번 고쳤다 | Richard M. Langworth, 「How Churchill Polished and Improved His Writing by Constant Revision」 | 기자가 확인 2026-12-14. 앞선 판의 「1900년부터 전부 구술」은 확인하지 못해 뺐다. 노벨 문학상 1953년은 널리 알려진 사실 |
+| 밀턴은 실명한 뒤 『실낙원』을 외워 지어 받아 적게 했다 | 모건 도서관, [「John Milton's Paradise Lost」](https://www.themorgan.org/collection/John-Miltons-Paradise-Lost) 원고 해설 | 기자가 확인 2026-12-14. 딸들이 받아 적었다는 것은 확인 못 함 |
+| 도스토옙스키는 『노름꾼』을 속기사 안나 스니트키나에게 불러 기한 안에 끝냈다 | 영어 위키백과 [「Anna Dostoevskaya」](https://en.wikipedia.org/wiki/Anna_Dostoevskaya)「[The Gambler](https://en.wikipedia.org/wiki/The_Gambler_%28novel%29) (novel)」 항목 | 기자가 확인 2026-12-14 (시작일 10월 4일, 기한 11월 1일, 9년 조건). 「26일」은 확인 못 함 |
+| 헨리 제임스의 구술과 그것이 문체에 끼친 영향 | Theodora Bosanquet, [『Henry James at Work』](https://www.press.umich.edu/isbn/978-0-472-11571-6), 1924 | 기자가 확인 2026-12-14 (구텐베르크 프로젝트 전문). 구술을 1890년대 후반에 시작했다는 것은 앞선 판의 기록을 따랐다 |
+| 처칠은 비서에게 불러 쓰고 여러 번 고쳤다 | Richard M. Langworth, [「How Churchill Polished and Improved His Writing by Constant Revision」](https://richardlangworth.com/constant-revision) | 기자가 확인 2026-12-14. 앞선 판의 「1900년부터 전부 구술」은 확인하지 못해 뺐다. 노벨 문학상 1953년은 널리 알려진 사실 |
 | 루만의 원고는 비서가 정서해 돌려주었다 | 빌레펠트 대학 니클라스 루만 아카이브, 「유고 개관」 | 앞선 판의 기자가 2026-09-06 확인. 이번에는 페이지가 열리지 않아 다시 읽지 못했다. 앞선 판의 「일흔 권」은 확인하지 못해 뺐다 |
-| 첫 번째 결집에서 아난다가 가르침을 읊었다. 역사성에는 이견이 있다. 경전은 기원전 1세기 스리랑카에서 처음 글로 적혔다 | 영어 위키백과 「Buddhist councils」 항목 | 기자가 확인 2026-12-14. 백과사전 수준의 확인이다 |
-| 소크라테스는 글을 남기지 않았다. 플라톤이 적은 소크라테스가 얼마나 실제와 같은지는 다툼이 있다 | Debra Nails, 「Socrates」, 스탠퍼드 철학 백과 | 기자가 확인 2026-12-14. 「중기 이후 대화편의 소크라테스는 플라톤의 생각을 말한다」는 것은 널리 알려진 견해로 적었다 |
-| 마태복음은 지은이를 밝히지 않았고, 마태가 썼다는 말은 파피아스에게서 처음 나온다 | 영어 위키백과 「Gospel of Matthew」 항목 | 기자가 확인 2026-12-14. 백과사전 수준의 확인이다 |
-| AI의 도움을 알리면 글의 평가와 글쓴이의 몫이 깎인다 | Zhuoyan Li · Chen Liang · Jing Peng · Ming Yin, 「How Does the Disclosure of AI Assistance Affect the Perceptions of Writing?」, arXiv 2410.04545, 2024 | 기자가 확인 2026-12-14 |
-| AI 탐지기는 비원어민의 글을 AI의 글로 잘못 판정하는 일이 많다 | Weixin Liang 외, 「GPT detectors are biased against non-native English writers」, 『Patterns』 4(7), 2023 | 기자가 확인 2026-12-14 |
-| 블루오션은 구매자가 얻는 가치에서 출발한다 | 김위찬 · 르네 마보안, 『블루오션 전략』, 2005 | 널리 알려진 내용. 이번에 원문을 다시 읽지는 않았다 |
+| 첫 번째 결집에서 아난다가 가르침을 읊었다. 역사성에는 이견이 있다. 경전은 기원전 1세기 스리랑카에서 처음 글로 적혔다 | 영어 위키백과 [「Buddhist councils」](https://en.wikipedia.org/wiki/Buddhist_councils) 항목 | 기자가 확인 2026-12-14. 백과사전 수준의 확인이다 |
+| 소크라테스는 글을 남기지 않았다. 플라톤이 적은 소크라테스가 얼마나 실제와 같은지는 다툼이 있다 | Debra Nails, [「Socrates」](https://plato.stanford.edu/entries/socrates/), 스탠퍼드 철학 백과 | 기자가 확인 2026-12-14. 「중기 이후 대화편의 소크라테스는 플라톤의 생각을 말한다」는 것은 널리 알려진 견해로 적었다 |
+| 마태복음은 지은이를 밝히지 않았고, 마태가 썼다는 말은 파피아스에게서 처음 나온다 | 영어 위키백과 [「Gospel of Matthew」](https://en.wikipedia.org/wiki/Gospel_of_Matthew) 항목 | 기자가 확인 2026-12-14. 백과사전 수준의 확인이다 |
+| AI의 도움을 알리면 글의 평가와 글쓴이의 몫이 깎인다 | Zhuoyan Li · Chen Liang · Jing Peng · Ming Yin, [「How Does the Disclosure of AI Assistance Affect the Perceptions of Writing?」](https://arxiv.org/abs/2410.04545), arXiv 2410.04545, 2024 | 기자가 확인 2026-12-14 |
+| AI 탐지기는 비원어민의 글을 AI의 글로 잘못 판정하는 일이 많다 | Weixin Liang 외, [「GPT detectors are biased against non-native English writers」](https://doi.org/10.1016/j.patter.2023.100779), 『Patterns』 4(7), 2023 | 기자가 확인 2026-12-14 |
+| 블루오션은 구매자가 얻는 가치에서 출발한다 | 김위찬 · 르네 마보안, [『블루오션 전략』](https://www.blueoceanstrategy.com/books/blue-ocean-strategy-book/), 2005 | 널리 알려진 내용. 이번에 원문을 다시 읽지는 않았다 |
 | 하나의 노트에서 칼럼, 강의, 책이 나온다 | 저자의 설계 문서 | 앞선 판이 서술로 옮긴 것을 따랐다 |
 | 45만 자, 왕복 열네 번, 열일곱 달, 검사 열두 가지 | 앞선 판 원고와 작업 기록 | 앞선 판의 숫자를 그대로 옮겼다 |
 
@@ -3989,16 +3989,16 @@ AI가 끝내 동의해 주지 않을 때는 어떻게 되는가. 저자는 그�
 
 | 무엇을 받치나 | 출처 | 확인 |
 | :-- | :-- | :-- |
-| 본인에게 새롭고 의미 있는 깨달음도 창의성이다 (창의성의 네 층: mini-c, little-c, Pro-c, Big-C). 누구나 mini-c에서 시작한다 | James C. Kaufman · Ronald A. Beghetto, 「Beyond Big and Little: The Four C Model of Creativity」, 『Review of General Psychology』 13(1), 2009, 1~12쪽 | 기자가 확인 2026-12-14 |
-| 초등학교 2학년 학생의 예 | Ronald A. Beghetto, 「Fundamentals of Creativity」, 『Educational Leadership』 70(5), 2013 | 기자가 확인 2026-12-14 |
-| 개인적 창의성과 역사적 창의성. 창의적인 것은 새롭고 놀랍고 가치 있다. 개인적 창의성이 더 근본이다 | 스탠퍼드 철학 백과, 「Creativity」 항목 (Dustin Stokes, 2023). 이 항목이 Margaret A. Boden의 2004년 저작을 인용한다 | 백과 항목은 기자가 확인 2026-12-14. 보든의 책 자체는 읽지 않았다 |
-| 출생 순서는 성격에 영향이 없었고 지능만 조금 달랐다 (미국 5,240명, 영국 4,489명, 독일 10,457명. 순서 하나에 지능 1.5점쯤, 두 자녀 가정에서 맏이가 높을 확률 52%) | Julia M. Rohrer · Boris Egloff · Stefan C. Schmukle, 「Examining the effects of birth order on personality」, 『PNAS』 112(46), 2015, 14224~14229쪽 | 기자가 확인 2026-12-14. 저자의 논지에 불리한 근거다 |
-| 파이어폭스·크롬 사용자가 익스플로러·사파리 사용자보다 15%쯤 오래 근무했고 성과도 좋았다 | Michael Housman의 분석. Adam Grant, 『오리지널스』, 2016 에 소개 | 그랜트가 2016년 방송 대담에서 직접 설명한 내용을 기자가 확인 2026-12-14. 하우스먼의 원자료와 표본 크기는 확인 못 함 |
-| 코미디언 가운데 막내가 많다 | Adam Grant, 『오리지널스』, 2016 | 앞선 판의 기자가 2026-09-06에 확인했다고 적은 것이다. 이번에 다시 읽지는 않았다 |
-| 아이들은 집에서 1분에 한 개에서 세 개꼴로 질문한다. 답이 시원치 않으면 되묻거나 스스로 설명한다. 유아원에서는 그런 대화가 거의 없다 | Michelle M. Chouinard, 2007 · Frazier, Gelman, Wellman, 2009 · Tizard, Hughes, 1984. 「What Children Learn from Questioning」, 『Educational Leadership』 73(1), 2015 에 정리된 것 | 정리한 글은 기자가 확인 2026-12-14. 세 연구의 원문은 읽지 못했다 |
-| 유동 지능과 결정 지능의 구분 | Raymond B. Cattell · John L. Horn. 대표 논문은 Horn · Cattell, 「Age differences in fluid and crystallized intelligence」, 『Acta Psychologica』 26, 1967 | 널리 알려진 개념. 원문은 읽지 못했다 |
-| 처리 속도는 십 대 후반, 단기 기억은 이십 대 초반에서 서른 무렵, 어휘는 쉰에서 예순다섯 무렵에 정점이다 | Joshua K. Hartshorne · Laura T. Germine, 「When Does Cognitive Functioning Peak?」, 『Psychological Science』 26(4), 2015, 433~443쪽 | 기자가 확인 2026-12-14 |
-| AI의 도움은 한 사람의 글을 낫게 하고 여럿의 글을 비슷하게 만든다 | Doshi · Hauser, 『Science Advances』 10(28), 2024 | 프롤로그에서 확인한 것을 다시 썼다 |
+| 본인에게 새롭고 의미 있는 깨달음도 창의성이다 (창의성의 네 층: mini-c, little-c, Pro-c, Big-C). 누구나 mini-c에서 시작한다 | James C. Kaufman · Ronald A. Beghetto, [「Beyond Big and Little: The Four C Model of Creativity」](https://doi.org/10.1037/a0013688), 『Review of General Psychology』 13(1), 2009, 1~12쪽 | 기자가 확인 2026-12-14 |
+| 초등학교 2학년 학생의 예 | Ronald A. Beghetto, [「Fundamentals of Creativity」](https://ascd.org/el/articles/fundamentals-of-creativity), 『Educational Leadership』 70(5), 2013 | 기자가 확인 2026-12-14 |
+| 개인적 창의성과 역사적 창의성. 창의적인 것은 새롭고 놀랍고 가치 있다. 개인적 창의성이 더 근본이다 | 스탠퍼드 철학 백과, [「Creativity」](https://plato.stanford.edu/entries/creativity/) 항목 (Dustin Stokes, 2023). 이 항목이 Margaret A. Boden의 2004년 저작을 인용한다 | 백과 항목은 기자가 확인 2026-12-14. 보든의 책 자체는 읽지 않았다 |
+| 출생 순서는 성격에 영향이 없었고 지능만 조금 달랐다 (미국 5,240명, 영국 4,489명, 독일 10,457명. 순서 하나에 지능 1.5점쯤, 두 자녀 가정에서 맏이가 높을 확률 52%) | Julia M. Rohrer · Boris Egloff · Stefan C. Schmukle, [「Examining the effects of birth order on personality」](https://doi.org/10.1073/pnas.1506451112), 『PNAS』 112(46), 2015, 14224~14229쪽 | 기자가 확인 2026-12-14. 저자의 논지에 불리한 근거다 |
+| 파이어폭스·크롬 사용자가 익스플로러·사파리 사용자보다 15%쯤 오래 근무했고 성과도 좋았다 | Michael Housman의 분석. Adam Grant, [『오리지널스』](https://www.penguinrandomhouse.com/books/318648/originals-by-adam-grant/), 2016 에 소개 | 그랜트가 2016년 방송 대담에서 직접 설명한 내용을 기자가 확인 2026-12-14. 하우스먼의 원자료와 표본 크기는 확인 못 함 |
+| 코미디언 가운데 막내가 많다 | Adam Grant, [『오리지널스』](https://www.penguinrandomhouse.com/books/318648/originals-by-adam-grant/), 2016 | 앞선 판의 기자가 2026-09-06에 확인했다고 적은 것이다. 이번에 다시 읽지는 않았다 |
+| 아이들은 집에서 1분에 한 개에서 세 개꼴로 질문한다. 답이 시원치 않으면 되묻거나 스스로 설명한다. 유아원에서는 그런 대화가 거의 없다 | Michelle M. Chouinard, 2007 · Frazier, Gelman, Wellman, 2009 · Tizard, Hughes, 1984. [「What Children Learn from Questioning」](https://ascd.org/el/articles/what-children-learn-from-questioning), 『Educational Leadership』 73(1), 2015 에 정리된 것 | 정리한 글은 기자가 확인 2026-12-14. 세 연구의 원문은 읽지 못했다 |
+| 유동 지능과 결정 지능의 구분 | Raymond B. Cattell · John L. Horn. 대표 논문은 Horn · Cattell, [「Age differences in fluid and crystallized intelligence」](https://doi.org/10.1016/0001-6918%2867%2990011-x), 『Acta Psychologica』 26, 1967 | 널리 알려진 개념. 원문은 읽지 못했다 |
+| 처리 속도는 십 대 후반, 단기 기억은 이십 대 초반에서 서른 무렵, 어휘는 쉰에서 예순다섯 무렵에 정점이다 | Joshua K. Hartshorne · Laura T. Germine, [「When Does Cognitive Functioning Peak?」](https://doi.org/10.1177/0956797614567339), 『Psychological Science』 26(4), 2015, 433~443쪽 | 기자가 확인 2026-12-14 |
+| AI의 도움은 한 사람의 글을 낫게 하고 여럿의 글을 비슷하게 만든다 | [Doshi · Hauser](https://doi.org/10.1126/sciadv.adn5290), 『Science Advances』 10(28), 2024 | 프롤로그에서 확인한 것을 다시 썼다 |
 | 블록체인 교육에서 열에 하나, 노트 프로그램에서 열에 일곱이 포기 | 저자의 글과 교육 발화 모음 | 저자의 어림이다. 조사한 수치가 아니다 |
 | 「친구와 대화하는 법을 가르치는 학원은 없다」 | 저자의 글 | 저자의 글을 서술로 옮겼다 |
 | 앞선 판에 있던 「기억을 맡는 뇌 부위가 나이와 함께 작아진다」 | 없음 | 확인 못 함. 이번 판에서 뺐다 |
@@ -4231,20 +4231,20 @@ AI가 법 조문의 초안을 쓰지 못한다는 뜻은 아니다. 저자가 �
 
 | 무엇을 받치나 | 출처 | 확인 |
 | :-- | :-- | :-- |
-| AI를 만드는 쪽에서 기본소득을 말한다. 올트먼의 2016년 발언과 그가 돈을 댄 실험(약 천 명, 월 천 달러, 3년, 취업률 2%쯤 낮고 주 1.3시간 덜 일함) | OpenResearch 무조건 현금 지급 연구, 2024년 발표. 『The Register』 2024-07-23 보도로 읽음 | 기자가 확인 2026-12-14 (보도 기사. 연구 원문은 읽지 않았다) |
-| 조건부 기본소득, 큰 정부, 자본 과세 | Daniel Susskind, 『A World Without Work』(노동의 시대는 끝났다), 2020 | 기자가 확인 2026-12-14 (『strategy+business』 서평. 책을 직접 읽지는 않았다. 앞선 판에 있던 「거대 기술 기업 견제」는 이번에 확인하지 못해 뺐다) |
-| 핀란드 기본소득 실험: 2017~2018, 2,000명, 월 560유로, 고용일 평균 78일로 엿새 많음, 효과는 작고 다른 제도의 효과와 가를 수 없음, 설문 응답률 23% | 핀란드 사회보건부, 기본소득 실험 최종 결과 발표문, 2020 | 기자가 확인 2026-12-14. 앞선 판의 삶의 만족 점수(7.3 대 6.8)와 대조군 고용일(73일)은 이번에 읽은 발표문에 없어 본문에서 뺐다 |
-| 농사짓는 아그타족이 채집하는 아그타족보다 한 주에 10시간쯤 더 일한다 | Mark Dyble 외, 「Engagement in agricultural work is associated with reduced leisure time among Agta hunter-gatherers」, 『Nature Human Behaviour』, 2019 | 기자가 확인 2026-12-14 (케임브리지대학 발표문) |
-| 1870년 무렵 연 3,000시간 넘던 노동시간이 그 뒤 절반쯤으로 줄었다 (저자의 말에 불리한 근거) | Charlie Giattino · Esteban Ortiz-Ospina, 「Are we working more than ever?」, Our World in Data, 2020. 원자료는 Huberman · Minns, 2007 | 기자가 확인 2026-12-14 |
-| 산업화 초기 영국의 노동시간이 늘었다 | Hans-Joachim Voth, 「Time and Work in Eighteenth-Century London」 및 『Time and Work in England 1750–1830』, 2000 | 확인 못 함. 초록만 읽었고, 초록에는 노동시간이 「빠르게 달라졌다」고만 적혀 있다. 늘었다는 것은 알려진 내용을 따랐다 |
-| 케인스의 주 15시간 노동 예측 | John Maynard Keynes, 「Economic Possibilities for our Grandchildren」, 1930 | 널리 알려진 내용. 이번에 원문을 다시 읽지는 않았다 |
+| AI를 만드는 쪽에서 기본소득을 말한다. 올트먼의 2016년 발언과 그가 돈을 댄 실험(약 천 명, 월 천 달러, 3년, 취업률 2%쯤 낮고 주 1.3시간 덜 일함) | OpenResearch 무조건 현금 지급 연구, 2024년 발표. [『The Register』 2024-07-23 보도](https://www.theregister.com/2024/07/23/sam_altman_basic_income/)로 읽음 | 기자가 확인 2026-12-14 (보도 기사. 연구 원문은 읽지 않았다) |
+| 조건부 기본소득, 큰 정부, 자본 과세 | Daniel Susskind, [『A World Without Work』](https://www.penguin.co.uk/books/306864/a-world-without-work-by-susskind-daniel/9780141986807)(노동의 시대는 끝났다), 2020 | 기자가 확인 2026-12-14 (『strategy+business』 서평. 책을 직접 읽지는 않았다. 앞선 판에 있던 「거대 기술 기업 견제」는 이번에 확인하지 못해 뺐다) |
+| 핀란드 기본소득 실험: 2017~2018, 2,000명, 월 560유로, 고용일 평균 78일로 엿새 많음, 효과는 작고 다른 제도의 효과와 가를 수 없음, 설문 응답률 23% | 핀란드 사회보건부, [기본소득 실험 최종 결과 발표문](https://stm.fi/en/-/perustulokokeilun-tulokset-tyollisyysvaikutukset-vahaisia-toimeentulo-ja-psyykkinen-terveys-koettiin-paremmaksi), 2020 | 기자가 확인 2026-12-14. 앞선 판의 삶의 만족 점수(7.3 대 6.8)와 대조군 고용일(73일)은 이번에 읽은 발표문에 없어 본문에서 뺐다 |
+| 농사짓는 아그타족이 채집하는 아그타족보다 한 주에 10시간쯤 더 일한다 | Mark Dyble 외, [「Engagement in agricultural work is associated with reduced leisure time among Agta hunter-gatherers」](https://doi.org/10.1038/s41562-019-0614-6), 『Nature Human Behaviour』, 2019 | 기자가 확인 2026-12-14 (케임브리지대학 발표문) |
+| 1870년 무렵 연 3,000시간 넘던 노동시간이 그 뒤 절반쯤으로 줄었다 (저자의 말에 불리한 근거) | Charlie Giattino · Esteban Ortiz-Ospina, [「Are we working more than ever?」](https://ourworldindata.org/working-more-than-ever), Our World in Data, 2020. 원자료는 Huberman · Minns, 2007 | 기자가 확인 2026-12-14 |
+| 산업화 초기 영국의 노동시간이 늘었다 | Hans-Joachim Voth, [「Time and Work in Eighteenth-Century London」](https://doi.org/10.1017/S0022050700019872) 및 『Time and Work in England 1750–1830』, 2000 | 확인 못 함. 초록만 읽었고, 초록에는 노동시간이 「빠르게 달라졌다」고만 적혀 있다. 늘었다는 것은 알려진 내용을 따랐다 |
+| 케인스의 주 15시간 노동 예측 | John Maynard Keynes, [「Economic Possibilities for our Grandchildren」](https://doi.org/10.1017/UPO9781139524162.031), 1930 | 널리 알려진 내용. 이번에 원문을 다시 읽지는 않았다 |
 | 알파 센타우리까지의 거리 | 천문학의 통설 (약 4.2~4.4광년) | 이번에 따로 확인하지 않았다 |
-| 사람의 문화는 고친 것을 잃지 않고 쌓는다 (톱니바퀴 효과) | Michael Tomasello, 『The Cultural Origins of Human Cognition』, 1999 | 널리 알려진 개념. 이번에 원문을 다시 읽지는 않았다 |
-| 평소의 과학은 틀을 지키고, 틀은 소수의 문제 제기로 바뀐다 | Thomas S. Kuhn, 『과학혁명의 구조』, 1962 | 널리 알려진 개념. 이번에 원문을 다시 읽지는 않았다 |
-| 고집하는 소수가 4분의 1쯤 되면 집단의 규칙이 넘어간다 | Damon Centola 외, 「Experimental evidence for tipping points in social convention」, 『Science』, 2018 | 기자가 확인 2026-12-14 (펜실베이니아대학 발표문) |
-| 코페르니쿠스는 프톨레마이오스의 관측에 크게 기댔다 | 스탠퍼드 철학 백과, 「Nicolaus Copernicus」 항목 | 기자가 확인 2026-12-14. 「스물일곱 번」이라는 횟수는 이 항목에 없고, 앞선 판의 기자가 2026-09-06에 확인했다고 적은 것이다 |
+| 사람의 문화는 고친 것을 잃지 않고 쌓는다 (톱니바퀴 효과) | Michael Tomasello, [『The Cultural Origins of Human Cognition』](https://www.hup.harvard.edu/books/9780674005822), 1999 | 널리 알려진 개념. 이번에 원문을 다시 읽지는 않았다 |
+| 평소의 과학은 틀을 지키고, 틀은 소수의 문제 제기로 바뀐다 | Thomas S. Kuhn, [『과학혁명의 구조』](https://www.press.uchicago.edu/ucp/books/book/chicago/S/bo13179781.html), 1962 | 널리 알려진 개념. 이번에 원문을 다시 읽지는 않았다 |
+| 고집하는 소수가 4분의 1쯤 되면 집단의 규칙이 넘어간다 | Damon Centola 외, [「Experimental evidence for tipping points in social convention」](https://doi.org/10.1126/science.aas8827), 『Science』, 2018 | 기자가 확인 2026-12-14 (펜실베이니아대학 발표문) |
+| 코페르니쿠스는 프톨레마이오스의 관측에 크게 기댔다 | 스탠퍼드 철학 백과, [「Nicolaus Copernicus」](https://plato.stanford.edu/entries/copernicus/) 항목 | 기자가 확인 2026-12-14. 「스물일곱 번」이라는 횟수는 이 항목에 없고, 앞선 판의 기자가 2026-09-06에 확인했다고 적은 것이다 |
 | 갈릴레오의 다툼은 지동설이었다 | 과학사의 통설 | 앞선 판의 기자가 적은 바로잡음을 본문으로 옮겼다 |
-| AI의 도움은 한 사람의 글을 낫게 하고 여럿의 글을 비슷하게 만든다. 창의성 점수가 낮던 사람이 가장 크게 나아졌다 | Anil R. Doshi · Oliver P. Hauser, 「Generative AI enhances individual creativity but reduces the collective diversity of novel content」, 『Science Advances』 10(28), 2024 | 기자가 확인 2026-12-14 |
+| AI의 도움은 한 사람의 글을 낫게 하고 여럿의 글을 비슷하게 만든다. 창의성 점수가 낮던 사람이 가장 크게 나아졌다 | Anil R. Doshi · Oliver P. Hauser, [「Generative AI enhances individual creativity but reduces the collective diversity of novel content」](https://doi.org/10.1126/sciadv.adn5290), 『Science Advances』 10(28), 2024 | 기자가 확인 2026-12-14 |
 | 사자와 영양 | 저자의 글 「트리플 브레인의 철학」 | 저자의 글을 서술로 옮겼다 |
 | 「창조적 파괴」는 슘페터의 말이다. 마녀사냥은 16~17세기에 가장 심했다 | 경제학사와 역사학의 통설 | 이번에 따로 확인하지 않았다 |
 
@@ -4393,16 +4393,16 @@ AI가 법 조문의 초안을 쓰지 못한다는 뜻은 아니다. 저자가 �
 
 | 무엇을 받치나 | 출처 | 확인 |
 | :-- | :-- | :-- |
-| 익숙한 조합 위에 낯선 조합을 조금 섞은 논문이 많이 인용될 확률이 두 배 가까이 높다 (상위 5%에 드는 비율이 백 편당 9.11편. 익숙하기만 하면 5.82편, 낯설기만 하면 5.33편, 둘 다 낮으면 2.05편. 논문 1,790만 편) | Brian Uzzi · Satyam Mukherjee · Michael Stringer · Ben Jones, 「Atypical Combinations and Scientific Impact」, 『Science』 342(6157), 468–472, 2013 | 기자가 확인 2026-12-14 (논문 원문과 켈로그 경영대학원 소개 글). 과학 논문의 인용 수를 잰 연구다 |
-| 전형성과 새로움은 둘 다 선호를 높이지만 서로를 깎는다. 마야 원칙 | Paul Hekkert · Dirk Snelders · Piet van Wieringen, 「'Most advanced, yet acceptable': Typicality and novelty as joint predictors of aesthetic preference in industrial design」, 『British Journal of Psychology』 94, 111–124, 2003. 마야 원칙은 Raymond Loewy, 1951 | 기자가 확인 2026-12-14 (논문 요약문을 읽었다. 논문 원문과 로위의 책은 읽지 못했다) |
-| 고집하는 소수가 4분의 1쯤 되면 집단의 규칙이 넘어간다 | Damon Centola 외, 「Experimental evidence for tipping points in social convention」, 『Science』, 2018 | [16장](#ch16)에서 확인한 것을 다시 썼다 |
-| 고흐가 생전에 판 것이 확실한 유화는 「붉은 포도밭」이고, 안나 보흐가 400프랑에 샀다 | Martin Bailey, 『The Art Newspaper』, 2022-09-23 기사 | 기자가 확인 2026-12-14. 다른 판매가 몇 건 더 있었다는 서술은 영어 위키백과 「Posthumous fame of Vincent van Gogh」 항목에서 읽었다 |
-| 오리에의 고흐 평론 (1890년 1월) | 영어 위키백과 「Posthumous fame of Vincent van Gogh」 항목 | 기자가 확인 2026-12-14 (백과 항목만 읽었다) |
-| 테오는 형이 죽고 여섯 달쯤 뒤에 죽었다. 요 반 고흐-봉허르가 판매, 1905년 암스테르담 회고전(443점), 1914년 편지 출간으로 고흐를 알렸다 | 『The Art Newspaper』, 2022-10-21 기사 (Hans Luijten의 전기 『Jo van Gogh-Bonger: The Woman Who Made Vincent Famous』 소개). 반 고흐 미술관의 소개 글 제목 「The Woman Who Made Vincent Famous」 | 기자가 확인 2026-12-14. 반 고흐 미술관 누리집은 제목과 머리글만 읽혔고 본문은 읽지 못했다. 전기도 직접 읽지 못했다 |
-| 황동혁 감독은 2008년 무렵 구상한 이야기가 낯설고 난해하다는 평을 듣고 거절당했으며, 십 년 뒤 받아들여진 까닭을 세상이 바뀐 데서 찾았다 | 뉴스1 인터뷰 기사(파이낸셜뉴스 게재), 2021-09-28. 머니투데이, 2021-09-29. 텐아시아, 2021-09-28 | 기자가 확인 2026-12-14. 앞선 판이 출처로 적은 한국경제 인터뷰는 이번에 찾아 읽지 못해서 그 기사의 문장은 쓰지 않았다 |
-| 2007년 아이폰을 비웃은 사람은 스티브 발머다 | Engadget, 「Steve Ballmer laughs off the iPhone, deems it "most expensive" in the marketplace」, 2007-01-18 | 기자가 확인 2026-12-14. 마이크로소프트가 당시 휴대전화용 소프트웨어를 팔고 있었다는 것은 널리 알려진 사실로 적었다 |
-| 직장을 유지한 창업자의 실패 확률이 33% 낮다. 그랜트는 워비 파커에 투자하지 않았다 | Adam Grant의 CNBC 인터뷰 기사, 2016-02-05. 책은 Adam Grant, 『오리지널스』, 2016 | 기자가 확인 2026-12-14 (인터뷰 기사). 책은 다시 읽지 못했다. 빌 게이츠가 자퇴가 아니라 휴학을 했다는 대목은 저자가 책에서 읽은 것으로 전한 말이고, 기자가 이번에 확인하지 못했다 |
-| 블루오션 | 김위찬 · 르네 마보안, 『블루오션 전략』, 2005 | 널리 알려진 개념. 이번에 원문을 다시 읽지는 않았다 |
+| 익숙한 조합 위에 낯선 조합을 조금 섞은 논문이 많이 인용될 확률이 두 배 가까이 높다 (상위 5%에 드는 비율이 백 편당 9.11편. 익숙하기만 하면 5.82편, 낯설기만 하면 5.33편, 둘 다 낮으면 2.05편. 논문 1,790만 편) | Brian Uzzi · Satyam Mukherjee · Michael Stringer · Ben Jones, [「Atypical Combinations and Scientific Impact」](https://www.science.org/doi/10.1126/science.1240474), 『Science』 342(6157), 468–472, 2013 | 기자가 확인 2026-12-14 (논문 원문과 켈로그 경영대학원 소개 글). 과학 논문의 인용 수를 잰 연구다 |
+| 전형성과 새로움은 둘 다 선호를 높이지만 서로를 깎는다. 마야 원칙 | Paul Hekkert · Dirk Snelders · Piet van Wieringen, [「'Most advanced, yet acceptable': Typicality and novelty as joint predictors of aesthetic preference in industrial design」](https://bpspsychub.onlinelibrary.wiley.com/doi/abs/10.1348/000712603762842147), 『British Journal of Psychology』 94, 111–124, 2003. 마야 원칙은 Raymond Loewy, 1951 | 기자가 확인 2026-12-14 (논문 요약문을 읽었다. 논문 원문과 로위의 책은 읽지 못했다) |
+| 고집하는 소수가 4분의 1쯤 되면 집단의 규칙이 넘어간다 | Damon Centola 외, [「Experimental evidence for tipping points in social convention」](https://www.science.org/doi/10.1126/science.aas8827), 『Science』, 2018 | [16장](#ch16)에서 확인한 것을 다시 썼다 |
+| 고흐가 생전에 판 것이 확실한 유화는 「붉은 포도밭」이고, 안나 보흐가 400프랑에 샀다 | Martin Bailey, [『The Art Newspaper』](https://www.theartnewspaper.com/2022/09/23/what-were-the-first-12-van-gogh-paintings-ever-sold), 2022-09-23 기사 | 기자가 확인 2026-12-14. 다른 판매가 몇 건 더 있었다는 서술은 영어 위키백과 「Posthumous fame of Vincent van Gogh」 항목에서 읽었다 |
+| 오리에의 고흐 평론 (1890년 1월) | 영어 위키백과 [「Posthumous fame of Vincent van Gogh」](https://en.wikipedia.org/wiki/Posthumous_fame_of_Vincent_van_Gogh) 항목 | 기자가 확인 2026-12-14 (백과 항목만 읽었다) |
+| 테오는 형이 죽고 여섯 달쯤 뒤에 죽었다. 요 반 고흐-봉허르가 판매, 1905년 암스테르담 회고전(443점), 1914년 편지 출간으로 고흐를 알렸다 | [『The Art Newspaper』](https://www.theartnewspaper.com/2022/10/21/jo-bonger-the-woman-who-made-vincent-famous-as-one-of-the-greatest-artists-of-all-time), 2022-10-21 기사 (Hans Luijten의 전기 『Jo van Gogh-Bonger: The Woman Who Made Vincent Famous』 소개). 반 고흐 미술관의 소개 글 제목 [「The Woman Who Made Vincent Famous」](https://www.vangoghmuseum.nl/en/stories/the-woman-who-made-vincent-famous) | 기자가 확인 2026-12-14. 반 고흐 미술관 누리집은 제목과 머리글만 읽혔고 본문은 읽지 못했다. 전기도 직접 읽지 못했다 |
+| 황동혁 감독은 2008년 무렵 구상한 이야기가 낯설고 난해하다는 평을 듣고 거절당했으며, 십 년 뒤 받아들여진 까닭을 세상이 바뀐 데서 찾았다 | [뉴스1 인터뷰 기사](https://www.fnnews.com/news/202109281437176081)(파이낸셜뉴스 게재), 2021-09-28. [머니투데이](https://www.mt.co.kr/tech/2021/09/29/2021092912545127523), 2021-09-29. [텐아시아](https://www.tenasia.co.kr/article/2021092805114), 2021-09-28 | 기자가 확인 2026-12-14. 앞선 판이 출처로 적은 한국경제 인터뷰는 이번에 찾아 읽지 못해서 그 기사의 문장은 쓰지 않았다 |
+| 2007년 아이폰을 비웃은 사람은 스티브 발머다 | Engadget, [「Steve Ballmer laughs off the iPhone, deems it "most expensive" in the marketplace」](https://www.engadget.com/2007/01/18/steve-ballmer-laughs-off-the-iphone-deems-it-most-expensive-i/), 2007-01-18 | 기자가 확인 2026-12-14. 마이크로소프트가 당시 휴대전화용 소프트웨어를 팔고 있었다는 것은 널리 알려진 사실로 적었다 |
+| 직장을 유지한 창업자의 실패 확률이 33% 낮다. 그랜트는 워비 파커에 투자하지 않았다 | Adam Grant의 [CNBC 인터뷰 기사](https://www.cnbc.com/2016/02/05/grant-being-innovative-doesnt-mean-dropping-everything.html), 2016-02-05. 책은 Adam Grant, [『오리지널스』](https://www.penguinrandomhouse.com/books/318648/originals-by-adam-grant/), 2016 | 기자가 확인 2026-12-14 (인터뷰 기사). 책은 다시 읽지 못했다. 빌 게이츠가 자퇴가 아니라 휴학을 했다는 대목은 저자가 책에서 읽은 것으로 전한 말이고, 기자가 이번에 확인하지 못했다 |
+| 블루오션 | 김위찬 · 르네 마보안, [『블루오션 전략』](https://www.blueoceanstrategy.com/books/blue-ocean-strategy-book/), 2005 | 널리 알려진 개념. 이번에 원문을 다시 읽지는 않았다 |
 | 다윈과 월리스가 따로 자연선택에 이르렀다 | 과학사의 통설 | 이번에 따로 확인하지 않았다 |
 | 융과 프로이트의 여섯 해 | [9장](#ch9)의 근거를 다시 썼다 | [9장](#ch9)에서 확인 |
 | 고흐와 사진기, 고흐와 피카소의 비교 | 저자의 해석 | 전기에서 가져온 것이 아니다 |
@@ -4617,12 +4617,12 @@ AI를 내건 제목에는 초보자가 모인다. 저자는 그것을 손해로 
 
 | 무엇을 받치나 | 출처 | 확인 |
 | :-- | :-- | :-- |
-| 고를 자유를 위협받으면 반발한다. 「해야 한다」 같은 강한 말이 반발을 키우고, 결정은 읽는 사람이 한다는 덧붙임이 위협감을 줄인다 | Jack W. Brehm, 『A Theory of Psychological Reactance』, 1966. 정리 글: Christina Steindl 외, 「Understanding Psychological Reactance: New Developments and Findings」, 『Zeitschrift für Psychologie』 223(4), 205–214, 2015 | 기자가 확인 2026-12-14 (슈타인들 외의 정리 글). 브렘의 1966년 책은 직접 읽지 않았다 |
-| 스스로를 설득하게 될 때 변화가 더 강하고 오래간다 | Elliot Aronson, 「The Power of Self-Persuasion」, 『American Psychologist』 54(11), 875–884, 1999 | 기자가 확인 2026-12-14 (초록만). 권·호·연도는 서지 목록으로 확인했고, 한 자료는 연도를 1995로 잘못 적고 있었다. 애런슨이 자기 연구를 돌아본 글이다 |
-| 약하게 금지당한 아이들이 장난감을 덜 좋아하게 됐고, 몇 주 뒤에도 이어졌다 | Aronson · Carlsmith 1963, Freedman 1965. 교과서 Rajiv Jhangiani · Hammond Tarry, 『Principles of Social Psychology』(BCcampus, 2022)의 설명 | 기자가 확인 2026-12-14 (교과서의 설명). 원 논문은 읽지 않았다 |
-| 안내를 최소로 줄인 수업은 안내를 충분히 주는 수업보다 덜 효과적이다. 이점은 사전 지식이 충분해진 뒤에야 줄어든다 (논지에 불리한 근거) | Paul A. Kirschner · John Sweller · Richard E. Clark, 「Why Minimal Guidance During Instruction Does Not Work」, 『Educational Psychologist』 41(2), 75–86, 2006 | 기자가 확인 2026-12-14 (초록만) |
-| 루만의 쪽지 약 9만 장, 글 500편 이상, 상자를 대화 상대라고 부른 1981년 글 | Johannes F. K. Schmidt, 「Niklas Luhmann's Card Index: The Fabrication of Serendipity」, 『Sociologica』 12(1), 2018. 루만, 「Kommunikation mit Zettelkästen」, 1981 | 기자가 확인 2026-12-14 (슈미트의 글). 루만의 1981년 글은 직접 읽지 않았다. 앞선 판의 「책 70권과 논문 400여 편」은 확인하지 못해 「500편이 넘는 글」로 바꿨다 |
-| 「슬기로운 사람은 하루아침을 마치기도 전에」 | 『훈민정음』 해례본 정인지 서문. 국사편찬위원회 『사료로 본 한국사』 | 앞선 판의 기자가 2026-09-06 확인. 이번에는 다시 읽지 못했다 |
+| 고를 자유를 위협받으면 반발한다. 「해야 한다」 같은 강한 말이 반발을 키우고, 결정은 읽는 사람이 한다는 덧붙임이 위협감을 줄인다 | Jack W. Brehm, 『A Theory of Psychological Reactance』, 1966. 정리 글: Christina Steindl 외, [「Understanding Psychological Reactance: New Developments and Findings」](https://doi.org/10.1027/2151-2604/a000222), 『Zeitschrift für Psychologie』 223(4), 205–214, 2015 | 기자가 확인 2026-12-14 (슈타인들 외의 정리 글). 브렘의 1966년 책은 직접 읽지 않았다 |
+| 스스로를 설득하게 될 때 변화가 더 강하고 오래간다 | Elliot Aronson, [「The Power of Self-Persuasion」](https://psycnet.apa.org/record/2007-17436-001), 『American Psychologist』 54(11), 875–884, 1999 | 기자가 확인 2026-12-14 (초록만). 권·호·연도는 서지 목록으로 확인했고, 한 자료는 연도를 1995로 잘못 적고 있었다. 애런슨이 자기 연구를 돌아본 글이다 |
+| 약하게 금지당한 아이들이 장난감을 덜 좋아하게 됐고, 몇 주 뒤에도 이어졌다 | Aronson · Carlsmith 1963, Freedman 1965. 교과서 Rajiv Jhangiani · Hammond Tarry, [『Principles of Social Psychology』](https://opentextbc.ca/socialpsychology)(BCcampus, 2022)의 설명 | 기자가 확인 2026-12-14 (교과서의 설명). 원 논문은 읽지 않았다 |
+| 안내를 최소로 줄인 수업은 안내를 충분히 주는 수업보다 덜 효과적이다. 이점은 사전 지식이 충분해진 뒤에야 줄어든다 (논지에 불리한 근거) | Paul A. Kirschner · John Sweller · Richard E. Clark, [「Why Minimal Guidance During Instruction Does Not Work」](https://doi.org/10.1207/s15326985ep4102_1), 『Educational Psychologist』 41(2), 75–86, 2006 | 기자가 확인 2026-12-14 (초록만) |
+| 루만의 쪽지 약 9만 장, 글 500편 이상, 상자를 대화 상대라고 부른 1981년 글 | Johannes F. K. Schmidt, [「Niklas Luhmann's Card Index: The Fabrication of Serendipity」](https://sociologica.unibo.it/article/view/8350), 『Sociologica』 12(1), 2018. 루만, 「Kommunikation mit Zettelkästen」, 1981 | 기자가 확인 2026-12-14 (슈미트의 글). 루만의 1981년 글은 직접 읽지 않았다. 앞선 판의 「책 70권과 논문 400여 편」은 확인하지 못해 「500편이 넘는 글」로 바꿨다 |
+| 「슬기로운 사람은 하루아침을 마치기도 전에」 | 『훈민정음』 해례본 정인지 서문. 국사편찬위원회 [『사료로 본 한국사』](https://contents.history.go.kr/front/hm/view.do?levelId=hm_091_0020) | 앞선 판의 기자가 2026-09-06 확인. 이번에는 다시 읽지 못했다 |
 | 간디의 물레와 기술 주권 | 저자의 역사 해석 | 확인 대상이 아니다 |
 | 페이스북은 친구끼리 사진을 나누는 데서 출발했다 | 저자의 예시 | 서술에서 바로잡았다. 2004년 하버드 학생 명부 사이트로 시작했고 사진 기능은 2005년에 붙었다는 것은 널리 알려진 내용으로 적었고, 이번에 따로 출처를 읽지는 않았다 |
 | 생각 던지기가 학생의 기억을 지킨다, 초등학생도 할 수 있다 | 저자의 제안 | 확인 못 함. 이를 직접 시험한 연구를 찾지 못했다 |
@@ -4741,13 +4741,13 @@ AI 때문에 막막해하는 사람들에게, 자기는 오히려 전에 못 하
 
 | 무엇을 받치나 | 출처 | 확인 |
 | :-- | :-- | :-- |
-| 사람과 AI의 조합은 평균적으로 둘 중 나은 쪽보다 못하고 사람 혼자보다는 낫다. 판단 과제에서는 손해, 만드는 과제에서는 이득 쪽. 사람이 더 잘하는 과제에서는 조합이 둘 다 앞선다 | Michelle Vaccaro · Abdullah Almaatouq · Thomas Malone, 「When combinations of humans and AI are useful」, 『Nature Human Behaviour』 8(12), 2024. 실험 106건 | 기자가 확인 2026-12-14. 만드는 과제의 이득은 그것만 따로 보면 통계적으로 뚜렷하지 않다([4장](#ch4) 참고) |
-| AI의 도움을 받은 짧은 이야기는 더 좋은 평가를 받지만 서로 비슷해진다 | Anil Doshi · Oliver Hauser, 『Science Advances』 10(28), 2024 | [16장](#ch16)의 「근거와 출처」를 따랐다 |
-| AI를 쓴 개인이 AI 없는 두 사람 팀에 맞먹는 제안을 냈다 | Dell'Acqua 외, 「The Cybernetic Teammate」, 2025 | [13장](#ch13)의 「근거와 출처」를 따랐다. 한 회사에서 하루 동안 한 실험이다 |
+| 사람과 AI의 조합은 평균적으로 둘 중 나은 쪽보다 못하고 사람 혼자보다는 낫다. 판단 과제에서는 손해, 만드는 과제에서는 이득 쪽. 사람이 더 잘하는 과제에서는 조합이 둘 다 앞선다 | Michelle Vaccaro · Abdullah Almaatouq · Thomas Malone, [「When combinations of humans and AI are useful」](https://doi.org/10.1038/s41562-024-02024-1), 『Nature Human Behaviour』 8(12), 2024. 실험 106건 | 기자가 확인 2026-12-14. 만드는 과제의 이득은 그것만 따로 보면 통계적으로 뚜렷하지 않다([4장](#ch4) 참고) |
+| AI의 도움을 받은 짧은 이야기는 더 좋은 평가를 받지만 서로 비슷해진다 | Anil Doshi · Oliver Hauser, [『Science Advances』](https://doi.org/10.1126/sciadv.adn5290) 10(28), 2024 | [16장](#ch16)의 「근거와 출처」를 따랐다 |
+| AI를 쓴 개인이 AI 없는 두 사람 팀에 맞먹는 제안을 냈다 | Dell'Acqua 외, [「The Cybernetic Teammate」](https://www.nber.org/papers/w33641), 2025 | [13장](#ch13)의 「근거와 출처」를 따랐다. 한 회사에서 하루 동안 한 실험이다 |
 | AI로 만든 것으로 알려진 노래가 2026년 여름 빌보드 Hot 100에 올랐다 | [7장](#ch7)의 「근거와 출처」 | 7장을 따랐다. 이 장에서 다시 읽지 않았다 |
-| 모델 붕괴, 사람 글을 섞으면 무너짐이 줄어든다 | Shumailov 외, 『Nature』 631, 2024 | [2장](#ch2)의 「근거와 출처」를 따랐다 |
-| 쌓인 지식은 나이 들어서도 오래 유지되거나 늦게 정점에 이른다 | Hartshorne · Germine, 『Psychological Science』 26(4), 2015 | [15장](#ch15)의 「근거와 출처」를 따랐다 |
-| 영화 「취화선」의 마지막 장면은 용광로가 아니라 도자기 가마다 | 임권택 감독, 2002 | 앞선 판의 기자가 2026-09-06 확인. 이번에는 다시 확인하지 않았다 |
+| 모델 붕괴, 사람 글을 섞으면 무너짐이 줄어든다 | Shumailov 외, [『Nature』](https://doi.org/10.1038/s41586-024-07566-y) 631, 2024 | [2장](#ch2)의 「근거와 출처」를 따랐다 |
+| 쌓인 지식은 나이 들어서도 오래 유지되거나 늦게 정점에 이른다 | Hartshorne · Germine, [『Psychological Science』](https://doi.org/10.1177/0956797614567339) 26(4), 2015 | [15장](#ch15)의 「근거와 출처」를 따랐다 |
+| 영화 「취화선」의 마지막 장면은 용광로가 아니라 도자기 가마다 | [임권택 감독, 2002](https://ko.wikipedia.org/wiki/%EC%B7%A8%ED%99%94%EC%84%A0) | 앞선 판의 기자가 2026-09-06 확인. 이번에는 다시 확인하지 않았다 |
 | 여러 해 동안 AI와 협업한 사람의 변화를 잰 연구 | 없음 | 기자가 찾아본 범위에서 찾지 못했다 |
 | 저자의 직감 「협업이 최선」 | 저자의 발화 `S091-T017` | 연구가 받치는 범위는 본문에 적은 조건 안에서다 |
 
