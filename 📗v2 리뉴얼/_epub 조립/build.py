@@ -5,7 +5,7 @@ order=files
 def cid(name):
     m=re.match(r"(\d+)장",name)
     if m: return "ch"+m.group(1)
-    return {"프롤로그":"prologue","에필로그":"epilogue","일러두기":"notes","여는 장":"opening","이 책이 만들어진 방식":"making","A4 한 장":"onepage"}.get(name)
+    return {"프롤로그":"prologue","에필로그":"epilogue","일러두기":"notes","이 책이 만들어진 방식":"making","A4 한 장":"onepage"}.get(name)
 out=[];lastpart=None;pn=0
 for f in order:
     t=open(f,encoding="utf-8").read()
