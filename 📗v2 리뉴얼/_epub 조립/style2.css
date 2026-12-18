@@ -7,13 +7,13 @@ p{margin:0.9em 0;text-align:left;}
 blockquote{margin:1.4em 0;padding:.75em 1.1em;border-left:5px solid #999;background:rgba(128,128,128,.14);border-radius:0 3px 3px 0;}
 blockquote p{margin:0.4em 0;}
 /* 저자(여름)의 말: 호박색 */
-.speaker blockquote{border-left:5px solid #b8831f;background:rgba(184,131,31,.22);font-weight:700;}
-.speaker blockquote strong{color:#d99a2b;}
-.speaker blockquote::before{content:"여름";display:block;font-size:.72em;letter-spacing:.12em;opacity:.62;color:#d99a2b;margin-bottom:.45em;font-weight:700;}
+.speaker blockquote{border-left:5px solid #b8831f;background:rgba(184,131,31,.22);font-weight:400;}
+.speaker blockquote strong{color:inherit;font-weight:800;}
+.speaker blockquote::before{content:"여름";display:block;font-size:.72em;letter-spacing:.12em;opacity:.7;color:inherit;margin-bottom:.45em;font-weight:700;}
 /* 잼마의 말: 청록색 */
 .listener blockquote{border-left:5px solid #2f7d86;background:rgba(47,125,134,.26);font-weight:400;}
-.listener blockquote strong{color:#5cc3cf;}
-.listener blockquote::before{content:"잼마";display:block;font-size:.72em;letter-spacing:.12em;opacity:.62;color:#5cc3cf;margin-bottom:.45em;font-weight:700;}
+.listener blockquote strong{color:inherit;font-weight:800;}
+.listener blockquote::before{content:"잼마";display:block;font-size:.72em;letter-spacing:.12em;opacity:.7;color:inherit;margin-bottom:.45em;font-weight:700;}
 sub{font-size:.78em;opacity:.7;vertical-align:baseline;font-weight:400;}
 code{font-size:0.9em;}
 table{border-collapse:collapse;width:100%;font-size:0.85em;margin:1em 0;}
@@ -22,3 +22,11 @@ th{background:rgba(128,128,128,.18);}
 p.srclink, a.srclink{font-size:.85em;opacity:.8;}
 /* 용어 풀이에 실린 낱말 */
 u.term{text-decoration:none;border-bottom:1px dotted currentColor;}
+
+/* 발화 번호: 글자가 아니라 꾸밈으로 그려서 소리 내어 읽을 때 건너뛴다 */
+.ref::after{content:attr(data-ref);font-size:.78em;opacity:.7;font-weight:400;margin-left:.35em;}
+
+div.thesis{margin:1.2em 0 2em 0;padding:.8em 0;border-top:1px solid #000;border-bottom:1px solid #000;font-weight:bold;line-height:1.6;}
+div.thesis p{margin:0;text-indent:0;}
+div.partthesis{margin:2em 8% 0 8%;text-align:center;}
+span.tlabel{font-size:.8em;font-weight:normal;letter-spacing:.1em;}

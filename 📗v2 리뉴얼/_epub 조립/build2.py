@@ -36,6 +36,25 @@ while i<len(L):
             cls="listener"; nl+=1; blk=[x.replace("🗣️ ","").replace("🗣️","") for x in blk]
         elif re.search(r"<sub>`S\d+-T\d+",s): cls="speaker"; ns+=1
         else: cls=None; no+=1
+        if cls:
+            def _ref(m):
+                t=m.group(1).replace("`","").strip()
+                t=re.sub(r"^잼마\s*·\s*","",t)
+                t=t.replace("&","&amp;").replace('"',"&quot;").replace("<","&lt;")
+                return f'<span class="ref" data-ref="{t}"></span>'
+            blk=[re.sub(r"<sub>([^<]*S\d+-T\d+[^<]*)</sub>",_ref,x) for x in blk]
+        if cls:
+            ci=[k for k,x in enumerate(blk) if x[1:].strip() and not x[1:].strip().startswith('<span class="ref"')]
+            def _op(x):
+                m=re.match(r"^(>\s*)",x); return x[:m.end()]+"\u201c"+x[m.end():]
+            def _cl(x):
+                m=re.search(r'\s*(<span class="ref".*)?$',x.rstrip()); 
+                return x.rstrip()[:m.start()]+"\u201d"+x.rstrip()[m.start():]
+            def _in(x): return x.replace("\u201c","\u2018").replace("\u201d","\u2019")
+            blk=[_in(x) for x in blk]
+            for n,k in enumerate(ci):
+                if n==0 or not blk[k-1][1:].strip(): blk[k]=_op(blk[k])
+            blk[ci[-1]]=_cl(blk[ci[-1]])
         res+= ([f"::: {cls}"]+blk+[":::"]) if cls else blk
         i=j
     else: res.append(L[i]); i+=1
