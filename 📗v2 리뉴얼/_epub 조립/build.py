@@ -5,7 +5,7 @@ order=files
 def cid(name):
     m=re.match(r"(\d+)장",name)
     if m: return "ch"+m.group(1)
-    return {"프롤로그":"prologue","에필로그":"epilogue","일러두기":"notes","여는 장":"opening","이 책이 만들어진 방식":"making","A4 한 장":"onepage"}.get(name)
+    return {"프롤로그":"prologue","에필로그":"epilogue","일러두기":"notes","3부에 들어가며":"part3open","이 책이 만들어진 방식":"making","A4 한 장":"onepage"}.get(name)
 out=[];lastpart=None;pn=0
 for f in order:
     t=open(f,encoding="utf-8").read()
@@ -14,6 +14,8 @@ for f in order:
     body=t[fm.end():]
     if re.match(r"\d부",part) and part!=lastpart:
         pn+=1; out.append(f"# {part} {{#part{pn} .part}}\n")
+        pt=re.search(r'^부의 논지:\s*"(.+)"$',fm.group(1),re.M)
+        if pt: out.append(f"::: {{.thesis .partthesis}}\n[핵심 논지]{{.tlabel}}\n\n{pt.group(1)}\n:::\n")
     lastpart=part
     h=re.search(r"^# (.+)$",body,re.M)
     key=h.group(1).split(" — ")[0].strip()
@@ -23,6 +25,7 @@ for f in order:
         n=m.group(1); c=cid(n)
         return f"[{n}](#{c})" if c else n
     body=re.sub(r"\[\[([^\]|]+)\]\]",link,body)
+    body=re.sub(r"^\*\*핵심 논지\*\* (.+)$",lambda m:f"::: thesis\n[핵심 논지]{{.tlabel}}\n\n{m.group(1)}\n:::",body,count=1,flags=re.M)
     out.append(body.strip()+"\n")
 open("book.md","w",encoding="utf-8").write("\n\n".join(out))
 
