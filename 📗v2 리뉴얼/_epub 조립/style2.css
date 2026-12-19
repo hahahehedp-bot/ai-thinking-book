@@ -30,3 +30,6 @@ div.thesis{margin:1.2em 0 2em 0;padding:.8em 0;border-top:1px solid #000;border-
 div.thesis p{margin:0;text-indent:0;}
 div.partthesis{margin:2em 8% 0 8%;text-align:center;}
 span.tlabel{font-size:.8em;font-weight:normal;letter-spacing:.1em;}
+
+.reflink::after{content:attr(data-ref);font-size:.78em;opacity:.7;font-weight:400;margin-left:.35em;}
+a.reflink{text-decoration:none;color:inherit;border-bottom:1px dotted currentColor;}

@@ -31,7 +31,11 @@ while i<len(L):
     if L[i].startswith(">"):
         j=i
         while j<len(L) and L[j].startswith(">"): j+=1
-        blk=L[i:j]; s="\n".join(blk)
+        blk=L[i:j]
+        _url={}
+        def _un(m): _url[m.group(1)]=m.group(2); return "`"+m.group(1)+"`"
+        blk=[re.sub(r"\[`(S\d+-T\d+)`\]\((\S+?)\)",_un,x) for x in blk]
+        s="\n".join(blk)
         if "🗣️" in s or "<sub>잼마" in s:
             cls="listener"; nl+=1; blk=[x.replace("🗣️ ","").replace("🗣️","") for x in blk]
         elif re.search(r"<sub>`S\d+-T\d+",s): cls="speaker"; ns+=1
@@ -41,6 +45,9 @@ while i<len(L):
                 t=m.group(1).replace("`","").strip()
                 t=re.sub(r"^잼마\s*·\s*","",t)
                 t=t.replace("&","&amp;").replace('"',"&quot;").replace("<","&lt;")
+                k=re.search(r"S\d+-T\d+",t)
+                u=_url.get(k.group(0)) if k else None
+                if u: return f'<span class="ref"><a class="reflink" data-ref="{t}" href="{u}"></a></span>'
                 return f'<span class="ref" data-ref="{t}"></span>'
             blk=[re.sub(r"<sub>([^<]*S\d+-T\d+[^<]*)</sub>",_ref,x) for x in blk]
         if cls:
