@@ -1989,7 +1989,7 @@ AI가 사용자를 끝까지 몰아붙이지 않는다는 잼마의 말에는 �
 | 어떤 관찰로도 반박될 수 없는 이론은 과학 밖에 있다 | Karl Popper, [『Logik der Forschung』](https://en.wikipedia.org/wiki/The_Logic_of_Scientific_Discovery), 1935. 인터넷 철학 백과(IEP), [「Karl Popper: Philosophy of Science」](https://iep.utm.edu/pop-sci/) 항목 | 기자가 확인 2026-12-14 (백과 항목) |
 | 가다머: 선입견은 이해를 열어 주며 대화 속에서 고쳐진다 | Hans-Georg Gadamer, [『진리와 방법』](https://en.wikipedia.org/wiki/Truth_and_Method), 1960. 스탠퍼드 철학 백과, [「Hans-Georg Gadamer」](https://plato.stanford.edu/entries/gadamer/) 항목 3.1~3.3 | 기자가 확인 2026-12-14 (백과 항목) |
 | 니체: 보는 일과 아는 일은 관점에서 이루어지고, 눈이 많을수록 이해가 온전해진다 | Friedrich Nietzsche, [『도덕의 계보』](https://en.wikipedia.org/wiki/On_the_Genealogy_of_Morality) 셋째 논문 12절, 1887. 스탠퍼드 철학 백과, [「Friedrich Nietzsche」](https://plato.stanford.edu/entries/nietzsche/) 항목 | 기자가 확인 2026-12-14 (백과 항목에 실린 인용) |
-| 폴라니: 앎에는 아는 사람의 몫이 들어간다. 「말할 수 있는 것보다 더 많이 안다」는 『암묵적 영역』의 문장이다 | Michael Polanyi, [『Personal Knowledge』](https://press.uchicago.edu/ucp/books/book/chicago/P/bo19722848.html), 1958 · [『The Tacit Dimension』](https://press.uchicago.edu/ucp/books/book/chicago/T/bo6035368.html), 1966(판에 따라 1967). infed.org, [「Michael Polanyi and tacit knowledge」](https://infed.org/dir/michael-polanyi-and-tacit-knowledge/) | 기자가 확인 2026-12-14 (해설 글. 폴라니의 책은 읽지 않았다) |
+| 폴라니: 앎에는 아는 사람의 몫이 들어간다. 「말할 수 있는 것보다 더 많이 안다」는 『암묵적 영역』의 문장이다 | Michael Polanyi, [『Personal Knowledge』](https://press.uchicago.edu/ucp/books/book/chicago/P/bo19722848.html), 1958 · [『The Tacit Dimension』](https://press.uchicago.edu/ucp/books/book/chicago/T/bo6035368.html), 1966(판에 따라 1967). 영어 위키백과 [「Tacit knowledge」](https://en.wikipedia.org/wiki/Tacit_knowledge) 항목 | 기자가 확인 2026-12-22 (위키백과 항목. 폴라니의 책은 읽지 않았다) |
 | 왕양명: 알면서 행하지 않는 것은 아직 알지 못하는 것이다 | 왕양명(1472~1529). 스탠퍼드 철학 백과, [「Wang Yangming」](https://plato.stanford.edu/entries/wang-yangming/) 항목 | 기자가 확인 2026-12-14 (백과 항목) |
 
 
@@ -2419,7 +2419,7 @@ AI에게 자기 생각을 말하는 일이 낯선 일이 아니라면, 남은 �
 | 오래 많이 쓸수록 결과가 나빴다. 개인적이지 않은 이야기를 많이 한 쪽에서도 의존이 늘었다 | OpenAI와 MIT 미디어랩, [정서적 사용 연구](https://openai.com/index/affective-use-study), 2025-03-21 | 2026-12-17에 열어 확인했다. 동료 심사를 거치지 않았고, 회사가 자기 제품을 두고 한 연구다 |
 | 사람은 사람 아닌 것에게도 말해 왔다, 기도는 역사 이전부터 이어졌다 | 저자의 발화 | 저자의 견해다. 저자 스스로 과학적 주장이 아니라고 밝혔다 |
 | 영화 「그녀」의 줄거리와 8,316명, 641명 | Spike Jonze 감독, 「Her」, 2013. [줄거리 요약](https://m.imdb.com/title/tt1798709/plotsummary) | 줄거리 요약으로 확인했다. 영화를 다시 보고 확인한 것은 아니다 |
-| 일본에서 AI로 만든 인물과 올린 결혼식 | RSK 산요방송 보도를 옮긴 [기사](https://www.aol.com/news/japanese-woman-weds-ai-persona-091622995.html), 2025 | 옮긴 기사로 확인했다. 기사에 실린 날짜가 없어 2025년 11월 무렵으로만 안다 |
+| 일본에서 AI로 만든 인물과 올린 결혼식 | RSK 산요방송 보도를 옮긴 [Mothership 기사](https://mothership.sg/2025/11/japanese-woman-marries-ai-chatgpt/), 2025-11-16 | 기자가 확인 2026-12-22 (옮긴 기사로 확인했다) |
 | AI와 「결혼」했다고 말하는 이용자들 | Ray Djufril, Jessica Frampton, Silvia Knobloch-Westerwick, *Computers in Human Behavior: Artificial Humans*, 2025. [해설 기사](https://www.psypost.org/new-study-finds-users-are-marrying-and-having-virtual-children-with-ai-chatbots/) | 해설 기사로 확인했다. 29명을 면담한 연구이고 원문은 읽지 않았다 |
 
 
