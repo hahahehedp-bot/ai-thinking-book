@@ -5072,7 +5072,7 @@ AI가 법 조문의 초안을 쓰지 못한다는 뜻은 아니다. 저자가 �
 | AI의 도움은 한 사람의 글을 낫게 하고 여럿의 글을 비슷하게 만든다. 창의성 점수가 낮던 사람이 가장 크게 나아졌다 | Anil R. Doshi · Oliver P. Hauser, [「Generative AI enhances individual creativity but reduces the collective diversity of novel content」](https://doi.org/10.1126/sciadv.adn5290), 『Science Advances』 10(28), 2024 | 기자가 확인 2026-12-14 |
 | 사자와 영양 | 저자의 글 「트리플 브레인의 철학」 | 저자의 글을 서술로 옮겼다 |
 | 「창조적 파괴」는 슘페터의 말이다. 마녀사냥은 16~17세기에 가장 심했다 | 경제학사와 역사학의 통설 | 이번에 따로 확인하지 않았다 |
-| 『넥서스』: 정보망은 진실이 아닌 이야기로도 사람을 묶고, 스스로 잘못을 고치는 장치가 민주주의와 전체주의를 가른다. 2024년 | [펭귄랜덤하우스 책 소개](https://penguinrandomhouse.com/books/762444/nexus-by-yuval-noah-harari) · [『Philosophy Now』 서평](https://ftp.philosophynow.org/issues/174/Nexus_by_Yuval_Noah_Harari) | 기자가 확인 2026-12-21. 책 본문은 읽지 못했다 |
+| 『넥서스』: 정보망은 진실이 아닌 이야기로도 사람을 묶고, 스스로 잘못을 고치는 장치가 민주주의와 전체주의를 가른다. 2024년 | [펭귄랜덤하우스 책 소개](https://penguinrandomhouse.com/books/762444/nexus-by-yuval-noah-harari) · [『Philosophy Now』 서평](https://philosophynow.org/issues/174/Nexus_by_Yuval_Noah_Harari) | 기자가 확인 2026-12-21. 책 본문은 읽지 못했다 |
 | 『제3의 침팬지』(1991) 16장이 집단 학살을 다룬다 | [위키백과 「The Third Chimpanzee」](https://en.wikipedia.org/wiki/The_Third_Chimpanzee) · [목차 발췌](https://cse.iitk.ac.in/users/amit/books/diamond-1991-rise-fall-of.html) | 기자가 확인 2026-12-21 |
 | 주요 AI 서비스가 증오와 폭력을 부추기지 않도록 만들어져 있다 | 기자의 판단 | 회사마다 기준이 다르고 바뀐다 |
 
